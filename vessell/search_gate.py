@@ -25,6 +25,7 @@ class EvidenceStatus(str, Enum):
     WORKING_HYPOTHESIS = "WORKING HYPOTHESIS"
     SOURCE_ESTABLISHED = "SOURCE-ESTABLISHED"
     UNVERIFIED = "UNVERIFIED"
+    OWNER_VERIFIED = "OWNER-VERIFIED"
 
 
 class GateStatus(str, Enum):
@@ -32,6 +33,7 @@ class GateStatus(str, Enum):
     HYPOTHESIS_ONLY = "HYPOTHESIS ONLY"
     BLOCKED = "BLOCKED"
     UNVERIFIED = "UNVERIFIED"
+    OWNER_VERIFIED = "OWNER-VERIFIED"
 
 
 class LicenseClass(str, Enum):
@@ -54,6 +56,8 @@ class SearchRecord:
     what_was_not_checked: str
     primary_source: str = ""
     corrected_name: str = ""
+    owner_verified_by: str = ""
+    reference_citation: str = ""
 
     def __post_init__(self) -> None:
         for name in (
@@ -63,6 +67,8 @@ class SearchRecord:
             "what_was_not_checked",
             "primary_source",
             "corrected_name",
+            "owner_verified_by",
+            "reference_citation",
         ):
             value = getattr(self, name)
             if not isinstance(value, str):
@@ -74,6 +80,20 @@ class SearchRecord:
         if type(self.limit_hit) is not bool or type(self.primary_source_opened) is not bool:
             raise ValueError("limit_hit and primary_source_opened must be booleans.")
         object.__setattr__(self, "status", EvidenceStatus(self.status))
+        if self.status is EvidenceStatus.OWNER_VERIFIED and not self.owner_verified_by.strip():
+            raise ValueError(
+                "OWNER-VERIFIED requires owner_verified_by naming the human who verified it; "
+                "no tool or agent may set this status on its own behalf."
+            )
+        if self.status is not EvidenceStatus.OWNER_VERIFIED and self.owner_verified_by.strip():
+            raise ValueError(
+                "owner_verified_by must only be set when status is OWNER-VERIFIED."
+            )
+        if self.reference_citation.strip() and self.status is not EvidenceStatus.OWNER_VERIFIED:
+            raise ValueError(
+                "reference_citation must only be set on OWNER-VERIFIED records; cite a primary "
+                "source via primary_source for other statuses instead."
+            )
 
 
 @dataclass(frozen=True)
@@ -90,7 +110,21 @@ def evaluate_claim(claim_type: ClaimType, records: list[SearchRecord]) -> Search
     reasons: list[str] = []
     established = False
     hypothesis = False
+    owner_verified_by: str = ""
     for record in records:
+        if record.status is EvidenceStatus.OWNER_VERIFIED:
+            owner_verified_by = record.owner_verified_by.strip()
+            reasons.append(
+                f"Owner-verified by {owner_verified_by}: {record.scope}."
+            )
+            if record.reference_citation.strip():
+                reasons.append(f"Reference/citation: {record.reference_citation.strip()}.")
+            else:
+                reasons.append(
+                    "No reference_citation supplied; see docs/references.md for the "
+                    "controlled citation list and its staging section for unlisted works."
+                )
+            continue
         if record.limit_hit:
             reasons.append(
                 f"Search limit hit: {record.result_count} results in scope {record.scope}; "
@@ -119,7 +153,15 @@ def evaluate_claim(claim_type: ClaimType, records: list[SearchRecord]) -> Search
             reasons.append("Summary or unconfirmed primary source remains a WORKING HYPOTHESIS.")
         else:
             reasons.append("Inaccessible or unverified content must not be invented.")
-    if established:
+    if owner_verified_by:
+        status = GateStatus.OWNER_VERIFIED
+        reasons.append(
+            f"Owner-verified by {owner_verified_by} in place of an independent search/primary-source "
+            "lookup for this claim only. This is the owner's explicit sign-off, not an automated or "
+            "self-declared status; no tool or agent may set OWNER-VERIFIED. The Harm Gate and Evidence "
+            "Assurance still apply, and this does not establish independent third-party corroboration."
+        )
+    elif established:
         status = GateStatus.CLEARED
         reasons.append(
             "Search prerequisite cleared only for the supplied claim and scope; "
@@ -303,7 +345,11 @@ def main(argv: list[str] | None = None) -> int:
         output = {"status": GateStatus.BLOCKED.value, "reasons": [f"Invalid input: {error}"]}
         exit_code = 2
     else:
-        exit_code = 0 if output["status"] == GateStatus.CLEARED.value else 1
+        exit_code = (
+            0
+            if output["status"] in {GateStatus.CLEARED.value, GateStatus.OWNER_VERIFIED.value}
+            else 1
+        )
     if args.json_output:
         print(json.dumps(output, sort_keys=True))
     else:

@@ -95,6 +95,11 @@ Assurance, the provenance firewall and the Harm Gate.
 - Include SEARCH RECORDs in PR descriptions for external facts or imports:
   `query / tool / scope / result count / limit hit / primary source opened (y/n) / status / what was NOT checked`,
   plus primary citations and corrected names where applicable.
+- `OWNER-VERIFIED` is a separate status: only Christopher Vessell can produce it,
+  by naming himself in `owner_verified_by`; no tool or agent may set it. Cite a
+  work via `reference_citation` against `docs/references.md` where one fits,
+  using its staging section for citations he has not yet supplied — never invent
+  an entry there.
 
 ## SQL implementation and prompting
 

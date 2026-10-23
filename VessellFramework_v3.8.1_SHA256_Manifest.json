@@ -1,6 +1,6 @@
 {
   "package_version": "3.12.0",
-  "generated_utc": "2026-10-15T21:35:59.995761+00:00",
+  "generated_utc": "2026-10-23T21:35:03.004457+00:00",
   "runtime_state_claim": "UNVERIFIED/NOT APPLIED",
   "runtime_state_scope": "Historical private assistant-skill installation; distinct from verified local 3.12.0 software.",
   "files": [
@@ -22,7 +22,7 @@
     },
     {
       "path": ".github/copilot-instructions.md",
-      "sha256": "c98b148d92e80ec61f60bc7ba0e73d8f2df7796b5689a5a6476988e28747dcb7"
+      "sha256": "7e4c6c9e1442e4d1012f3618b87b03bf973226e6ff9dbe92ceea62d247832159"
     },
     {
       "path": ".github/skills/r-inferential-workflow/SKILL.md",
@@ -54,7 +54,7 @@
     },
     {
       "path": ".gitignore",
-      "sha256": "53a52c8cac378046ccfef70cf62b9284b386a684af4d4f069d60531daaca4c66"
+      "sha256": "09c334eee542fc31714a4f66663e03f75f53ab7d4b82955e1ccc5815ca40bef2"
     },
     {
       "path": ".vscode/extensions.json",
@@ -122,7 +122,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "8de4d0a764f11d21bdc6ec3d66d1fc9e1c212168eb5b688b4af2d2ca546bffd7"
+      "sha256": "58fec418b3cd2d5f29696d18e59a6cab3c27333ed4f343f14e7e99ee166963ca"
     },
     {
       "path": "SECURITY.md",
@@ -130,7 +130,7 @@
     },
     {
       "path": "SKILL.md",
-      "sha256": "7db767111ef07c2dd7d5ea01c89dcb09f75774af26235812d30209775f1ec34d"
+      "sha256": "9cbfd7f0d3b88b8ae886790cccbea823c74994c559fb1d8dcf1b58762b039dc5"
     },
     {
       "path": "SQL_QUICK_REFERENCE.md",
@@ -146,7 +146,7 @@
     },
     {
       "path": "VesselFramework_Agent.md",
-      "sha256": "4e2536ea482faafe510a46ff0ed2b3536be602e02930fe9e1c5d82236cdf3f04"
+      "sha256": "3cac29433cbbddfa25a61a11ba4a1a51309de63c4ed0d70ec799b90bab8d00de"
     },
     {
       "path": "VesselFramework_Agentic_SOC_Analyst_SKILL_v0.1.md",
@@ -202,7 +202,7 @@
     },
     {
       "path": "VesselFramework_Search_Gate_SKILL_v0.1.md",
-      "sha256": "37e352d040e6d2e71948061fdac8bf22263088d89c13c2b7b509148795354a1b"
+      "sha256": "aa75dd06d5785604014a98f0376a267434f9c49b49e0542974f8682b18bd6145"
     },
     {
       "path": "VesselFramework_SingleFile_EvilTwin_v0.2.py",
@@ -299,6 +299,174 @@
     {
       "path": "compose.ambient.yml",
       "sha256": "3a9495f342468e13c94d2c61a2ec58ff2d49b18cf315bf6930e0be3aa426cd36"
+    },
+    {
+      "path": "cybersecurity/README.md",
+      "sha256": "8765d9c573a0372a119ce6a22880eb239e562ba8e22f19a113c28592d8d2cf1f"
+    },
+    {
+      "path": "cybersecurity/author-sources/provenance.json",
+      "sha256": "72ba2a1c38c9071aad0b61ca7e3e289915028caa140d6cfd66d791136b6bf83e"
+    },
+    {
+      "path": "cybersecurity/consolidation.json",
+      "sha256": "4eb4fe5835589c1e89add50df8e89546a8679b7c2a0a80bf53a2bd8019c723ca"
+    },
+    {
+      "path": "cybersecurity/cracker/README.md",
+      "sha256": "f32a0f0bee67cd3d875cf4f85ade8a5d668d295e67f4f55dbed6ac8525f9dde3"
+    },
+    {
+      "path": "cybersecurity/cracker/attacks.mjs",
+      "sha256": "c8e14e49f10e6480ab063124a57d1b2117b1f8751d3f1bc7dacfe62ce39a3f1c"
+    },
+    {
+      "path": "cybersecurity/cracker/cracker.mjs",
+      "sha256": "3a9b254c6a8c1a8bc15eeea42c5841f3f0bfd94630d984ba76c9fac179d61107"
+    },
+    {
+      "path": "cybersecurity/cracker/hashes.mjs",
+      "sha256": "9f14b6373753875b5315e466f0bd2be959cef65bed5a53b0843178c86846afba"
+    },
+    {
+      "path": "cybersecurity/cracker/md4.mjs",
+      "sha256": "57e1451c5f00982a259e9ed0ff24d515ba137ac6866153dfaf4170d942088729"
+    },
+    {
+      "path": "cybersecurity/cracker/test/attacks.test.mjs",
+      "sha256": "3934c20079385151038a12d9091f16885682b414e8078e688882d55f16bc750c"
+    },
+    {
+      "path": "cybersecurity/cracker/test/cracker.test.mjs",
+      "sha256": "0cf174703636ef8a243a09648da423d2b7563fa15f4e73c8cbee76cf2bebddec"
+    },
+    {
+      "path": "cybersecurity/cracker/test/hashes.test.mjs",
+      "sha256": "5bd1f0cee05e2afc513b249cfe21cd0d4751f99c099b62e858535c8a5d7cf6e7"
+    },
+    {
+      "path": "cybersecurity/cracker/test/md4.test.mjs",
+      "sha256": "da8a2f36d215adb04bd5ba70d3369f7c19d103981f6f6ab5ffb9fc21a5dcbc6f"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/README.md",
+      "sha256": "557979bdb92cfa256f592579b7af081e1f4a1fe12aaa3ca678c531790ebdc600"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/authorization.example.json",
+      "sha256": "6f9f1f12d2217c3dc9aec14f9a21636804f278a351c31d28d8fd8945b80ab982"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/README.md",
+      "sha256": "287c360b84856416a7834dfaf3750bad9b13a5802d2afe0cc905e42bb4a25f12"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-01/notes.md",
+      "sha256": "43650026e57d30c89bce0fe2c704330237d7fe2d84823cae6b08653cd3d3e862"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-01/source-record.json",
+      "sha256": "45ed1de1a2f54249b8a845e53d0de4fc6a077bd664ffe4cd55c62f4b339c7c6b"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-01/sources/local-whisper-transcript.srt",
+      "sha256": "a3e6956896a549366772ede82047981fbf4c94832ffe84bb5da2ad2d7d4e1b6f"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-01/sources/local-whisper-transcript.txt",
+      "sha256": "dbd11fa3eea2175076cdd824aba47a9d990e23062b04d44cd9971c9b84364476"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-01/sources/search-extraction.json",
+      "sha256": "6e8d0360a460464c3ded1ed732e813cf0572167cab8afc955fc597f33dfa1e0e"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-01/sources/search-slides.txt",
+      "sha256": "efae90a72553322c62fb8947cbf5ddf8d78cd65e39f809bae7eaa8b28ed94723"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-01/sources/search-transcript.txt",
+      "sha256": "76ba7d4da8848159dc6c68bfe341072074666643c85258dac710f0c2a3eb519b"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/package.json",
+      "sha256": "cc701067a5b7bde5741d50a7c0c164159c93d124a55f15713c1be6dca09499c6"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/scripts/validate-course.mjs",
+      "sha256": "e2c65d89c8f22803949f886b914b5427ea21f135549dcad35601f4152a3828c9"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/test/media-boundary.test.mjs",
+      "sha256": "ed28beac94610efa27afda3c72f8f6c2014091cae0a2886c47a12e72683e1e19"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/test/replay.test.mjs",
+      "sha256": "37590798f7aa8bd63606ef804d9b1b9942338d0ac4db8acba53335e50af641a0"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/test/toolkit.test.mjs",
+      "sha256": "b74968051317a7bd6edcb6b91d65155b0c0d8fdc86c09545d406f4e669b7716f"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/toolkit.mjs",
+      "sha256": "0ee74286cf4a0bed087c9ce4aeb54e6615561dff36ec3180236fdf0071831dfb"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/validation.json",
+      "sha256": "9445a7235e0f4fef22c9d2388b38353dec914f12200901d30019364d9877a88e"
+    },
+    {
+      "path": "cybersecurity/package-lock.json",
+      "sha256": "dc2606efc810ffc4831fc0d3a5bd307b78e1597a8f5206beacc1948ce3937f1c"
+    },
+    {
+      "path": "cybersecurity/package.json",
+      "sha256": "c40f0fe484a91b36c32642d20810fab55ddbbe1ad908aece6635a533f7056a74"
+    },
+    {
+      "path": "cybersecurity/password-lab/README.md",
+      "sha256": "a56b1e3df707bd153c4aaf75f7e8d354dfd98a5a60ed738e1698bdcebef45476"
+    },
+    {
+      "path": "cybersecurity/password-lab/formulas.mjs",
+      "sha256": "a7bc2bafe347b3b2d96d4d0111a146f761f39e5b58c487d9a477e88560de757a"
+    },
+    {
+      "path": "cybersecurity/password-lab/lab.mjs",
+      "sha256": "8f27ba925e88cf6a84e76f20f3875e8cdc2814a25650ed7474210acd14bdd3e5"
+    },
+    {
+      "path": "cybersecurity/password-lab/package.json",
+      "sha256": "a09b9e16050b6f0b1febb81a30e73359b85730b8b058ba168235e3d9d3af0fd4"
+    },
+    {
+      "path": "cybersecurity/password-lab/rules.mjs",
+      "sha256": "aa67c194c9c7f9a95fe64cf8e2ee76f138fdeac78811488947505a3f29b13ff6"
+    },
+    {
+      "path": "cybersecurity/password-lab/test/formulas.test.mjs",
+      "sha256": "1adb92b8b15be9bc3f8de986601663996af0747011d3cebf72998e06e71aa7c6"
+    },
+    {
+      "path": "cybersecurity/password-lab/test/lab.test.mjs",
+      "sha256": "87eafb6ae8151c8143a0d88d0faf089fe986495f754def59e7066405995e87d6"
+    },
+    {
+      "path": "cybersecurity/password-lab/test/rules.test.mjs",
+      "sha256": "4b39cc3a0c7a3ec6da4bcc01aed6db5358b8b8f01a5d488c2d96cb8231b84416"
+    },
+    {
+      "path": "cybersecurity/skills/authorized-assessment-extraction/SKILL.md",
+      "sha256": "439fd0b83343fae17bd167327b1ee1cc7b86317c0123ad7ea785536a01f3dedd"
+    },
+    {
+      "path": "cybersecurity/skills/networking-course/SKILL.md",
+      "sha256": "c8c48af956f3bf1d181b0f5df492cb3cf9da8c1af1a64e6857731388d6cb2e1c"
+    },
+    {
+      "path": "cybersecurity/validation.json",
+      "sha256": "3cdfc5bce2bbc169fc9c7005019b85781daa85df54aaee809c6142e89ed655a8"
     },
     {
       "path": "dashboard/README.md",
@@ -610,7 +778,7 @@
     },
     {
       "path": "docs/references.md",
-      "sha256": "436818ff9069a5e53a0e2e3a1781885877fa62d6e76ddef25f37161430a0451b"
+      "sha256": "78280736aec9eb6a90a7db592c448b07be129b229d6f25b4739eb7f8ca9954ae"
     },
     {
       "path": "docs/replay-lab.md",
@@ -814,7 +982,7 @@
     },
     {
       "path": "mnt/skills/user/vessel-framework-analyst/SKILL.md",
-      "sha256": "7db767111ef07c2dd7d5ea01c89dcb09f75774af26235812d30209775f1ec34d"
+      "sha256": "9cbfd7f0d3b88b8ae886790cccbea823c74994c559fb1d8dcf1b58762b039dc5"
     },
     {
       "path": "pyproject.toml",
@@ -998,7 +1166,7 @@
     },
     {
       "path": "schemas/search.record.schema.json",
-      "sha256": "3714f08e0fda36ef365277688983988c41fe9574c1bd6e6db00fca5816cda31c"
+      "sha256": "b3b19711091a81f145b6688b727f3e200324c8054f04e134408c0937392f6637"
     },
     {
       "path": "schemas/skill_record.schema.json",
@@ -1346,7 +1514,7 @@
     },
     {
       "path": "tests/test_root_script_validation.py",
-      "sha256": "0480503d7301511555f31a9b29f0d711f842691e3ce8910c4db6968d945c5de9"
+      "sha256": "0a81494bcd105a64e37d9824821f0ccba5e8147af2576616c43b394ee679c9a4"
     },
     {
       "path": "tests/test_runner_safety.py",
@@ -1366,7 +1534,7 @@
     },
     {
       "path": "tests/test_search_gate.py",
-      "sha256": "2dd7d302e42a985f27c29e1d05faf4aa9bc8b8cba2be038996cb3a473e2a3eda"
+      "sha256": "f3450c0476314e38322cc4a189ccbb84587a32065d6e34f7bf4b19acc750b7be"
     },
     {
       "path": "tests/test_si_agent.py",
@@ -1458,7 +1626,7 @@
     },
     {
       "path": "vesselframework_agent.py",
-      "sha256": "76714f8e2a582b644e85f5f1f4e10b6471ef1a8044990dc249e4ead76a60b355"
+      "sha256": "52339b4e11fc5c84875bfb47ceebaec6d88a5bb4584c927ba616aaa13e2f0e6e"
     },
     {
       "path": "vesselframework_case_runner.py",
@@ -1798,7 +1966,7 @@
     },
     {
       "path": "vessell/search_gate.py",
-      "sha256": "f50f90d2edda8c538c03bc4b41ab91315d39207814f673d36d4ed593bb0862af"
+      "sha256": "37d695a9ec94e136ec354d4fe6d033a63977d3da81d27ee452056b58babf22a5"
     },
     {
       "path": "vessell/si_agent.py",

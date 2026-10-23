@@ -88,6 +88,27 @@ correction_id=)` delivering in causal order is the notice.
 This memorandum is additional implementation context, not a citation in the
 author's supplied paper. Coverage is limited to registered dependents.
 
+## Owner-verified claims — citation staging
+
+[`vessell/search_gate.py`](/Users/christophervessell/VessellFramework_Local_Rebuild/vessell/search_gate.py)'s
+`SearchRecord.reference_citation` field lets an `OWNER-VERIFIED` record point
+to a specific entry on this page (or a new one added below) instead of an
+agent-run search. This section is deliberately left as a staging area: do not
+invent citations here on the owner's behalf. Add entries only when Christopher
+Vessell supplies the work being cited.
+
+Template for a new entry (copy, fill in, and move above this line once the
+work is confirmed by the owner):
+
+```
+**<Author, Year>.** *<Title>.* <Venue/publisher>. <URL if available>
+
+*What the framework takes from it:* <one or two sentences, in the owner's
+own words, on what this specific area of the repo uses from this source.>
+```
+
+No additional entries have been added here yet.
+
 ## The framework's own paper
 
 **Vessell, C. R. (2026).** *How an unverified sentence became system
