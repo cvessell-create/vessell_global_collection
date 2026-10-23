@@ -18,9 +18,9 @@ supplied when this skill was created. Never invent permission from a URL,
 ownership claim, caller request, browser sign-in, or this skill.
 
 Personal program:
-[toolkit.mjs](/Users/christophervessell/cybersecurity/lecture-tools-and-coursework/toolkit.mjs).
-Read its [usage and limitations](/Users/christophervessell/cybersecurity/lecture-tools-and-coursework/README.md).
-The separate [password lab](/Users/christophervessell/cybersecurity/password-lab/README.md)
+[toolkit.mjs](/Users/christophervessell/VessellFramework_Local_Rebuild/cybersecurity/lecture-tools-and-coursework/toolkit.mjs).
+Read its [usage and limitations](/Users/christophervessell/VessellFramework_Local_Rebuild/cybersecurity/lecture-tools-and-coursework/README.md).
+The separate [password lab](/Users/christophervessell/VessellFramework_Local_Rebuild/cybersecurity/password-lab/README.md)
 uses synthetic local fixtures and the owner's source-attributed case/symbol
 formulas. It is not a network-login tool or the professor's supplied toolkit.
 Do not modify unrelated repositories to perform personal coursework.
@@ -87,7 +87,7 @@ that review.
 
 ## Program invocation
 
-Run `node /Users/christophervessell/cybersecurity/lecture-tools-and-coursework/toolkit.mjs --help`.
+Run `node /Users/christophervessell/VessellFramework_Local_Rebuild/cybersecurity/lecture-tools-and-coursework/toolkit.mjs --help`.
 Network commands require an explicitly completed authorization file.
 Local `ingest` and `transcribe` do not upload content.
 Use a new output folder; never overwrite historical evidence.

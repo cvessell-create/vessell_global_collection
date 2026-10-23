@@ -51,7 +51,7 @@ packages; they are lazily loaded, so every other algorithm still works if those
 packages are not installed.
 
 ```sh
-cd /Users/christophervessell/cybersecurity/cracker
+cd /Users/christophervessell/VessellFramework_Local_Rebuild/cybersecurity/cracker
 
 # Identify a hash type by length (also recognizes bcrypt/argon2 encoded hashes)
 node cracker.mjs identify --hash 5f4dcc3b5aa765d61d8327deb882cf99

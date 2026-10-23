@@ -39,7 +39,7 @@ was supplied. Certifications held by the owner were not supplied.
 Run the whole workspace's local test suite:
 
 ```sh
-cd /Users/christophervessell/cybersecurity
+cd /Users/christophervessell/VessellFramework_Local_Rebuild/cybersecurity
 npm test
 npm run validate:course
 ```

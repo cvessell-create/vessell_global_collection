@@ -32,7 +32,7 @@ Candidate generation composes `prefix + baseVariant(word) + suffix`:
 Node >=22; no npm dependencies.
 
 ```sh
-cd /Users/christophervessell/cybersecurity/password-lab
+cd /Users/christophervessell/VessellFramework_Local_Rebuild/cybersecurity/password-lab
 npm test
 node lab.mjs demo --out runs/my-first-demo
 ```

@@ -11,10 +11,10 @@ This is a study skill, not an always-on instruction or an execution authority.
 
 ## Materials
 
-- [Course index](/Users/christophervessell/cybersecurity/lecture-tools-and-coursework/courses/networking/README.md)
-- [Week 1 study notes](/Users/christophervessell/cybersecurity/lecture-tools-and-coursework/courses/networking/week-01/notes.md)
-- [Week 1 source record](/Users/christophervessell/cybersecurity/lecture-tools-and-coursework/courses/networking/week-01/source-record.json)
-- [Timestamped machine transcript](/Users/christophervessell/cybersecurity/lecture-tools-and-coursework/courses/networking/week-01/sources/search-transcript.txt)
+- [Course index](/Users/christophervessell/VessellFramework_Local_Rebuild/cybersecurity/lecture-tools-and-coursework/courses/networking/README.md)
+- [Week 1 study notes](/Users/christophervessell/VessellFramework_Local_Rebuild/cybersecurity/lecture-tools-and-coursework/courses/networking/week-01/notes.md)
+- [Week 1 source record](/Users/christophervessell/VessellFramework_Local_Rebuild/cybersecurity/lecture-tools-and-coursework/courses/networking/week-01/source-record.json)
+- [Timestamped machine transcript](/Users/christophervessell/VessellFramework_Local_Rebuild/cybersecurity/lecture-tools-and-coursework/courses/networking/week-01/sources/search-transcript.txt)
 
 ## Study procedure
 

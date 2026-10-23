@@ -1,6 +1,6 @@
 {
   "package_version": "3.12.0",
-  "generated_utc": "2026-10-23T21:35:03.004457+00:00",
+  "generated_utc": "2026-10-23T22:47:41.363411+00:00",
   "runtime_state_claim": "UNVERIFIED/NOT APPLIED",
   "runtime_state_scope": "Historical private assistant-skill installation; distinct from verified local 3.12.0 software.",
   "files": [
@@ -54,7 +54,7 @@
     },
     {
       "path": ".gitignore",
-      "sha256": "09c334eee542fc31714a4f66663e03f75f53ab7d4b82955e1ccc5815ca40bef2"
+      "sha256": "48d4b2921d93fc43b6b5f4e5fbeeb4556796174b468008aa55b7ac94f72a1d9c"
     },
     {
       "path": ".vscode/extensions.json",
@@ -302,11 +302,23 @@
     },
     {
       "path": "cybersecurity/README.md",
-      "sha256": "8765d9c573a0372a119ce6a22880eb239e562ba8e22f19a113c28592d8d2cf1f"
+      "sha256": "8f7f992423da8b97aad992ed58453ed2ea0e3fbc1be6ecfb91301ad1394e8196"
     },
     {
       "path": "cybersecurity/author-sources/provenance.json",
       "sha256": "72ba2a1c38c9071aad0b61ca7e3e289915028caa140d6cfd66d791136b6bf83e"
+    },
+    {
+      "path": "cybersecurity/awesome-hacking/LICENSE",
+      "sha256": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673"
+    },
+    {
+      "path": "cybersecurity/awesome-hacking/README.md",
+      "sha256": "1eb72603c56b75fdfc1c770add9b16330f319e615dc1216fb99533f59329c971"
+    },
+    {
+      "path": "cybersecurity/awesome-hacking/catalog.json",
+      "sha256": "f21cb49bd6e0fb179d2a7ef187f19356bd80fcae65a0d37b3853ca873842af29"
     },
     {
       "path": "cybersecurity/consolidation.json",
@@ -314,7 +326,7 @@
     },
     {
       "path": "cybersecurity/cracker/README.md",
-      "sha256": "f32a0f0bee67cd3d875cf4f85ade8a5d668d295e67f4f55dbed6ac8525f9dde3"
+      "sha256": "1580c1dd607998f8179e6278282c2d8f446a007e89575b8e772a850de4e1a592"
     },
     {
       "path": "cybersecurity/cracker/attacks.mjs",
@@ -357,6 +369,10 @@
       "sha256": "6f9f1f12d2217c3dc9aec14f9a21636804f278a351c31d28d8fd8945b80ab982"
     },
     {
+      "path": "cybersecurity/lecture-tools-and-coursework/batch-transcribe.mjs",
+      "sha256": "73d5e87f50444b8bf485c5c575befe7f0fa48cf993d9cfdb8ab6c9f9a29497c5"
+    },
+    {
       "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/README.md",
       "sha256": "287c360b84856416a7834dfaf3750bad9b13a5802d2afe0cc905e42bb4a25f12"
     },
@@ -389,12 +405,20 @@
       "sha256": "76ba7d4da8848159dc6c68bfe341072074666643c85258dac710f0c2a3eb519b"
     },
     {
+      "path": "cybersecurity/lecture-tools-and-coursework/knowledge.mjs",
+      "sha256": "19cddd5cb18a8ea9c9e537d636a4c9acd34039e1ea4970c4ba5783e34c1df229"
+    },
+    {
       "path": "cybersecurity/lecture-tools-and-coursework/package.json",
       "sha256": "cc701067a5b7bde5741d50a7c0c164159c93d124a55f15713c1be6dca09499c6"
     },
     {
       "path": "cybersecurity/lecture-tools-and-coursework/scripts/validate-course.mjs",
       "sha256": "e2c65d89c8f22803949f886b914b5427ea21f135549dcad35601f4152a3828c9"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/test/knowledge.test.mjs",
+      "sha256": "dae4a6d75863ca502f4d865e9502bafd5af4d4437e8d7df3a753840be3e8d720"
     },
     {
       "path": "cybersecurity/lecture-tools-and-coursework/test/media-boundary.test.mjs",
@@ -426,7 +450,7 @@
     },
     {
       "path": "cybersecurity/password-lab/README.md",
-      "sha256": "a56b1e3df707bd153c4aaf75f7e8d354dfd98a5a60ed738e1698bdcebef45476"
+      "sha256": "ddb480ac774179355ea855b40f94790bdf36a8276a96c3bdc039e17eec86a4a6"
     },
     {
       "path": "cybersecurity/password-lab/formulas.mjs",
@@ -458,11 +482,11 @@
     },
     {
       "path": "cybersecurity/skills/authorized-assessment-extraction/SKILL.md",
-      "sha256": "439fd0b83343fae17bd167327b1ee1cc7b86317c0123ad7ea785536a01f3dedd"
+      "sha256": "57110918e294695c23bcded64a07893a3277753914408a99583c6c73495d0655"
     },
     {
       "path": "cybersecurity/skills/networking-course/SKILL.md",
-      "sha256": "c8c48af956f3bf1d181b0f5df492cb3cf9da8c1af1a64e6857731388d6cb2e1c"
+      "sha256": "b7e6f1ae058d8df5d8e7bbc40bd0f748ff3feb621290613e12705a3ca9e27e44"
     },
     {
       "path": "cybersecurity/validation.json",
@@ -777,6 +801,18 @@
       "sha256": "f011c355e4e638eb867cbcebe0afc92b061f7255c7aa052b59af0d46f9cda97a"
     },
     {
+      "path": "docs/reference-catalogs/LICENSE-awesome-python",
+      "sha256": "40adf29211f429da45be3e92cf2c4955f980e5d39d82b6c49fff8ccd18bad5ec"
+    },
+    {
+      "path": "docs/reference-catalogs/awesome-python-catalog.json",
+      "sha256": "d7a82c17c7f35e9a8394839deebbeefc7791288fe54a2f05c92f079c5462351c"
+    },
+    {
+      "path": "docs/reference-catalogs/awesome-python.md",
+      "sha256": "661dd281c4f03e031aaca4f2113f47bb0b68e23823242411d823a785bb60d38f"
+    },
+    {
       "path": "docs/references.md",
       "sha256": "78280736aec9eb6a90a7db592c448b07be129b229d6f25b4739eb7f8ca9954ae"
     },
@@ -986,7 +1022,7 @@
     },
     {
       "path": "pyproject.toml",
-      "sha256": "5c232be51b9556bba82409d76e29a52d3378b4caad657b666da0a88d956b7a04"
+      "sha256": "185d2e65f759d1998bbfe6b840f7fc33d4ade1c1a70d1150759d1218a5d786bc"
     },
     {
       "path": "r/convert_python_memory_db.R",
@@ -1127,6 +1163,10 @@
     {
       "path": "schemas/case.schema.json",
       "sha256": "2ef5e62deba99d62d21b6ce8b09b6b5164f6bcbe698a09b49f24365a8de91c6c"
+    },
+    {
+      "path": "schemas/catalog.schema.json",
+      "sha256": "ed0a48b4f72d20af6dc7a5197c2597a17014ee31a9aa71170c625355dae6b009"
     },
     {
       "path": "schemas/claim.record.schema.json",
@@ -1321,6 +1361,10 @@
       "sha256": "b70a9087fcf611dffa2b3b73a57984ae55f794526b9e874409b7bb197b12bd22"
     },
     {
+      "path": "tests/test_catalog.py",
+      "sha256": "12ae825e205ecef6922c67b5ed09851f0ed9d8887fab1c5b1fcd05e2c5c36fa2"
+    },
+    {
       "path": "tests/test_causal_paths.py",
       "sha256": "007fb68a2e42d14eaef4849ecddd4a6f9eda600b7e4e7b6e34f4b1924075f9c2"
     },
@@ -1421,6 +1465,10 @@
       "sha256": "3eea023f996b66b491c6d1ff9d67c0200db47922e78b6b767d47145f59b1a82a"
     },
     {
+      "path": "tests/test_link_digest.py",
+      "sha256": "c634ffcd980f44c20833b6aadc69b0442ffe7bdb064ec0d52933b588ff1de557"
+    },
+    {
       "path": "tests/test_live_event_verification.py",
       "sha256": "7ed06dd8e43008c0d12fae1bed97f1d30e01b44e9622ff284dbe18301210d1e7"
     },
@@ -1443,6 +1491,10 @@
     {
       "path": "tests/test_microsoft_intune.py",
       "sha256": "7866cb8aa1ae337693bb57f6cbd289a6121f644ce402efa517b1d0e6c2ea0302"
+    },
+    {
+      "path": "tests/test_open_links.py",
+      "sha256": "56b382ee431c3739df3bf207b3e24f94fbdd8378e0b9d5510acc7f9118d496b6"
     },
     {
       "path": "tests/test_os_sandbox.py",
@@ -1765,6 +1817,10 @@
       "sha256": "7b760bc63c5c9449f8b4eb128c10032680acb0b9930822200eba6d757e940ae2"
     },
     {
+      "path": "vessell/catalog.py",
+      "sha256": "6935a50eee997dd62ff3399dbfe56b43f56ac36a841793749e046fd7ff950575"
+    },
+    {
       "path": "vessell/chat_duel.py",
       "sha256": "35f5859978600ebbd1910be54235a9ae6282ae682effdf64e85f12141b8e5c73"
     },
@@ -1821,6 +1877,10 @@
       "sha256": "714ca708dc66694b58184a7a0317c3f5037d4e01091477143ec687c84d8a29ec"
     },
     {
+      "path": "vessell/hf_local.py",
+      "sha256": "71b5edfd04d6a6528d44141f508aa6ca05b9c92ad34c8da1eea5cf33f8b060b0"
+    },
+    {
       "path": "vessell/hockey_heatmap.py",
       "sha256": "135949f1c8ade6c1b2e0c2ce075bff884c253eabb0eae8222c0bf028c09d1817"
     },
@@ -1835,6 +1895,10 @@
     {
       "path": "vessell/idea_loop.py",
       "sha256": "7d903e8abe497fce21fdb12411475bd0a9776e53629b55d1145e2ab79468497b"
+    },
+    {
+      "path": "vessell/link_digest.py",
+      "sha256": "c4657a9bb9d462a8b3a2a8dbcf654580549545889658034f6a4cc1f2f38702cd"
     },
     {
       "path": "vessell/loop_models.py",
@@ -1859,6 +1923,10 @@
     {
       "path": "vessell/name_search.py",
       "sha256": "9ec210a7943fcbba89d1f238aadba00ff06628a84f95a0010f0e0fe5d0d58715"
+    },
+    {
+      "path": "vessell/open_links.py",
+      "sha256": "a976e325b703cc1be98897c7df7e46546f36de8b2e215f8c956dfd38e8671c84"
     },
     {
       "path": "vessell/phase0_loop.py",
