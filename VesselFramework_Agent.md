@@ -162,6 +162,10 @@ Open `http://127.0.0.1:8000/` for the **Control Room**. It displays the action q
 ## Model-Mediated Analyst Agent
 
 `vesselframework_agent.py` supports bounded, read-only public-web analysis. It does not execute local commands, authenticate to remote systems, bypass access controls, or establish facts without provenance.
+Each outbound public-web search or page fetch requires interactive approval of
+the exact query or URL; non-interactive calls are blocked. Page fetches reject
+non-global addresses, pin the validated address for the connection, and do not
+follow redirects.
 
 ```bash
 .venv/bin/python vesselframework_agent.py --dry-run --case example_case.json
