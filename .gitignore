@@ -9,6 +9,10 @@ __pycache__/
 frontend/node_modules/
 frontend/.next/
 frontend/*.tsbuildinfo
+cybersecurity/node_modules/
+cybersecurity/*/node_modules/
+cybersecurity/*/runs/
+cybersecurity/*/*/runs/
 .env.*
 *.sqlite
 *.sqlite-shm

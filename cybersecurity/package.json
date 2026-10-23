@@ -1,0 +1,17 @@
+{
+  "name": "vessell-personal-cybersecurity",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test password-lab/test/*.test.mjs cracker/test/*.test.mjs lecture-tools-and-coursework/test/*.test.mjs",
+    "validate:course": "node lecture-tools-and-coursework/scripts/validate-course.mjs"
+  },
+  "dependencies": {
+    "argon2": "^0.45.1",
+    "bcrypt": "^6.0.0"
+  }
+}

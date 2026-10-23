@@ -308,3 +308,12 @@ tools retain their entry points and tests. The original paper, source logs,
 six-pillar skills and licences remain at their established paths.
 Historical game experiments are described separately in
 [game integration](docs/game-integration.md); they are not the live campaign.
+
+### Cybersecurity coursework toolkit
+
+[cybersecurity/](cybersecurity/README.md) is a separate, owner-led Node.js
+project (password-lab exercises, an offline hash cracker, and a scoped
+evidence-collection toolkit) integrated from local coursework. It has its own
+`package.json`/tests and is not wired into the Python `vessell` package. See
+its README for authorization requirements before running any of its tools;
+`node_modules/` and generated `runs/` output are git-ignored.

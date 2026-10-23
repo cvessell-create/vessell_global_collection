@@ -1,0 +1,21 @@
+{
+  "owner": "Christopher Ray Vessell",
+  "copiedAtLocalDate": "2026-10-21",
+  "copyValidation": "Byte-for-byte equal to OneDrive originals",
+  "files": [
+    {
+      "file": "Vessell_Case_Policy_Transform.docx",
+      "original": "/Users/christophervessell/Library/CloudStorage/OneDrive-SaintLouisUniversity/Vessell_Case_Policy_Transform.docx",
+      "sha256": "83c13aecd0156c6e4929998e6947199353d6c7a620034c624f0c5a56868bab78"
+    },
+    {
+      "file": "Vessell_Policy_Bridge_MFA_Design.docx",
+      "original": "/Users/christophervessell/Library/CloudStorage/OneDrive-SaintLouisUniversity/Vessell_Policy_Bridge_MFA_Design.docx",
+      "sha256": "0a17520d2fe7c31292679cd254617d470c3b4d81dc4bb583748f66c3f6123ca5"
+    }
+  ],
+  "sourceAccess": "Local DOCX text and case-policy equation XML inspected; original source code and historical exhaustive outputs not supplied or rerun",
+  "derivative": "../password-lab/formulas.mjs",
+  "historicalResults": "Owner-source claims, distinct from new lab test results",
+  "memorySearch": "Recent formula text search (7 days) and formula-related session metadata search (30 days) returned 0 matches; formula attribution here uses the attached primary documents."
+}

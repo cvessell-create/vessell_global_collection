@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-21",
+  "root": "/Users/christophervessell/cybersecurity",
+  "ownerApproved": "Move toolkit, update references, copy original DOCX documents",
+  "moved": {
+    "from": "/Users/christophervessell/Documents/lecture-tools-and-coursework",
+    "to": "/Users/christophervessell/cybersecurity/lecture-tools-and-coursework"
+  },
+  "copied": ["author-sources/Vessell_Case_Policy_Transform.docx", "author-sources/Vessell_Policy_Bridge_MFA_Design.docx"],
+  "installedSkills": [
+    "/Users/christophervessell/.copilot/skills/authorized-assessment-extraction/SKILL.md",
+    "/Users/christophervessell/.copilot/skills/networking-course/SKILL.md"
+  ],
+  "skillsPolicy": "Installed discovery files remain under ~/.copilot/skills with updated program/course paths; snapshots also stored under this root.",
+  "historicalEvidence": "Original session media/model/cache remain untouched. Copied lecture sources and offline raw-response replay are under this root. Prior manifest paths are historical and not rewritten.",
+  "notPerformed": ["Publication", "Live account cracking", "External network testing", "Migration or execution of the separate MFA vault design"]
+}
