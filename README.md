@@ -26,10 +26,9 @@ Superseded setup notes, demonstration skills and reports are in the
 [GitHub agent integration](docs/github-agent-integration.md) |
 [Review workspace](docs/ambient-workflows.md)
 
-## Product focus: personal and family protection
+## Product focus: 
 
-VessellFramework is being developed as a **personal and family privacy,
-safety and rights agent**. It will organize evidence, research options and
+It will organize evidence, research options and
 prepare responses for human review. Evidence analysis is its supporting engine.
 
 The [protection guide](docs/personal-family-protection-guide.md) is a working
