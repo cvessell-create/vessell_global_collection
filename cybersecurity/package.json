@@ -8,6 +8,7 @@
   },
   "scripts": {
     "test": "node --test password-lab/test/*.test.mjs cracker/test/*.test.mjs mfa-lab/test/*.test.mjs lecture-tools-and-coursework/test/*.test.mjs",
+    "test:metadata-context": "node --test mfa-lab/metadata-lab/test/*.test.mjs",
     "validate:course": "node lecture-tools-and-coursework/scripts/validate-course.mjs"
   },
   "dependencies": {

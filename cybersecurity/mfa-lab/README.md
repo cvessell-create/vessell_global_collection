@@ -41,6 +41,44 @@ inputs. It does not validate production readiness, timing uniformity, durable
 state, concurrency, denial-of-service resistance, or resistance to online
 guessing.
 
+## Local Finder metadata research extension
+
+`metadata-lab/` demonstrates a bounded evidence workflow for local `.DS_Store`
+files. It reuses a format decoder, labels the `dscl` Boolean meaning as a
+reverse-engineered community interpretation (not an Apple specification), and
+leaves other records uninterpreted. The JSON report records the source byte
+count and SHA-256, decoder version, interpretation source, and read-only
+boundary. Folder-entry names are redacted by default; `--include-entry-names`
+is an explicit opt-in. The original file is never rewritten or uploaded.
+
+This is a provenance and interpretation exercise, not a new MFA factor.
+Filesystem metadata is local, platform-specific, mutable, and not proof of
+identity, authorization, device integrity, or user intent. It cannot change
+the proposed MFA gate. `metadata-context.mjs` keeps its summary separate and
+uses the case-policy implementation only to create a display-only derivative
+of an included ASCII entry name. The source name and decoded record remain
+unchanged; Unicode names are rejected rather than silently normalized.
+
+Install the pinned Python decoder dependencies in the cybersecurity Python
+environment, then run the reader from this directory:
+
+```sh
+python3 -m pip install -r metadata-lab/requirements.txt
+python3 metadata-lab/decode_ds_store.py /path/to/.DS_Store
+python3 metadata-lab/decode_ds_store.py /path/to/.DS_Store \
+  --include-entry-names --out /path/to/new-report.json
+node metadata-lab/analyze-report.mjs /path/to/new-report.json '{"case":{"1":1}}'
+python3 -m unittest discover -s metadata-lab/test -p 'test_*.py'
+node --test metadata-lab/test/*.test.mjs
+```
+
+The reader limits inputs to 4 MiB and 20,000 records, refuses symlinks, checks
+that the file did not change during decoding, and refuses to overwrite an
+existing report. Decoder attribution and license details are in
+[`metadata-lab/ATTRIBUTION.md`](./metadata-lab/ATTRIBUTION.md). Only the cited
+`dscl` Boolean record receives an interpretation; unknown records remain data,
+not inferred security findings.
+
 Run the local tests from `cybersecurity/`:
 
 ```sh
