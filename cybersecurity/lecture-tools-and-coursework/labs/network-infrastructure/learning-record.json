@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "title": "Assessing the Physical and Logical Network Infrastructure",
+  "student": "Christopher R. Vessell",
+  "source": {
+    "publisher": "Jones & Bartlett Learning / Hatsize",
+    "url": "https://jbl-lti.hatsize.com/",
+    "accessedAt": "2026-10-25",
+    "opened": ["Introduction", "Section 1: Hands-On Demonstration", "Part 1: Access the Default Gateway Router"],
+    "method": "Read the shared authenticated browser lab guide. This record paraphrases the workflow; it does not copy the complete guide.",
+    "scope": "User-operated course virtual lab; no router commands or connectivity tests performed by the portfolio builder."
+  },
+  "introduction": {
+    "role": "Network engineer documenting physical and logical infrastructure",
+    "environment": ["vWorkstation: Windows Server 2019", "router1: Quagga on Ubuntu", "router2: Quagga on Ubuntu", "pfSense router/firewall"],
+    "workflow": ["Inspect local workstation configuration", "Identify the default gateway", "Inspect adjacent routers and interfaces", "Document IP networks, routes and neighbor mappings"],
+    "sectionOneParts": ["Access the default gateway router", "Collect physical, data link and network information for Quagga routers", "Collect physical, data link and network information for pfSense"],
+    "tools": ["Command Prompt", "PuTTY", "Network Documentation spreadsheet", "pfSense browser interface"]
+  },
+  "steps": [
+    {
+      "id": "workstation-ip",
+      "title": "Document vWorkstation IP configuration",
+      "command": "ipconfig",
+      "status": "pending",
+      "expectedEvidence": "Screenshot of the Student adapter IP configuration; IPv4 address, subnet mask and default gateway entered into Network Documentation.",
+      "observations": "",
+      "studentExplanation": "",
+      "evidence": []
+    },
+    {
+      "id": "workstation-arp",
+      "title": "Inspect vWorkstation ARP cache",
+      "command": "arp; then arp -a (separate commands)",
+      "status": "pending",
+      "expectedEvidence": "Screenshot of the Student interface ARP cache; gateway IP-to-MAC mapping if present.",
+      "observations": "",
+      "studentExplanation": "",
+      "evidence": []
+    },
+    {
+      "id": "gateway-connectivity",
+      "title": "Check the lab default gateway",
+      "command": "Use the guide's ping command after confirming the Student adapter gateway.",
+      "status": "pending",
+      "expectedEvidence": "Actual command output recording target, packets sent/received/lost and timing.",
+      "observations": "",
+      "studentExplanation": "",
+      "evidence": []
+    },
+    {
+      "id": "router1-console",
+      "title": "Connect to router1 using the guide's PuTTY settings",
+      "command": "Read remaining Part 1 connection instructions before connecting.",
+      "status": "pending",
+      "expectedEvidence": "Required router1 console screenshot, excluding credentials.",
+      "observations": "",
+      "studentExplanation": "",
+      "evidence": []
+    },
+    {
+      "id": "router1-network",
+      "title": "Document router1 interfaces, routes and ARP",
+      "command": "Follow Section 1 Part 2.",
+      "status": "pending",
+      "expectedEvidence": "Required route and ARP screenshots plus interface information in the spreadsheet.",
+      "observations": "",
+      "studentExplanation": "",
+      "evidence": []
+    },
+    {
+      "id": "router2-network",
+      "title": "Document router2 interfaces, routes and ARP",
+      "command": "Follow Section 1 Part 2.",
+      "status": "pending",
+      "expectedEvidence": "Required route and ARP screenshots plus interface information in the spreadsheet.",
+      "observations": "",
+      "studentExplanation": "",
+      "evidence": []
+    },
+    {
+      "id": "pfsense-network",
+      "title": "Document pfSense interfaces, routes and ARP",
+      "command": "Follow Section 1 Part 3.",
+      "status": "pending",
+      "expectedEvidence": "Required pfSense route and ARP screenshots plus interface information.",
+      "observations": "",
+      "studentExplanation": "",
+      "evidence": []
+    }
+  ],
+  "troubleshooting": [],
+  "nextStep": "In vWorkstation, open Network Documentation, minimize it, open Command Prompt and run ipconfig. Inspect the Student adapter before continuing.",
+  "review": "Student review pending; no completed lab tasks recorded."
+}

@@ -4,7 +4,74 @@ Personal, local-only project. Nothing here is automatically published or added
 to VessellFramework. The program uses Node built-ins; no npm packages are required.
 Run `node toolkit.mjs --help` and `npm test` from this folder.
 
+## Week 1 portfolio and question demonstration
+
+The [ten supplied questions and draft responses](./portfolio/questions.json)
+cover Chapters 1 and 2. Responses are assistant-drafted explanations for owner
+review, separate from the script's quoted retrieval results. Opened primary
+references and access limits are recorded in [research.json](./portfolio/research.json).
+
+Build a **new**, self-contained professor-facing portfolio:
+
+```sh
+npm run portfolio -- --out /path/to/new-week-1-portfolio
+```
+
+The builder runs the toolkit tests, indexes the preserved course sources,
+checks manually selected slide timestamps, and writes a printable offline HTML
+portfolio, measured JSON results, a source-code bundle, a synthetic demo and a
+SHA-256 manifest. The output stays a review draft; it does not attest to student
+approval, upload, or publish anything. Open the HTML and review its exact contents
+before sharing. Browser Print / Save as PDF provides a single-document alternative.
+Use your archive utility to ZIP the output folder if the upload accepts ZIP files.
+
+The bundle intentionally excludes full instructor transcripts/slides, private
+source records, recordings, credentials and model weights. Brief evidence
+excerpts retain attribution. Publisher/instructor material is not relicensed
+under the code license.
+
+```sh
+# Offline synthetic demonstration, including inside the shared toolkit folder:
+node knowledge.mjs build --course portfolio/demo-course --out demo-index.json
+node knowledge.mjs ask --index demo-index.json --prompt "What is packet switching?"
+
+# Real course sources, available in the owner's private workspace:
+node knowledge.mjs build --course courses/networking --out week-1-index.json
+node knowledge.mjs ask --index week-1-index.json \
+  --prompt "What is Unified Communications (UC), and how does it streamline business communication?"
+
+# Reuse the existing duration-checked transcription command on a local media folder:
+node batch-transcribe.mjs /path/to/media /path/to/model.bin /path/to/new-output-root
+```
+
+The coursework retrieval and portfolio scripts use Node built-ins, not an LLM
+or hosted inference. Whisper itself is neural speech recognition. Development
+and draft responses used AI assistance; this is not a claim of AI-free authorship.
+BM25 ranks lexical matches, not answer correctness, sufficiency or mastery.
+Neither query seeding nor an accessible recording index demonstrates injection
+or exploitation of an attack surface.
+
 ## What is implemented
+
+### Interactive network lab portfolio
+
+The [network lab skill](../../.github/skills/network-lab-portfolio/SKILL.md)
+guides the JBL physical/logical infrastructure lab. The editable
+[learning record](./labs/network-infrastructure/learning-record.json) starts
+with all hands-on tasks pending. Add actual observations, the student's
+explanations and relative paths to exported screenshots or command output.
+Never include lab passwords or session tokens.
+
+```sh
+npm run portfolio:lab -- \
+  --record labs/network-infrastructure/learning-record.json \
+  --out /path/to/new-lab-portfolio
+```
+
+The builder produces an offline HTML portfolio, record snapshot, copied evidence
+and a manifest. It requires evidence for observed steps, refuses existing output
+directories, and makes no network connections or VM changes. Lab screenshots
+and command output must be collected during the student's actual work.
 
 | Command | Behavior |
 |---|---|
@@ -95,7 +162,7 @@ validated against the platform schema; a generic adapter is not universal access
 
 Outputs include a manifest, source hashes, selected observations, original local
 bytes or search responses, and source-separated speech/other-index text.
-Hashes establish byte identity, not truth or permission.
+Hashes establish byte identity.
 Search JSON includes queried words, counts, raw responses, query-limit status,
 and `NOT_VERIFIED` completeness. A failed request fails the run explicitly.
 Partial output remains labeled failed; do not treat it as a finished transcript.
