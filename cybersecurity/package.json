@@ -7,7 +7,7 @@
     "node": ">=22"
   },
   "scripts": {
-    "test": "node --test password-lab/test/*.test.mjs cracker/test/*.test.mjs lecture-tools-and-coursework/test/*.test.mjs",
+    "test": "node --test password-lab/test/*.test.mjs cracker/test/*.test.mjs mfa-lab/test/*.test.mjs lecture-tools-and-coursework/test/*.test.mjs",
     "validate:course": "node lecture-tools-and-coursework/scripts/validate-course.mjs"
   },
   "dependencies": {

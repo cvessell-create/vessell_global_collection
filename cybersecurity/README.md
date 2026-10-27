@@ -8,6 +8,9 @@ authorized by the presence of these files.
 
 - [Offline password dictionary lab](./password-lab/README.md): working synthetic
   demonstration using the owner's ASCII case/symbol policy formulas.
+- [Offline MFA model and TOTP lab](./mfa-lab/README.md): a proposed Boolean
+  gate model and synthetic TOTP interoperability/replay tests; not production
+  authentication.
 - [Offline hash cracker](./cracker/README.md): real, dependency-free cracker for
   self-created or explicitly authorized hashes (md5/sha-family/ntlm/pbkdf2/scrypt;
   wordlist, rules and mask attacks) with authorization and system-path guardrails.
