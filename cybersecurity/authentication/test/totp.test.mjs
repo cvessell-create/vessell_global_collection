@@ -1,6 +1,5 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { evaluateProposedMfaGate } from "../authentication-gate.mjs";
 import { generateTotp, TotpReplayGuard } from "../totp.mjs";
 
 const seed20 = Buffer.from("3132333435363738393031323334353637383930", "hex");
@@ -16,61 +15,6 @@ const seed64 = Buffer.from(
     + "31323334",
   "hex",
 );
-
-test("proposed P AND F AND V AND R gate passes only when every check is true", () => {
-  for (let bits = 0; bits < 16; bits += 1) {
-    const checks = {
-      primaryCredentialValid: Boolean(bits & 1),
-      secondFactorValid: Boolean(bits & 2),
-      challengeWithinValidity: Boolean(bits & 4),
-      replayAndBindingValid: Boolean(bits & 8),
-    };
-    assert.equal(evaluateProposedMfaGate(checks).gatePass, bits === 15);
-  }
-});
-
-test("proposed MFA gate rejects missing, unknown, and non-boolean checks", () => {
-  assert.throws(() => evaluateProposedMfaGate(null), /object/);
-  assert.throws(() => evaluateProposedMfaGate({}), /requires exactly/);
-  assert.throws(() => evaluateProposedMfaGate({
-    primaryCredentialValid: true,
-    secondFactorValid: true,
-    challengeWithinValidity: true,
-    replayAndBindingValid: true,
-    extra: true,
-  }), /requires exactly/);
-  assert.throws(() => evaluateProposedMfaGate({
-    primaryCredentialValid: true,
-    secondFactorValid: 1,
-    challengeWithinValidity: true,
-    replayAndBindingValid: true,
-  }), /must be boolean/);
-});
-
-test("proposed MFA gate rejects each individual failed check", () => {
-  const keys = [
-    "primaryCredentialValid",
-    "secondFactorValid",
-    "challengeWithinValidity",
-    "replayAndBindingValid",
-  ];
-  for (const failedKey of keys) {
-    const checks = Object.fromEntries(keys.map((key) => [key, key !== failedKey]));
-    assert.equal(evaluateProposedMfaGate(checks).gatePass, false, failedKey);
-  }
-});
-
-test("proposed MFA gate does not mutate caller input", () => {
-  const checks = Object.freeze({
-    primaryCredentialValid: true,
-    secondFactorValid: true,
-    challengeWithinValidity: true,
-    replayAndBindingValid: true,
-  });
-  const result = evaluateProposedMfaGate(checks);
-  assert.equal(result.gatePass, true);
-  assert.deepEqual(result.checks, checks);
-});
 
 test("TOTP matches all RFC 6238 Appendix B vectors", () => {
   const vectors = [

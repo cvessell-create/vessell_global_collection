@@ -1,4 +1,4 @@
-import { measure, transform } from "../../password-lab/formulas.mjs";
+import { measure, transform } from "../password-lab/formulas.mjs";
 
 const SHA256 = /^[a-f0-9]{64}$/;
 

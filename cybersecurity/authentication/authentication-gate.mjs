@@ -2,7 +2,8 @@ const REQUIRED_CHECKS = Object.freeze([
   "primaryCredentialValid",
   "secondFactorValid",
   "challengeWithinValidity",
-  "replayAndBindingValid",
+  "replayValid",
+  "challengeStateValid",
 ]);
 
 export function evaluateProposedMfaGate(checks) {
@@ -21,7 +22,7 @@ export function evaluateProposedMfaGate(checks) {
   }
 
   return {
-    model: "proposed-PFVR",
+    model: "proposed-PFVRC",
     gatePass: REQUIRED_CHECKS.every((key) => checks[key]),
     checks: Object.fromEntries(REQUIRED_CHECKS.map((key) => [key, checks[key]])),
   };

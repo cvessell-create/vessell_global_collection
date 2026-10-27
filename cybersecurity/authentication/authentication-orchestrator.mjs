@@ -1,10 +1,13 @@
 import {
   randomBytes,
-  scryptSync,
+  scrypt,
   timingSafeEqual,
 } from "node:crypto";
+import { promisify } from "node:util";
 import { evaluateProposedMfaGate } from "./authentication-gate.mjs";
 import { TotpReplayGuard } from "./totp.mjs";
+
+const scryptAsync = promisify(scrypt);
 
 const CHALLENGE_TTL_MS = 120_000;
 const SESSION_TTL_MS = 300_000;
@@ -16,7 +19,12 @@ const SCRYPT_OPTIONS = Object.freeze({
   maxmem: 64 * 1024 * 1024,
 });
 const DUMMY_SALT = randomBytes(16);
-const DUMMY_HASH = scryptSync("non-account-dummy-password", DUMMY_SALT, 32, SCRYPT_OPTIONS);
+const DUMMY_HASH = scryptAsync(
+  "non-account-dummy-password",
+  DUMMY_SALT,
+  32,
+  SCRYPT_OPTIONS,
+);
 
 function validateNow(now) {
   if (!Number.isSafeInteger(now) || now < 0
@@ -38,7 +46,7 @@ function passwordBytes(password) {
 }
 
 function passwordHash(password, salt) {
-  return scryptSync(password, salt, 32, SCRYPT_OPTIONS);
+  return scryptAsync(password, salt, 32, SCRYPT_OPTIONS);
 }
 
 function safeEqual(left, right) {
@@ -47,10 +55,11 @@ function safeEqual(left, right) {
 
 export class VessellAuthOrchestrator {
   #users = new Map();
+  #registeringUsers = new Set();
   #challenges = new Map();
   #sessions = new Map();
 
-  registerSyntheticUser(username, password, totpSecret) {
+  async registerSyntheticUser(username, password, totpSecret) {
     if (typeof username !== "string" || username.length < 1 || username.length > 128) {
       throw new Error("Synthetic username must contain 1..128 characters");
     }
@@ -58,21 +67,35 @@ export class VessellAuthOrchestrator {
     if (!(totpSecret instanceof Uint8Array) || totpSecret.byteLength === 0) {
       throw new Error("Synthetic TOTP secret must be a non-empty byte array");
     }
-    if (this.#users.has(username)) {
+    if (this.#users.has(username) || this.#registeringUsers.has(username)) {
       throw new Error("Synthetic user already exists");
     }
 
+    this.#registeringUsers.add(username);
     const salt = randomBytes(16);
-    this.#users.set(username, {
-      salt,
-      passwordHash: passwordHash(passwordInput, salt),
-      totp: new TotpReplayGuard(totpSecret),
-    });
+    const secretCopy = Buffer.from(totpSecret);
+    try {
+      const hash = await passwordHash(passwordInput, salt);
+      this.#users.set(username, {
+        salt,
+        passwordHash: hash,
+        totp: new TotpReplayGuard(secretCopy),
+      });
+    } finally {
+      this.#registeringUsers.delete(username);
+    }
   }
 
-  beginLogin(username, password, now = Date.now()) {
+  async beginLogin(username, password, now = Date.now()) {
     validateNow(now);
-    const passwordInput = passwordBytes(password);
+    let passwordInput;
+    let malformedPassword = false;
+    try {
+      passwordInput = passwordBytes(password);
+    } catch {
+      passwordInput = Buffer.from("invalid-synthetic-password", "utf8");
+      malformedPassword = true;
+    }
     if (typeof username !== "string" || username.length < 1 || username.length > 128) {
       return { status: "DENIED" };
     }
@@ -80,10 +103,10 @@ export class VessellAuthOrchestrator {
     this.#removeExpired(now);
     const user = this.#users.get(username);
     const salt = user?.salt ?? DUMMY_SALT;
-    const expected = user?.passwordHash ?? DUMMY_HASH;
-    const candidateHash = passwordHash(passwordInput, salt);
+    const expected = user?.passwordHash ?? await DUMMY_HASH;
+    const candidateHash = await passwordHash(passwordInput, salt);
     const validPassword = safeEqual(candidateHash, expected);
-    if (!user || !validPassword) return { status: "DENIED" };
+    if (!user || malformedPassword || !validPassword) return { status: "DENIED" };
     if (this.#challenges.size >= MAX_ACTIVE_RECORDS) {
       return { status: "CAPACITY_LIMIT" };
     }
@@ -99,11 +122,13 @@ export class VessellAuthOrchestrator {
 
   completeLogin(challengeId, code, now = Date.now()) {
     validateNow(now);
+    this.#removeExpired(now);
     if (!validIdentifier(challengeId)) return { status: "DENIED" };
     const challenge = this.#challenges.get(challengeId);
     if (!challenge) return { status: "DENIED" };
 
-    this.#challenges.delete(challengeId);
+    const challengeConsumed = this.#challenges.delete(challengeId);
+    if (!challengeConsumed) return { status: "DENIED" };
     const withinValidity = now >= challenge.createdAt && now <= challenge.expiresAt;
     if (!withinValidity) return { status: "DENIED" };
 
@@ -114,7 +139,8 @@ export class VessellAuthOrchestrator {
       primaryCredentialValid: true,
       secondFactorValid: factor.accepted,
       challengeWithinValidity: withinValidity,
-      replayAndBindingValid: factor.accepted && factor.matchedCounter !== null,
+      replayValid: factor.accepted && factor.matchedCounter !== null,
+      challengeStateValid: challengeConsumed,
     });
     if (!gate.gatePass) return { status: "DENIED" };
     if (this.#sessions.size >= MAX_ACTIVE_RECORDS) {

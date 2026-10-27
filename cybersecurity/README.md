@@ -1,57 +1,41 @@
-# Christopher Vessell - personal cybersecurity workspace
+# Vessell Framework: Cybersecurity
 
-Private owner-led coursework and portfolio preparation. This is not an official
-professor-supplied toolkit. No publication, network testing or account access is
-authorized by the presence of these files.
+Private owner-led coursework and engineering workspace. These components are
+not a professor-supplied toolkit or a production authentication service. Network
+testing and account access require separately supplied authorization and scope.
 
-## Start here
+## Components
 
-- [Offline password dictionary lab](./password-lab/README.md): working synthetic
-  demonstration using the owner's ASCII case/symbol policy formulas.
-- [Offline MFA model and TOTP lab](./mfa-lab/README.md): a proposed Boolean
-  gate model and synthetic TOTP interoperability/replay tests; not production
-  authentication.
-- [Offline hash cracker](./cracker/README.md): real, dependency-free cracker for
-  self-created or explicitly authorized hashes (md5/sha-family/ntlm/pbkdf2/scrypt;
-  wordlist, rules and mask attacks) with authorization and system-path guardrails.
-- [Assessment/extraction toolkit](./lecture-tools-and-coursework/README.md):
-  scoped webpage/index inspection, local transcription and evidence records.
+- [Authentication](./authentication/README.md): synthetic account orchestration,
+  TOTP, replay checks, and the proposed MFA gate.
+- [Password policy](./password-lab/README.md): ASCII case/symbol formulas and
+  synthetic password-policy evaluation.
+- [Metadata processing](./metadata-lab/README.md): read-only local `.DS_Store`
+  decoding and provenance-aware JSON output.
+- [Hash-cracking lab](./cracker/README.md): bounded local work against
+  self-created or explicitly authorized hashes, with authorization and
+  system-path guardrails.
+- [Assessment and extraction toolkit](./lecture-tools-and-coursework/README.md):
+  scoped webpage/index inspection, local transcription, and evidence records.
 - [Networking course](./lecture-tools-and-coursework/courses/networking/README.md):
-  Week 1 notes, sources and future-week organization.
-- [Original author source copies](./author-sources/): preserved DOCX documents.
-- [Skill snapshots](./skills/): convenience copies; installed skills remain in
-  `~/.copilot/skills/` for discovery.
-- [Consolidation record](./consolidation.json): moved/copied locations.
-- [Validation record](./validation.json): 60 passing tests and measured demos.
+  source-linked notes and course organization.
+- [Original author sources](./author-sources/): preserved source documents.
 
-## Professor guidance, as supplied by the owner
+## Architecture and validation
 
-The owner pasted a message attributed to Professor Mier on 2026-10-21.
-The message recommends a portfolio of modified applications of course learning,
-not line-by-line copies that give away answers. It describes a later threat
-hunting exercise: create a dictionary password cracker and test a deliberately
-easy-to-guess password with a self-created word list.
+See [architecture](./docs/architecture.md), [security model](./docs/security-model.md),
+and [test results](./docs/test-results.md). Run JavaScript tests with `npm test`,
+Python metadata tests with the command in the metadata README, and course
+validation with `npm run validate:course`.
 
-This is a summary of owner-provided correspondence, not independently verified
-faculty correspondence or an official assignment. No course prompt, grading
-rubric, professor program, actual target credentials or live test authorization
-was supplied. Certifications held by the owner were not supplied.
+Tests use synthetic credentials and local fixtures. The extraction toolkit's
+HTTP tests contact only their own loopback server. A passing test establishes
+behavior for its inputs; it is not a security certification or proof of
+coursework mastery.
 
-## Working practice
+## Coursework provenance
 
-Run the whole workspace's local test suite:
-
-```sh
-cd /Users/christophervessell/VessellFramework_Local_Rebuild/cybersecurity
-npm test
-npm run validate:course
-```
-
-The tests use synthetic credentials and local fixtures. The extraction toolkit's
-HTTP tests contact only their own loopback test server.
-
-Keep originals, generated interpretation, executable code and measured results
-separate. Use synthetic examples until an explicit authorized lab scope is given.
-When class work arrives, preserve it privately and build a separate, attributed
-implementation that demonstrates understanding without releasing answers.
-Skill/program setup is not evidence of course mastery or transcript accuracy.
+Course guidance described here is owner-provided context, not independently
+verified faculty correspondence or an official assignment. Preserve original
+course materials privately and keep authored implementations and source
+attribution distinct from supplied work.

@@ -92,6 +92,7 @@ def decode_file(
     source_path: str | Path,
     *,
     include_entry_names: bool = False,
+    interpret_dscl: bool = False,
 ) -> dict[str, Any]:
     path = Path(source_path)
     before = _file_identity(path)
@@ -125,7 +126,8 @@ def decode_file(
                 "value": _json_value(entry.value),
                 "interpretation": None,
             }
-            if entry.code == b"dscl" and type_code == "bool" and isinstance(entry.value, bool):
+            if (interpret_dscl and entry.code == b"dscl" and type_code == "bool"
+                    and isinstance(entry.value, bool)):
                 record["interpretation"] = INTERPRETATION_SOURCE.copy()
             records.append(record)
 
@@ -170,13 +172,22 @@ def main(argv: list[str] | None = None) -> int:
         help="Include folder-entry names; names are redacted by default for privacy",
     )
     parser.add_argument(
+        "--interpret-dscl",
+        action="store_true",
+        help="Attach the cited reverse-engineered interpretation to dscl booleans",
+    )
+    parser.add_argument(
         "--out",
         help="Write JSON to a new file; refuse to overwrite an existing file",
     )
     args = parser.parse_args(argv)
 
     try:
-        report = decode_file(args.source, include_entry_names=args.include_entry_names)
+        report = decode_file(
+            args.source,
+            include_entry_names=args.include_entry_names,
+            interpret_dscl=args.interpret_dscl,
+        )
         rendered = f"{json.dumps(report, indent=2, ensure_ascii=True)}\n"
         if args.out:
             destination = Path(args.out)

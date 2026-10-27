@@ -4,7 +4,7 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import test from "node:test";
-import { evaluateProposedMfaGate } from "../../authentication-gate.mjs";
+import { evaluateProposedMfaGate } from "../../authentication/authentication-gate.mjs";
 import {
   compareEntryNameWithAsciiPolicy,
   summarizeFinderMetadata,
@@ -50,7 +50,8 @@ test("metadata is summarized as context, not an authentication signal", () => {
       primaryCredentialValid: true,
       secondFactorValid: true,
       challengeWithinValidity: true,
-      replayAndBindingValid: true,
+      replayValid: true,
+      challengeStateValid: true,
       metadataContext: context,
     }),
     /exactly/,

@@ -31,7 +31,7 @@ class DecodeDsStoreTests(unittest.TestCase):
             make_store(path)
             original_hash = hashlib.sha256(path.read_bytes()).hexdigest()
 
-            report = decode_file(path, include_entry_names=True)
+            report = decode_file(path, include_entry_names=True, interpret_dscl=True)
 
             self.assertEqual(report["source"]["sha256"], original_hash)
             self.assertEqual(report["source"]["filename"], ".DS_Store")
@@ -58,6 +58,7 @@ class DecodeDsStoreTests(unittest.TestCase):
             self.assertTrue(all(record["entryName"] is None for record in report["records"]))
             self.assertTrue(all(record["entryNameStatus"] == "REDACTED_BY_DEFAULT"
                                 for record in report["records"]))
+            self.assertTrue(all(record["interpretation"] is None for record in report["records"]))
 
     def test_refuses_symlinks_oversize_and_malformed_inputs(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -87,7 +88,8 @@ class DecodeDsStoreTests(unittest.TestCase):
             make_store(source)
             script = Path(__file__).resolve().parents[1] / "decode_ds_store.py"
             first = subprocess.run(
-                [sys.executable, str(script), str(source), "--out", str(output)],
+                [sys.executable, str(script), str(source), "--interpret-dscl",
+                 "--out", str(output)],
                 capture_output=True,
                 text=True,
                 check=False,
