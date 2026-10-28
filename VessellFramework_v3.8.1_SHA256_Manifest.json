@@ -1,6 +1,6 @@
 {
   "package_version": "3.12.0",
-  "generated_utc": "2026-10-28T19:16:27.720292+00:00",
+  "generated_utc": "2026-10-28T19:40:40.572599+00:00",
   "runtime_state_claim": "UNVERIFIED/NOT APPLIED",
   "runtime_state_scope": "Historical private assistant-skill installation; distinct from verified local 3.12.0 software.",
   "files": [
@@ -414,7 +414,7 @@
     },
     {
       "path": "cybersecurity/lecture-tools-and-coursework/README.md",
-      "sha256": "995c1fc21ec24f6230ee59343cf7f4767d5fd92c3fcd9248f4c104b2f43f3671"
+      "sha256": "569e02d6b4d824b59fb0bd076a44b32061e35e6b097a4bea00574690c2b7eeb5"
     },
     {
       "path": "cybersecurity/lecture-tools-and-coursework/authorization.example.json",
@@ -426,7 +426,7 @@
     },
     {
       "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/README.md",
-      "sha256": "3454c7bd2e6656b9e208c3ce7521a3b39960396dcdc780a2860e1eceb421e8e6"
+      "sha256": "b0e9d459fcc4f99adc75ee820473474d93c764481812c4a2591cf6dcce89df99"
     },
     {
       "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/book-guide/chapter-map.json",
@@ -479,6 +479,22 @@
     {
       "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-02/source-record.json",
       "sha256": "d11fa4ea78ce8ac9ea91473716f4b32f33d3fd53200c2cf18924822098a36de1"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-03/knowledge.json",
+      "sha256": "145ece6e78d0d0eafaba78cddaf4b7a60c7329287fdb554dc6059ddb0527173d"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-03/notes.md",
+      "sha256": "4e8cdc12a96ea0170e5efa36c73b5a05dfd633da7bf5fd67dbf11cdfd4ac1918"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-03/response.md",
+      "sha256": "b629ba323b516f04913c33755607c5a65cf3bf6bcad6362ab0582a8cda6b8473"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-03/source-record.json",
+      "sha256": "8428b05ec87ebc659d00bab55468f76b651f55ab7504a7b60540f0c75f764500"
     },
     {
       "path": "cybersecurity/lecture-tools-and-coursework/knowledge.mjs",

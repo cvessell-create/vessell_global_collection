@@ -9,6 +9,17 @@ separate from licensed publisher material and preserved lecture sources.
 |---|---|---|
 | [01](./week-01/notes.md) | Communications evolution, business requirements, OSI/TCP-IP, switching and routing | Machine sources preserved; generated notes awaiting owner review |
 | [02](./week-02/notes.md) | Chapters 4-5: physical/data link, Ethernet, IP addressing and transport | Original notes, diagrams and concept JSON; selected-source review, exact course week NOT_VERIFIED |
+| [03](./week-03/notes.md) | TCP/UDP comparison, specialties, SYN floods and reflection/amplification | RFC-grounded draft plus timestamped paraphrases of owner-supplied video transcript; no audio verification; exact course week NOT_VERIFIED |
+
+## TCP/UDP discussion resource
+
+Open the [discussion response](week-03/response.md), [searchable notes](week-03/notes.md),
+[structured knowledge](week-03/knowledge.json) and
+[collection record](week-03/source-record.json). Video chapter links and
+timestamped paraphrases support revisiting the player. The owner supplied the
+transcript after initial browser failures; those attempts remain recorded.
+The existing index reads the notes automatically as assistant-written material.
+No new downloader, model install, account action or attack-testing tool is added.
 
 ## Chapter 4-5 concept resource
 

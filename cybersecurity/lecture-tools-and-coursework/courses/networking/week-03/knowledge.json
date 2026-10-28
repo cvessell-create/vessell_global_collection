@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "status": "ASSISTANT_AUTHORED_COURSEWORK_DRAFT",
+  "prompt": "Compare and contrast TCP and UDP. Do we still need both protocols? Why or why not? How are these protocols used in cyber attacks? Does UDP have a specialty? How about TCP?",
+  "source_record": "source-record.json",
+  "notes": "notes.md",
+  "response": "response.md",
+  "video_transcript_recovered": false,
+  "video_transcript_available": true,
+  "video_transcript_method": "OWNER_SUPPLIED_IN_CHAT; recovered flag refers only to automated/browser recovery",
+  "video_transcript_audio_verified": false,
+  "video_concepts": [
+    {"id":"video-transport-choice","source_id":"youtube-transcript-owner-supplied","start_seconds":0,"end_seconds":52,"summary":"Introduces application-driven TCP/UDP selection over IP.","related_claim_ids":["tcp-service","udp-service","both-needed"]},
+    {"id":"video-reliable-transfer","source_id":"youtube-transcript-owner-supplied","start_seconds":56,"end_seconds":151,"summary":"Uses intact files and web content to motivate reliable ordered delivery.","qualification":"Delivery can fail; modern web content need not use TCP.","related_claim_ids":["tcp-service","quic"]},
+    {"id":"video-handshake","source_id":"youtube-transcript-owner-supplied","start_seconds":155,"end_seconds":226,"summary":"Describes connection setup, sequence/acknowledgment state, handshake and FIN closure.","qualification":"Apparent sync transcription means SYN; handshake is not authentication or listening-port negotiation.","related_claim_ids":["tcp-service"]},
+    {"id":"video-tcp-examples","source_id":"youtube-transcript-owner-supplied","start_seconds":231,"end_seconds":254,"summary":"Describes retransmission and names FTP, SSH, Telnet, SMTP and HTTPS.","qualification":"Examples do not establish security or exclusive transport use.","related_claim_ids":["tcp-service","quic"]},
+    {"id":"video-udp-service","source_id":"youtube-transcript-owner-supplied","start_seconds":260,"end_seconds":314,"summary":"Explains connectionless datagrams and names TFTP and NTP.","qualification":"Feedback/reliability can exist above UDP; syslock and rgsb remain unresolved transcript terms.","related_claim_ids":["udp-service","udp-congestion"]},
+    {"id":"video-comparison","source_id":"youtube-transcript-owner-supplied","start_seconds":318,"end_seconds":377,"summary":"Compares setup, loss, ordering and application timing needs.","qualification":"UDP is not always faster; TCP provides ordered byte delivery, not ordered network arrival.","related_claim_ids":["tcp-service","udp-service","both-needed"]},
+    {"id":"video-use-cases","source_id":"youtube-transcript-owner-supplied","start_seconds":377,"end_seconds":388,"summary":"Lists VoIP, video streaming, games and live broadcast before closing.","qualification":"Application examples are not exclusive; protocol prevalence was not measured.","related_claim_ids":["udp-service","both-needed"]}
+  ],
+  "model_training_performed": false,
+  "claims": [
+    {
+      "id": "tcp-service",
+      "topic": "TCP specialty",
+      "claim": "TCP provides connection-oriented reliable ordered byte-stream service.",
+      "qualification": "Applications still need framing and failure handling; transport establishment is not authentication.",
+      "source_ids": ["rfc9293"],
+      "related": ["udp-service", "both-needed", "tcp-syn-flood"],
+      "retrieval_query": "TCP reliable ordered byte stream"
+    },
+    {
+      "id": "udp-service",
+      "topic": "UDP specialty",
+      "claim": "UDP provides datagrams without built-in delivery, ordering or duplicate-protection guarantees.",
+      "qualification": "Upper protocols can add reliability and security; UDP is not universally faster.",
+      "source_ids": ["rfc768", "rfc8085"],
+      "related": ["tcp-service", "quic", "udp-reflection"],
+      "retrieval_query": "UDP independent datagrams"
+    },
+    {
+      "id": "both-needed",
+      "topic": "Do we still need both protocols?",
+      "claim": "Both remain useful because applications can need different stream, message, deadline and recovery behavior.",
+      "qualification": "This is an engineering synthesis of the service differences, not a universal performance benchmark.",
+      "source_ids": ["rfc9293", "rfc768", "rfc8085", "rfc9000"],
+      "related": ["tcp-service", "udp-service", "quic"],
+      "retrieval_query": "both protocols different requirements"
+    },
+    {
+      "id": "udp-congestion",
+      "topic": "UDP application responsibilities",
+      "claim": "UDP has no inherent congestion control, so applications or upper protocols need appropriate congestion behavior.",
+      "qualification": "Absence in UDP does not imply absence in a complete UDP-based system.",
+      "source_ids": ["rfc8085"],
+      "related": ["udp-service", "quic"],
+      "retrieval_query": "UDP congestion control"
+    },
+    {
+      "id": "quic",
+      "topic": "Reliable and secure protocols over UDP",
+      "claim": "QUIC is a UDP-based transport with stream, security and other upper-layer mechanisms.",
+      "qualification": "These capabilities come from QUIC and accompanying protocols rather than bare UDP.",
+      "source_ids": ["rfc9000"],
+      "related": ["udp-service", "both-needed", "udp-congestion"],
+      "retrieval_query": "UDP QUIC reliability"
+    },
+    {
+      "id": "tcp-syn-flood",
+      "topic": "TCP cyberattack",
+      "claim": "SYN flooding can exhaust resources retained for incomplete TCP connections.",
+      "qualification": "Practical impact and defense tradeoffs depend on implementation and capacity; no attack was tested.",
+      "source_ids": ["rfc4987"],
+      "related": ["tcp-service", "udp-reflection"],
+      "retrieval_query": "TCP SYN flood"
+    },
+    {
+      "id": "udp-reflection",
+      "topic": "UDP cyberattack",
+      "claim": "Spoofed-source requests to suitable services can reflect replies toward a victim; larger responses can amplify traffic.",
+      "qualification": "Requires a usable service and source-spoofing path; not every UDP service is an amplifier.",
+      "source_ids": ["rfc5358"],
+      "related": ["udp-service", "tcp-syn-flood"],
+      "retrieval_query": "UDP reflection amplification"
+    }
+  ]
+}

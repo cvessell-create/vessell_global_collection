@@ -51,6 +51,13 @@ BM25 ranks lexical matches, not answer correctness, sufficiency or mastery.
 Neither query seeding nor an accessible recording index demonstrates injection
 or exploitation of an attack surface.
 
+The [TCP/UDP discussion unit](courses/networking/week-03/notes.md) adds an
+original [response draft](courses/networking/week-03/response.md), structured
+claims and primary-source references. After initial browser recovery failures,
+the owner supplied a timestamped YouTube transcript. The notes include original
+timestamped paraphrases and technical qualifications, not an audio-verified
+transcript. They are included by the existing course-index command.
+
 ## What is implemented
 
 ### Interactive network lab portfolio
