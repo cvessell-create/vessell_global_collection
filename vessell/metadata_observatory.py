@@ -7,6 +7,7 @@ import ast
 import hashlib
 import importlib.metadata
 import json
+import os
 import platform
 import statistics
 import subprocess
@@ -32,22 +33,45 @@ def write_json(path: Path, value: Any) -> None:
     path.write_text(json.dumps(value, indent=2, allow_nan=False) + "\n", encoding="utf-8")
 
 
+# Repository-local Git settings that name executables must never be honored for a
+# caller-selected checkout. Command-line ``-c`` values take precedence over
+# ``.git/config``, so these neutralize the checkout's own values.
+GIT_HARDENING = ("-c", "core.fsmonitor=false", "-c", "core.hooksPath=/dev/null")
+
+
+def git_arguments(arguments: list[str]) -> list[str]:
+    """Build a Git command line with repository-local executable hooks disabled."""
+    return ["git", *GIT_HARDENING, *arguments]
+
+
 def command(root: Path, arguments: list[str]) -> subprocess.CompletedProcess[str]:
+    environment = None
+    if arguments and arguments[0] == "git":
+        # Read-only collection: avoid optional index refresh writes and any
+        # externally supplied per-process Git config injection.
+        environment = {
+            key: value for key, value in os.environ.items()
+            if key not in {"GIT_CONFIG_COUNT", "GIT_CONFIG_PARAMETERS", "GIT_EXTERNAL_DIFF",
+                           "GIT_SSH_COMMAND", "GIT_ASKPASS", "GIT_PAGER"}
+        }
+        environment["GIT_OPTIONAL_LOCKS"] = "0"
+        environment["GIT_CONFIG_NOSYSTEM"] = "1"
     return subprocess.run(
         arguments, cwd=root, check=False, text=True, capture_output=True, timeout=1200,
+        env=environment,
     )
 
 
 def git_metadata(root: Path) -> dict[str, Any]:
-    revision = command(root, ["git", "rev-parse", "HEAD"])
-    status = command(root, ["git", "status", "--porcelain"])
+    revision = command(root, git_arguments(["rev-parse", "HEAD"]))
+    status = command(root, git_arguments(["status", "--porcelain"]))
     if revision.returncode or status.returncode:
         raise RuntimeError(f"Git metadata failed: {revision.stderr}{status.stderr}")
     return {"revision": revision.stdout.strip(), "working_tree_clean": not status.stdout.strip()}
 
 
 def source_metadata(root: Path) -> list[dict[str, Any]]:
-    result = command(root, ["git", "ls-files", "-z", "--", "*.py"])
+    result = command(root, git_arguments(["ls-files", "-z", "--", "*.py"]))
     if result.returncode:
         raise RuntimeError(f"Tracked source listing failed: {result.stderr}")
     records = []
