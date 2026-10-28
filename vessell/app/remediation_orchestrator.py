@@ -386,8 +386,22 @@ def create_app() -> Any:
     return app
 
 
+def is_loopback_host(host: str) -> bool:
+    """Return True only for literal loopback addresses or the name ``localhost``."""
+    import ipaddress
+
+    candidate = host.strip().strip("[]")
+    if candidate.lower() == "localhost":
+        return True
+    try:
+        return ipaddress.ip_address(candidate).is_loopback
+    except ValueError:
+        return False
+
+
 def main() -> int:
     import argparse
+    import os
     import sys
 
     import uvicorn
@@ -396,7 +410,24 @@ def main() -> int:
     parser = argparse.ArgumentParser(prog="vf-remediator")
     parser.add_argument("--host", default="127.0.0.1")
     parser.add_argument("--port", type=int, default=8000)
+    parser.add_argument("--ssl-certfile", default=None, help="PEM certificate; required with --ssl-keyfile for non-loopback hosts")
+    parser.add_argument("--ssl-keyfile", default=None, help="PEM private key; required with --ssl-certfile for non-loopback hosts")
     args = parser.parse_args()
+    if bool(args.ssl_certfile) != bool(args.ssl_keyfile):
+        print("CONFIGURATION ERROR: --ssl-certfile and --ssl-keyfile must be supplied together.", file=sys.stderr)
+        return 2
+    tls_enabled = bool(args.ssl_certfile and args.ssl_keyfile)
+    if tls_enabled and not (os.path.isfile(args.ssl_certfile) and os.path.isfile(args.ssl_keyfile)):
+        print("CONFIGURATION ERROR: TLS certificate or key file was not found.", file=sys.stderr)
+        return 2
+    if not tls_enabled and not is_loopback_host(args.host):
+        print(
+            "CONFIGURATION ERROR: refusing to listen on a non-loopback host over plaintext HTTP because "
+            "approval and scanner tokens would be exposed. Bind to 127.0.0.1/::1 or supply "
+            "--ssl-certfile and --ssl-keyfile.",
+            file=sys.stderr,
+        )
+        return 2
     load_dotenv()
     try:
         validate_required_configuration()
@@ -404,7 +435,8 @@ def main() -> int:
         print(f"CONFIGURATION ERROR: {error}", file=sys.stderr)
         print("Copy .env.example to .env and replace every placeholder value.", file=sys.stderr)
         return 2
-    uvicorn.run(create_app(), host=args.host, port=args.port)
+    tls_options = {"ssl_certfile": args.ssl_certfile, "ssl_keyfile": args.ssl_keyfile} if tls_enabled else {}
+    uvicorn.run(create_app(), host=args.host, port=args.port, **tls_options)
     return 0
 
 
