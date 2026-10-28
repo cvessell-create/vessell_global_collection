@@ -282,7 +282,6 @@ class _PinnedHTTPSHandler(HTTPSHandler):
             partial(_PinnedHTTPSConnection, pinned_address=self._pinned_address),
             request,
             context=self._tls_context,
-            check_hostname=self._tls_context.check_hostname,
         )
 
 

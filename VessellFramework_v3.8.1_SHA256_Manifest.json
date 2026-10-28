@@ -1,6 +1,6 @@
 {
   "package_version": "3.12.0",
-  "generated_utc": "2026-10-28T05:55:20.997455+00:00",
+  "generated_utc": "2026-10-28T06:05:10.620062+00:00",
   "runtime_state_claim": "UNVERIFIED/NOT APPLIED",
   "runtime_state_scope": "Historical private assistant-skill installation; distinct from verified local 3.12.0 software.",
   "files": [
@@ -158,7 +158,7 @@
     },
     {
       "path": "VesselFramework_Agent.md",
-      "sha256": "3cac29433cbbddfa25a61a11ba4a1a51309de63c4ed0d70ec799b90bab8d00de"
+      "sha256": "5ed492a5fb559477876e2adf1152ba5e8a43bd042649e181dfb3ccdf8ac08c29"
     },
     {
       "path": "VesselFramework_Agentic_SOC_Analyst_SKILL_v0.1.md",
@@ -218,7 +218,7 @@
     },
     {
       "path": "VesselFramework_SingleFile_EvilTwin_v0.2.py",
-      "sha256": "656d512d3eb85b6be20e95affb06df9da21dbc34f30ebacef43b5cb6c52f7341"
+      "sha256": "17bae26817819ebfeca952d1b3a2e6dae577e60814e74aec2f16af73fcbea4f7"
     },
     {
       "path": "VesselFramework_Skill_Creator_SKILL_v0.1.md",
@@ -1465,6 +1465,10 @@
       "sha256": "38c073e162247ca2ea521021f83257ebef496d219e7e997d2ea062bfd517cc02"
     },
     {
+      "path": "tests/test_agent_ssrf.py",
+      "sha256": "c095dd98c09352ff43ab6f3715a4c470854b4bee75f3b60dae1caaa4d8990c60"
+    },
+    {
       "path": "tests/test_agentic_soc.py",
       "sha256": "8f20dd08809bfa8ea499832801d57c2f7c0932ea46b6893fbb36d0ce4c2c83ad"
     },
@@ -1499,6 +1503,10 @@
     {
       "path": "tests/test_chat_duel.py",
       "sha256": "e0ff1396edae0300d3ac9ce58979a5afe51b4b1f3666b71f8610788797ac8765"
+    },
+    {
+      "path": "tests/test_cisa_kev_http.py",
+      "sha256": "976e8755e5fe967469a55782788dd3c33366aecbeb0010cf388fa4ecf28b2e05"
     },
     {
       "path": "tests/test_cisa_kev_intake.py",
@@ -1822,7 +1830,7 @@
     },
     {
       "path": "vesselframework_agent.py",
-      "sha256": "1b62d4f1f58a5979b4b3f50508244b3594df57192e80a6baf4525086f6f05769"
+      "sha256": "20776800ac933adca0f36b18e283f00af71382a3d35f5337286e79b77b922dff"
     },
     {
       "path": "vesselframework_case_runner.py",
@@ -1942,7 +1950,7 @@
     },
     {
       "path": "vessell/app/sources/cisa_kev.py",
-      "sha256": "1caab134db9b4044142d9ea33a57a9cdd93119b7d2a82fc6a1378252a9581e0d"
+      "sha256": "550656f16b0b027643fb71391b599dcd8e6bfc0f179ee34091f3e3da54313b90"
     },
     {
       "path": "vessell/app/static/index.html",
@@ -2122,7 +2130,7 @@
     },
     {
       "path": "vessell/safe_http.py",
-      "sha256": "508d8420c16f292aaf68591a9ca96db729c3e0db8b13393eca79d2c4cac9dd00"
+      "sha256": "8d96b91071b2e83e42c1c209c616bdce8b96bc7db089821792e43647fb8ee26c"
     },
     {
       "path": "vessell/scan_reporting.py",

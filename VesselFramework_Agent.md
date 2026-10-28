@@ -87,6 +87,33 @@ The model agent, public-web OSINT, and vendor/product correlation may supply lea
 
 ## Executable Workflow
 
+### Outbound HTTP boundaries
+
+The [root analyst](vesselframework_agent.py) validates public web destinations,
+pins a validated DNS address and refuses redirects when fetching pages. Its
+[shared transport](vessell/safe_http.py) also validates redirect destinations
+and refuses redirects on credential-bearing requests. Explicit loopback model
+endpoints remain supported by the root analyst; other private destinations
+are rejected.
+
+The [standalone recognition tool](VesselFramework_SingleFile_EvilTwin_v0.2.py)
+accepts only public HTTPS model endpoints, rejects mixed public/private DNS
+answers, pins the connection address and refuses redirects. Both tools disable
+environment proxies and retain certificate/hostname verification with the
+original TLS hostname. The embedded standalone payload is unchanged.
+
+The [KEV fetcher](vessell/app/sources/cisa_kev.py) uses the shared public-only
+transport too. Custom public HTTP(S) feed URLs remain supported, but local files,
+private/link-local/loopback addresses, mixed public/private DNS answers and
+redirects into those destinations are rejected. An accepted custom feed is not
+proof of CISA authorship; review its provenance before treating it as official.
+
+Run the network-free request regressions with:
+
+```sh
+.venv/bin/python -m pytest -q tests/test_agent_ssrf.py tests/test_cisa_kev_http.py tests/test_root_script_validation.py tests/test_safe_http.py tests/test_single_file_evil_twin.py tests/test_recognition_gate.py
+```
+
 Use the workspace Python environment:
 
 ```bash

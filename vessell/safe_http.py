@@ -159,7 +159,6 @@ class _PinnedHTTPSHandler(HTTPSHandler):
             ),
             request,
             context=self.tls_context,
-            check_hostname=self.tls_context.check_hostname,
         )
 
 
