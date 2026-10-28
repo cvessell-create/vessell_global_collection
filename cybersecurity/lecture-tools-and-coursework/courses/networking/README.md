@@ -1,11 +1,38 @@
 # Personal networking course
 
-Provisional name: Networking. Official course number and textbook edition:
-NOT_SUPPLIED. Materials are private study resources; no publication requested.
+Provisional name: Networking. Official course number: NOT_SUPPLIED.
+The shared ebook is *Fundamentals of Communications and Networking*, Third
+Edition (Jones & Bartlett Learning). Original study derivatives below are
+separate from licensed publisher material and preserved lecture sources.
 
 | Week | Topics | Status |
 |---|---|---|
 | [01](./week-01/notes.md) | Communications evolution, business requirements, OSI/TCP-IP, switching and routing | Machine sources preserved; generated notes awaiting owner review |
+| [02](./week-02/notes.md) | Chapters 4-5: physical/data link, Ethernet, IP addressing and transport | Original notes, diagrams and concept JSON; selected-source review, exact course week NOT_VERIFIED |
+
+## Chapter 4-5 concept resource
+
+The [whole-book topic guide](book-guide/notes.md) covers all 15 chapter
+headings with original explanations and study tasks. Its
+[chapter map](book-guide/chapter-map.json) distinguishes selected-section
+access from contents-only coverage. It is not a full-book extraction.
+
+Open the [original notes](week-02/notes.md), [diagrams](week-02/diagrams.md)
+and [machine-readable concepts](week-02/concepts.json). The
+[source record](week-02/source-record.json) states the selected sections read
+and the unresolved viewer/printed-page numbering. This is not the entire book.
+
+The existing local retrieval tool indexes `notes.md` as assistant-written
+derivatives, including `book-guide/notes.md`. Build a fresh index outside this source folder:
+
+```sh
+node knowledge.mjs build --course courses/networking --out /absolute/new/networking-index.json
+node knowledge.mjs ask --index /absolute/new/networking-index.json --prompt "TCP encryption"
+```
+
+Run those commands from the coursework toolkit root. BM25 retrieval does not
+train a model. Existing lecture sources in a whole-course index retain their
+own sharing restrictions; do not publish that index as part of this source commit.
 
 ## Add a week
 

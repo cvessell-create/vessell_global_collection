@@ -56,6 +56,7 @@ See [VISION_AND_SCOPE.md](VISION_AND_SCOPE.md).
 | [Local verifier](docs/claim-verifier.md) | Bounded assessment of supplied material | Analysis-only; it does not authenticate supplied sources or release a report |
 | [GitHub agent integration](docs/github-agent-integration.md) | Public discovery, reference search and owner-authorized Actions analysis | Non-sensitive unreleased previews only; remote deployment/adoption not verified |
 | [Human review workspace](docs/ambient-workflows.md) | Supporting control plane | Existing single-owner review, not demonstrated family isolation |
+| [Offline security auto-triage](docs/security-auto-triage.md) | Conditional attack paths, hardening and patch-verification plans | Synthetic-first draft analysis; no live scanning, exploit verification, patch execution or release authority |
 | [Protection guide](docs/personal-family-protection-guide.md) | Rights/process reference and response preparation | Owner-review draft; source access is not a legal eligibility finding |
 | [Personal/family specification](docs/personal-family-agent-spec.md) | Proposed safety, permissions and lifecycle contract | No new runtime, account integration, monitoring or filing capability |
 

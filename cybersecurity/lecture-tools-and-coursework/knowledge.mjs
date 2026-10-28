@@ -3,7 +3,7 @@
 // no network is used, and no source file is modified. Index entries keep provenance
 // (file, timestamp, sha256, source type) so a reader can see what each answer rests on.
 import { createHash } from "node:crypto";
-import { mkdir, readFile, readdir, stat, writeFile } from "node:fs/promises";
+import { mkdir, readFile, readdir, realpath, stat, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 
@@ -93,14 +93,26 @@ const SOURCES = [
 const sha = (buffer) => createHash("sha256").update(buffer).digest("hex");
 
 export async function buildIndex(courseRoot) {
+  const root = await realpath(courseRoot);
   const chunks = [];
   const sources = {};
-  const weeks = (await readdir(courseRoot, { withFileTypes: true })).filter((d) => d.isDirectory() && /^week-/.test(d.name));
+  const weeks = (await readdir(root, { withFileTypes: true }))
+    .filter((d) => d.isDirectory() && (/^week-/.test(d.name) || d.name === "book-guide"));
   for (const week of weeks.map((d) => d.name).sort()) {
     for (const [relative, type, parse] of SOURCES) {
-      const file = path.join(courseRoot, week, relative);
+      const file = path.join(root, week, relative);
       let buffer;
-      try { buffer = await readFile(file); } catch { continue; }
+      try {
+        const resolved = await realpath(file);
+        const within = path.relative(root, resolved);
+        if (within === ".." || within.startsWith(`..${path.sep}`) || path.isAbsolute(within)) {
+          throw new Error(`Course source escapes selected root: ${file}`);
+        }
+        buffer = await readFile(resolved);
+      } catch (error) {
+        if (error.code === "ENOENT") continue;
+        throw error;
+      }
       const key = `${week}/${relative}`;
       sources[key] = { type, sha256: sha(buffer) };
       for (const part of parse(buffer.toString("utf8"))) {

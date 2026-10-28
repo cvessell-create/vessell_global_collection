@@ -1,6 +1,6 @@
 {
   "package_version": "3.12.0",
-  "generated_utc": "2026-10-28T06:05:10.620062+00:00",
+  "generated_utc": "2026-10-28T19:16:27.720292+00:00",
   "runtime_state_claim": "UNVERIFIED/NOT APPLIED",
   "runtime_state_scope": "Historical private assistant-skill installation; distinct from verified local 3.12.0 software.",
   "files": [
@@ -134,7 +134,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "58fec418b3cd2d5f29696d18e59a6cab3c27333ed4f343f14e7e99ee166963ca"
+      "sha256": "63908958dc49c40806f7dae42d870ff6eb52bc4751a528c16d0b814a4a911564"
     },
     {
       "path": "SECURITY.md",
@@ -426,7 +426,15 @@
     },
     {
       "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/README.md",
-      "sha256": "287c360b84856416a7834dfaf3750bad9b13a5802d2afe0cc905e42bb4a25f12"
+      "sha256": "3454c7bd2e6656b9e208c3ce7521a3b39960396dcdc780a2860e1eceb421e8e6"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/book-guide/chapter-map.json",
+      "sha256": "58882cf91f63f41ab7360f2c59046e0ba305459909b8c85bd267d2c0da3d4a35"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/book-guide/notes.md",
+      "sha256": "c70a6130f35a2378e3524af037892182bc39a5f525609393b2942e83f44dfbf7"
     },
     {
       "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-01/notes.md",
@@ -457,8 +465,24 @@
       "sha256": "76ba7d4da8848159dc6c68bfe341072074666643c85258dac710f0c2a3eb519b"
     },
     {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-02/concepts.json",
+      "sha256": "060b280a5c1142f06e236c348c4ebd42363b5a496ed5bdfea316b7384a0fd9ae"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-02/diagrams.md",
+      "sha256": "77448ef78260dca23fbf9e3b86d909e9b858c9b2d495f367a788e3614fec57b9"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-02/notes.md",
+      "sha256": "fee0626b76d51a3370ad643dafd20b682a002360d0baf381eeba62a7a70c1d7b"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-02/source-record.json",
+      "sha256": "d11fa4ea78ce8ac9ea91473716f4b32f33d3fd53200c2cf18924822098a36de1"
+    },
+    {
       "path": "cybersecurity/lecture-tools-and-coursework/knowledge.mjs",
-      "sha256": "19cddd5cb18a8ea9c9e537d636a4c9acd34039e1ea4970c4ba5783e34c1df229"
+      "sha256": "a92cf7948ee318140fc52f800262638fffb77acfb2a437e326807fa124f9244d"
     },
     {
       "path": "cybersecurity/lecture-tools-and-coursework/labs/network-infrastructure/learning-record.json",
@@ -494,7 +518,7 @@
     },
     {
       "path": "cybersecurity/lecture-tools-and-coursework/test/knowledge.test.mjs",
-      "sha256": "dae4a6d75863ca502f4d865e9502bafd5af4d4437e8d7df3a753840be3e8d720"
+      "sha256": "da573534ac6e197d8ad68781b8528921349fd9b13fde8b1a5319beaf9bab15e6"
     },
     {
       "path": "cybersecurity/lecture-tools-and-coursework/test/lab-portfolio.test.mjs",
@@ -953,6 +977,10 @@
       "sha256": "e6c150f21d2207f579873411bcd74cdd7a0d0fe6ad9ea6289175eca9b57c271c"
     },
     {
+      "path": "docs/security-auto-triage.md",
+      "sha256": "d6f9de30025093ee4284bb619a56d0a0a94bb666f3732304c0b177c3c4fd4cf7"
+    },
+    {
       "path": "docs/si-loop-development-judgments.md",
       "sha256": "123af9eaa1f95886a55f4096fbc99c86014b7d27a685538c9dda08bba5cb0dce"
     },
@@ -1035,6 +1063,10 @@
     {
       "path": "examples/organizational_psychology_evidence_catalog.json",
       "sha256": "e408d4be59866cc1f57a0d26f5531c43f66e96fc6ec16ef1f82d8229c586056b"
+    },
+    {
+      "path": "examples/security-triage.synthetic.json",
+      "sha256": "8252d185912e7cadddbf831937cd34694b955663bc7f4b0a6ceb509f635a0200"
     },
     {
       "path": "frontend/app/api/github/[action]/route.ts",
@@ -1737,6 +1769,10 @@
       "sha256": "f3450c0476314e38322cc4a189ccbb84587a32065d6e34f7bf4b19acc750b7be"
     },
     {
+      "path": "tests/test_security_triage.py",
+      "sha256": "b36b92fa818f18968a1088283daf0e2f7fb316f2627829b83090387b5c15e4c9"
+    },
+    {
       "path": "tests/test_si_agent.py",
       "sha256": "d832be28a2bebf652de0a5ab135e8a75cec0db17262ca65378267a63e8269a7f"
     },
@@ -2177,6 +2213,10 @@
       "sha256": "bdc3e1a12ef40a88639be3251eb6d082ddcefed1670c71fd4daf45e570168088"
     },
     {
+      "path": "vessell/schemas/security-triage.schema.json",
+      "sha256": "73dacc31aa155f7df0fb8d54c58346ab1ad59567fc3a762b4980fce580d0426d"
+    },
+    {
       "path": "vessell/schemas/skill_record.schema.json",
       "sha256": "e09e6f99e040ba504e048173fa95d6c768ed5c6a3216f9cd70276d7ecd584aba"
     },
@@ -2195,6 +2235,10 @@
     {
       "path": "vessell/search_gate.py",
       "sha256": "37d695a9ec94e136ec354d4fe6d033a63977d3da81d27ee452056b58babf22a5"
+    },
+    {
+      "path": "vessell/security_triage.py",
+      "sha256": "d53995347286a83a252ec33b5d3d459b29fdbb5b4a555102de99de19ec5e359c"
     },
     {
       "path": "vessell/si_agent.py",

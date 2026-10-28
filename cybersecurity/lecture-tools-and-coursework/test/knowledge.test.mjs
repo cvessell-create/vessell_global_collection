@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { mkdtemp, mkdir, writeFile, rm } from "node:fs/promises";
+import { mkdtemp, mkdir, writeFile, rm, symlink } from "node:fs/promises";
 import path from "node:path";
 import { tmpdir } from "node:os";
 import { answer, buildIndex, parseNotes, parseSlides, parseSrt, tokens } from "../knowledge.mjs";
@@ -51,6 +51,44 @@ test("unsupported prompts return NOT_FOUND rather than a guess; notes-only suppo
     assert.equal(answer(index, "Explain quantum cryptography key exchange").status, "NOT_FOUND_IN_COURSE_SOURCES");
     const notesOnly = answer(index, "OSI seven layers");
     assert.ok(notesOnly.caveats.some((c) => /only by assistant-written notes/.test(c)));
+  } finally { await rm(root, { recursive: true, force: true }); }
+});
+
+test("original book guide is searchable as derivative notes, not primary ebook text", async () => {
+  const root = await course();
+  try {
+    await mkdir(path.join(root, "book-guide"));
+    await writeFile(path.join(root, "book-guide/notes.md"),
+      "# Transport\n\nTCP reliability does not establish encryption or authenticated peer identity.\n");
+    const index = await buildIndex(root);
+    const result = answer(index, "TCP reliability encryption");
+    assert.equal(result.status, "MATCHED");
+    assert.equal(result.passages[0].type, "assistant-notes");
+    assert.match(result.passages[0].citation, /^book-guide\/notes.md @ Transport$/);
+    assert.ok(result.caveats.some((c) => /only by assistant-written notes/.test(c)));
+    assert.equal(index.humanVerified, false);
+  } finally { await rm(root, { recursive: true, force: true }); }
+});
+
+test("course indexing rejects linked sources outside its explicitly selected root", async () => {
+  const root = await course();
+  const outside = await mkdtemp(path.join(tmpdir(), "kb-outside-"));
+  try {
+    await mkdir(path.join(root, "book-guide"));
+    await writeFile(path.join(outside, "private.txt"), "Must not enter the course index.");
+    await symlink(path.join(outside, "private.txt"), path.join(root, "book-guide/notes.md"));
+    await assert.rejects(() => buildIndex(root), /escapes selected root/);
+  } finally {
+    await rm(root, { recursive: true, force: true });
+    await rm(outside, { recursive: true, force: true });
+  }
+});
+
+test("non-missing source read errors are not silently omitted", async () => {
+  const root = await course();
+  try {
+    await mkdir(path.join(root, "book-guide/notes.md"), { recursive: true });
+    await assert.rejects(() => buildIndex(root), /EISDIR/);
   } finally { await rm(root, { recursive: true, force: true }); }
 });
 

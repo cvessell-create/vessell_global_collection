@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "assessment_id": "synthetic-security-triage",
+  "scope": "ILLUSTRATIVE ONLY: hypothetical feed client, build pipeline and authentication handler. No real deployment or exploit is asserted.",
+  "evidence": [
+    {
+      "id": "scenario",
+      "kind": "synthetic",
+      "locator": "Owner-requested isolated planning fixture, not a real incident",
+      "observed_at": "NOT_AVAILABLE",
+      "derived_from": []
+    },
+    {
+      "id": "scanner-copy",
+      "kind": "synthetic",
+      "locator": "Illustrative derivative of the same scenario; not independent corroboration",
+      "observed_at": "NOT_AVAILABLE",
+      "derived_from": ["scenario"]
+    }
+  ],
+  "findings": [
+    {
+      "id": "feed-url",
+      "title": "Hypothetical custom feed destination",
+      "category": "ssrf",
+      "severity": "high",
+      "location": "synthetic/feed_client.py:20",
+      "evidence_ids": ["scenario", "scanner-copy"],
+      "network_context": {
+        "source_interface": "192.168.10.34/27",
+        "destination_ip": "169.254.169.254",
+        "transport": "tcp",
+        "destination_port": 80,
+        "medium": "virtual",
+        "tls": "not_supplied",
+        "evidence_ids": ["scenario"]
+      },
+      "prerequisites": [
+        {
+          "description": "A downstream caller can supply a feed URL in this fictional fixture",
+          "state": "reported_present",
+          "evidence_ids": ["scenario"]
+        },
+        {
+          "description": "Internet callers can control that downstream caller",
+          "state": "unknown",
+          "evidence_ids": []
+        }
+      ],
+      "controls": [
+        {
+          "description": "Destination is checked only before following redirects",
+          "state": "reported_present",
+          "evidence_ids": ["scenario"]
+        }
+      ]
+    },
+    {
+      "id": "transport-trust",
+      "title": "Hypothetical disabled TLS peer verification",
+      "category": "mitm",
+      "severity": "high",
+      "location": "synthetic/feed_client.py:24",
+      "evidence_ids": ["scenario"],
+      "prerequisites": [],
+      "controls": [
+        {
+          "description": "Certificate and hostname verification",
+          "state": "reported_absent",
+          "evidence_ids": ["scenario"]
+        }
+      ]
+    },
+    {
+      "id": "build-input",
+      "title": "Hypothetical mutable third-party build action",
+      "category": "supply-chain",
+      "severity": "critical",
+      "location": "synthetic/workflows/build.yml:10",
+      "evidence_ids": ["scenario"],
+      "prerequisites": [],
+      "controls": []
+    },
+    {
+      "id": "report-output",
+      "title": "Hypothetical operator-selected report path",
+      "category": "file-path",
+      "severity": "medium",
+      "location": "synthetic/report.py:8",
+      "evidence_ids": ["scenario"],
+      "prerequisites": [],
+      "controls": []
+    },
+    {
+      "id": "xml-import",
+      "title": "Hypothetical untrusted XML intake",
+      "category": "xml",
+      "severity": "medium",
+      "location": "synthetic/import.py:12",
+      "evidence_ids": ["scenario"],
+      "prerequisites": [],
+      "controls": []
+    },
+    {
+      "id": "auth-compare",
+      "title": "Hypothetical secret-dependent token comparison",
+      "category": "token-comparison",
+      "severity": "medium",
+      "location": "synthetic/auth.py:19",
+      "evidence_ids": ["scenario"],
+      "prerequisites": [],
+      "controls": []
+    },
+    {
+      "id": "unknown-rule",
+      "title": "Unclassified illustrative scanner rule",
+      "category": "manual",
+      "severity": "unknown",
+      "location": "synthetic/unknown",
+      "evidence_ids": [],
+      "prerequisites": [],
+      "controls": []
+    }
+  ]
+}
