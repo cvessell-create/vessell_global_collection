@@ -9,10 +9,11 @@ import ipaddress
 import json
 import os
 import socket
+import ssl
 import sys
 from functools import partial
 from html.parser import HTMLParser
-from http.client import HTTPException, HTTPConnection, HTTPSConnection
+from http.client import HTTPConnection, HTTPException, HTTPSConnection
 from pathlib import Path
 from typing import Any
 from urllib.error import HTTPError, URLError
@@ -24,8 +25,9 @@ from urllib.request import (
     ProxyHandler,
     Request,
     build_opener,
-    urlopen,
 )
+
+from vessell.safe_http import safe_urlopen
 
 PACKAGE_DIR = Path(__file__).resolve().parent
 SKILL_FILE = PACKAGE_DIR / "SKILL.md"
@@ -222,24 +224,27 @@ def validate_web_url(value: str) -> str:
 class _PinnedHTTPConnection(HTTPConnection):
     def __init__(self, host: str, pinned_address: str, **kwargs: Any) -> None:
         self._pinned_address = pinned_address
+        self._source_address: tuple[str, int] | None = kwargs.get("source_address")
         super().__init__(host, **kwargs)
 
     def connect(self) -> None:
         self.sock = socket.create_connection(
-            (self._pinned_address, self.port), self.timeout, self.source_address
+            (self._pinned_address, self.port), self.timeout, self._source_address
         )
 
 
 class _PinnedHTTPSConnection(HTTPSConnection):
     def __init__(self, host: str, pinned_address: str, **kwargs: Any) -> None:
         self._pinned_address = pinned_address
-        super().__init__(host, **kwargs)
+        self._source_address: tuple[str, int] | None = kwargs.get("source_address")
+        self._tls_context: ssl.SSLContext = kwargs.pop("context", None) or ssl.create_default_context()
+        super().__init__(host, context=self._tls_context, **kwargs)
 
     def connect(self) -> None:
         sock = socket.create_connection(
-            (self._pinned_address, self.port), self.timeout, self.source_address
+            (self._pinned_address, self.port), self.timeout, self._source_address
         )
-        self.sock = self._context.wrap_socket(sock, server_hostname=self.host)
+        self.sock = self._tls_context.wrap_socket(sock, server_hostname=self.host)
 
 
 class _NoRedirectHandler(HTTPRedirectHandler):
@@ -268,15 +273,16 @@ class _PinnedHTTPHandler(HTTPHandler):
 
 class _PinnedHTTPSHandler(HTTPSHandler):
     def __init__(self, pinned_address: str) -> None:
-        super().__init__()
+        self._tls_context = ssl.create_default_context()
+        super().__init__(context=self._tls_context)
         self._pinned_address = pinned_address
 
     def https_open(self, request: Request) -> Any:
         return self.do_open(
             partial(_PinnedHTTPSConnection, pinned_address=self._pinned_address),
             request,
-            context=self._context,
-            check_hostname=self._check_hostname,
+            context=self._tls_context,
+            check_hostname=self._tls_context.check_hostname,
         )
 
 
@@ -286,7 +292,7 @@ def search_web(query: str, max_results: int = 5) -> dict[str, Any]:
     max_results = max(1, min(int(max_results), 10))
     endpoint = "https://lite.duckduckgo.com/lite/?" + urlencode({"q": query.strip()})
     request = Request(endpoint, headers={"User-Agent": USER_AGENT})
-    with urlopen(request, timeout=20) as response:
+    with safe_urlopen(request, timeout=20) as response:
         html = response.read(1_000_000).decode("utf-8", errors="replace")
     parser = SearchResultsParser()
     parser.feed(html)
@@ -427,7 +433,7 @@ def call_model(
         method="POST",
     )
     try:
-        with urlopen(request, timeout=120) as response:
+        with safe_urlopen(request, timeout=120, allow_loopback=True) as response:
             raw_body = response.read()
     except HTTPError as error:
         detail = error.read().decode("utf-8", errors="replace")

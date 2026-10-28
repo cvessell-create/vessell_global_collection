@@ -14,6 +14,12 @@ test("three self-created schemes are supported with the expected salting", () =>
   assert.equal(createFixture("x", { scheme: "sha256-weak" }).salt, undefined);
   for (const scheme of ["pbkdf2", "scrypt"]) assert.match(createFixture("x", { scheme }).salt, /^[0-9a-f]{32}$/);
 });
+test("unrecovered teaching case generates a fresh synthetic password each time", () => {
+  const first = corpus().find(item => item.label === "strong-unrecovered");
+  const second = corpus().find(item => item.label === "strong-unrecovered");
+  assert.notEqual(first.password, second.password);
+  assert.match(first.password, /^[A-Za-z0-9_-]{22}$/);
+});
 test("weak scheme is unsalted and deterministic; salted schemes are not", () => {
   assert.equal(createFixture("x", { scheme: "sha256-weak" }).verifier, createFixture("x", { scheme: "sha256-weak" }).verifier);
   for (const scheme of ["pbkdf2", "scrypt"]) {

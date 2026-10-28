@@ -12,6 +12,13 @@ from common human mangling (capitalization, leetspeak, reversal, appended
 years/symbols) and from the owner's ASCII case/symbol transform. It does not
 reverse a cryptographic hash.
 
+The checked-in case/symbol example is public teaching data from the preserved
+owner source, not a service credential. The unrecovered case now generates a
+fresh random synthetic password on each run instead of embedding one. Historical
+secret-scanner alerts still require review: changing the current file does not
+remove old commits. If any teaching value was reused as a real password, rotate
+that real credential separately; this lab cannot invalidate external accounts.
+
 ## Schemes and rules
 
 Three self-created verifier schemes show how hash choice changes cost:

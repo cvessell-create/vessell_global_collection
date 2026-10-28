@@ -39,13 +39,15 @@ import io
 import json
 import re
 import sys
-import xml.etree.ElementTree as ET
 from dataclasses import dataclass, replace
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlsplit
 
+from defusedxml import ElementTree as ET
+
 from vessell.heatmap import _ansi_bg, _ansi_fg, _csv_safe, _fit, _text_color
+from vessell.output_files import write_output_text
 
 __all__ = [
     "CATEGORIES",
@@ -1008,8 +1010,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.output is None:
         sys.stdout.write(rendered)
     else:
-        args.output.parent.mkdir(parents=True, exist_ok=True)
-        args.output.write_text(rendered, encoding="utf-8")
+        write_output_text(args.output, rendered)
         print(f"ATTACK SURFACE WRITTEN: {args.output}")
     return 0
 

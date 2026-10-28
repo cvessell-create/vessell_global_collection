@@ -160,8 +160,8 @@ export function corpus() {
     { label: "weak-fast-mangled", scheme: "sha256-weak", password: "Summer2025!", dictionary: ["summer", "autumn"], note: "Unsalted fast hash + capitalize + year + symbol." },
     { label: "leetspeak", scheme: "pbkdf2", params: { iterations: 4096 }, password: "p@$$w0rd", dictionary: ["password", "letmein"], note: "Common leetspeak substitution of a dictionary word." },
     { label: "reversed", scheme: "pbkdf2", params: { iterations: 4096 }, password: "nimda!", dictionary: ["admin"], note: "Reversed word plus a trailing symbol." },
-    { label: "owner-case-symbol-policy", scheme: "scrypt", password: "Alp0%N#tl1ght", policy: { case: { 9: 0 }, symbols: { 5: "%", 7: "#" } }, dictionary: ["sunflower", "Alp0$N@tL1ght", "coffee"], note: "Owner's 1-based ASCII case/symbol transform." },
-    { label: "strong-unrecovered", scheme: "scrypt", password: "7xQ!v2_Kd9#Zr", dictionary: ["password"], note: "High-entropy password the rules deliberately cannot reach: honest miss." },
+    { label: "owner-case-symbol-policy", scheme: "scrypt", password: transform("Alp0$N@tL1ght", { case: { 9: 0 }, symbols: { 5: "%", 7: "#" } }), policy: { case: { 9: 0 }, symbols: { 5: "%", 7: "#" } }, dictionary: ["sunflower", "Alp0$N@tL1ght", "coffee"], note: "Owner's 1-based ASCII case/symbol transform." },
+    { label: "strong-unrecovered", scheme: "scrypt", password: randomBytes(16).toString("base64url"), dictionary: ["password"], note: "Random high-entropy synthetic password the rules deliberately cannot reach: honest miss." },
   ];
 }
 

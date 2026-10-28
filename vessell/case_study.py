@@ -14,6 +14,7 @@ from pathlib import Path
 from typing import Any
 
 from vessell.evaluation import sha256, verify_reports, write_reports
+from vessell.output_files import validate_output_path, write_output_text
 from vessell.provenance import (
     ClaimRecord,
     SourceStatus,
@@ -33,7 +34,7 @@ from vessell.validation import validate_record
 def write_snapshot(path: Path, claim: ClaimRecord) -> str:
     payload = claim.to_dict()
     text = json.dumps(payload, indent=2, sort_keys=True) + "\n"
-    path.write_text(text, encoding="utf-8")
+    write_output_text(path, text)
     if path.read_text(encoding="utf-8") != text:
         raise ValueError(f"Snapshot write failed read-back: {path.name}")
     return sha256(path)
@@ -43,6 +44,7 @@ def repair_snapshot(original: ClaimRecord, correction: ClaimRecord, path: Path) 
     """Acknowledge only after a registered snapshot matches the delivered correction."""
     if path.is_symlink():
         raise ValueError("Managed consumer must not be a symbolic link.")
+    validate_output_path(path)
     current = json.loads(path.read_text(encoding="utf-8"))
     if current.get("id") != original.id:
         raise ValueError("Managed consumer no longer matches the originating claim.")

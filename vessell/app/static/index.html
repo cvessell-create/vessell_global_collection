@@ -132,28 +132,68 @@ function addSighting(containerId, data) {
   const n = wrap.children.length + 1;
   const div = document.createElement("div");
   div.className = "sighting";
-  div.innerHTML =
-    '<h4>Sighting ' + n + '</h4><button class="rm" title="Remove">&times;</button>' +
-    '<label>Source name</label><input type="text" class="s-name" value="' + esc(data.source_name || "") + '">' +
-    '<div class="cols3">' +
-    '<div><label>Tier</label><select class="s-tier">' +
-      TIERS.map(t => '<option' + (t === (data.tier || "WORKING HYPOTHESIS") ? " selected" : "") + ">" + t + "</option>").join("") +
-    '</select></div>' +
-    '<div><label>Evidentiary root (optional)</label><input type="text" class="s-root" placeholder="e.g. ap-wire" value="' + esc(data.root || "") + '"></div>' +
-    '<div><label>URL (optional)</label><input type="text" class="s-url" value="' + esc(data.url || "") + '"></div>' +
-    '</div>' +
-    '<div class="cols2">' +
-    '<div><label>Seen at (ISO, optional)</label><input type="text" class="s-seen" placeholder="2026-10-10" value="' + esc(data.seen_at || "") + '"></div>' +
-    '<div><label>Published at (ISO, optional)</label><input type="text" class="s-pub" value="' + esc(data.published_at || "") + '"></div>' +
-    '</div>' +
-    '<label>Wording excerpt (optional — used for clone detection)</label>' +
-    '<textarea class="s-text">' + esc(data.text || "") + '</textarea>' +
-    '<div class="checkline">' +
-    '<span><input type="checkbox" class="s-official"' + (data.is_official_record ? " checked" : "") + '> <label>Official record</label></span>' +
-    '<span><input type="checkbox" class="s-denies"' + (data.denies ? " checked" : "") + '> <label>Denies the claim</label></span>' +
-    '</div>' +
-    '<label>Note (optional)</label><input type="text" class="s-note" value="' + esc(data.note || "") + '">';
-  div.querySelector(".rm").addEventListener("click", () => div.remove());
+  const field = (labelText, className, value, placeholder = "", multiline = false) => {
+    const wrapper = document.createElement("div");
+    const label = document.createElement("label");
+    label.textContent = labelText;
+    const control = document.createElement(multiline ? "textarea" : "input");
+    control.className = className;
+    if (!multiline) control.type = "text";
+    control.value = value == null ? "" : String(value);
+    if (placeholder) control.placeholder = placeholder;
+    wrapper.appendChild(label); wrapper.appendChild(control);
+    return wrapper;
+  };
+  const heading = document.createElement("h4");
+  heading.textContent = "Sighting " + n;
+  const remove = document.createElement("button");
+  remove.className = "rm";
+  remove.type = "button";
+  remove.title = "Remove";
+  remove.textContent = "×";
+  div.appendChild(heading); div.appendChild(remove);
+  div.appendChild(field("Source name", "s-name", data.source_name));
+  const columns = document.createElement("div");
+  columns.className = "cols3";
+  const tierField = document.createElement("div");
+  const tierLabel = document.createElement("label");
+  tierLabel.textContent = "Tier";
+  const tier = document.createElement("select");
+  tier.className = "s-tier";
+  TIERS.forEach(value => {
+    const option = document.createElement("option");
+    option.textContent = value;
+    option.value = value;
+    tier.appendChild(option);
+  });
+  const selectedTier = data.tier || "WORKING HYPOTHESIS";
+  if (TIERS.includes(selectedTier)) tier.value = selectedTier;
+  tierField.appendChild(tierLabel); tierField.appendChild(tier);
+  columns.appendChild(tierField); columns.appendChild(field("Evidentiary root (optional)", "s-root", data.root, "e.g. ap-wire")); columns.appendChild(field("URL (optional)", "s-url", data.url));
+  div.appendChild(columns);
+  const dates = document.createElement("div");
+  dates.className = "cols2";
+  dates.appendChild(field("Seen at (ISO, optional)", "s-seen", data.seen_at, "2026-10-10")); dates.appendChild(field("Published at (ISO, optional)", "s-pub", data.published_at));
+  div.appendChild(dates);
+  div.appendChild(field("Wording excerpt (optional — used for clone detection)", "s-text", data.text, "", true));
+  const checkline = document.createElement("div");
+  checkline.className = "checkline";
+  for (const [className, labelText, checked] of [
+    ["s-official", "Official record", data.is_official_record],
+    ["s-denies", "Denies the claim", data.denies]
+  ]) {
+    const span = document.createElement("span");
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+    checkbox.className = className;
+    checkbox.checked = Boolean(checked);
+    const label = document.createElement("label");
+    label.textContent = labelText;
+    span.appendChild(checkbox); span.appendChild(document.createTextNode(" ")); span.appendChild(label);
+    checkline.appendChild(span);
+  }
+  div.appendChild(checkline); div.appendChild(field("Note (optional)", "s-note", data.note));
+  remove.addEventListener("click", () => div.remove());
   wrap.appendChild(div);
 }
 
@@ -178,24 +218,39 @@ function addPosting(data) {
   const n = wrap.children.length + 1;
   const div = document.createElement("div");
   div.className = "posting";
-  div.innerHTML =
-    '<h4>Posting sighting ' + n + '</h4><button class="rm" title="Remove">&times;</button>' +
-    '<div class="cols3">' +
-    '<div><label>Title</label><input type="text" class="p-title" value="' + esc(data.title || "") + '"></div>' +
-    '<div><label>Employer</label><input type="text" class="p-emp" value="' + esc(data.employer || "") + '"></div>' +
-    '<div><label>Location</label><input type="text" class="p-loc" value="' + esc(data.location || "") + '"></div>' +
-    '</div>' +
-    '<label>Description text</label><textarea class="p-desc">' + esc(data.description_text || "") + '</textarea>' +
-    '<div class="cols3">' +
-    '<div><label>Source</label><input type="text" class="p-src" placeholder="e.g. Monster" value="' + esc(data.source || "") + '"></div>' +
-    '<div><label>Listing ID</label><input type="text" class="p-lid" value="' + esc(data.listing_id || "") + '"></div>' +
-    '<div><label>Salary text</label><input type="text" class="p-sal" value="' + esc(data.salary_text || "") + '"></div>' +
-    '</div>' +
-    '<div class="cols2">' +
-    '<div><label>Claimed posted (ISO date)</label><input type="text" class="p-claimed" placeholder="2026-09-25" value="' + esc(data.claimed_posted || "") + '"></div>' +
-    '<div><label>First seen (ISO date)</label><input type="text" class="p-seen" placeholder="2025-12-24" value="' + esc(data.first_seen || "") + '"></div>' +
-    '</div>';
-  div.querySelector(".rm").addEventListener("click", () => div.remove());
+  const field = (labelText, className, value, placeholder = "", multiline = false) => {
+    const wrapper = document.createElement("div");
+    const label = document.createElement("label");
+    label.textContent = labelText;
+    const control = document.createElement(multiline ? "textarea" : "input");
+    control.className = className;
+    if (!multiline) control.type = "text";
+    control.value = value == null ? "" : String(value);
+    if (placeholder) control.placeholder = placeholder;
+    wrapper.appendChild(label); wrapper.appendChild(control);
+    return wrapper;
+  };
+  const heading = document.createElement("h4");
+  heading.textContent = "Posting sighting " + n;
+  const remove = document.createElement("button");
+  remove.className = "rm";
+  remove.type = "button";
+  remove.title = "Remove";
+  remove.textContent = "×";
+  div.appendChild(heading); div.appendChild(remove);
+  const details = document.createElement("div");
+  details.className = "cols3";
+  details.appendChild(field("Title", "p-title", data.title)); details.appendChild(field("Employer", "p-emp", data.employer)); details.appendChild(field("Location", "p-loc", data.location));
+  div.appendChild(details); div.appendChild(field("Description text", "p-desc", data.description_text, "", true));
+  const sources = document.createElement("div");
+  sources.className = "cols3";
+  sources.appendChild(field("Source", "p-src", data.source, "e.g. Monster")); sources.appendChild(field("Listing ID", "p-lid", data.listing_id)); sources.appendChild(field("Salary text", "p-sal", data.salary_text));
+  div.appendChild(sources);
+  const dates = document.createElement("div");
+  dates.className = "cols2";
+  dates.appendChild(field("Claimed posted (ISO date)", "p-claimed", data.claimed_posted, "2026-09-25")); dates.appendChild(field("First seen (ISO date)", "p-seen", data.first_seen, "2025-12-24"));
+  div.appendChild(dates);
+  remove.addEventListener("click", () => div.remove());
   wrap.appendChild(div);
 }
 
@@ -211,10 +266,6 @@ function collectPostings() {
     claimed_posted: div.querySelector(".p-claimed").value,
     first_seen: div.querySelector(".p-seen").value
   }));
-}
-
-function esc(s) {
-  return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 }
 
 const EXAMPLES = {
@@ -270,7 +321,7 @@ const EXAMPLES = {
 
 function loadExample(which) {
   if (which === "uline") {
-    document.getElementById("g-postings").innerHTML = "";
+    document.getElementById("g-postings").replaceChildren();
     EXAMPLES.uline.forEach(p => addPosting(p));
     return;
   }
@@ -278,7 +329,7 @@ function loadExample(which) {
   const claimId = which === "wauna" ? "v-claim" : "p-claim";
   const boxId = which === "wauna" ? "v-sightings" : "p-sightings";
   document.getElementById(claimId).value = ex.claim;
-  document.getElementById(boxId).innerHTML = "";
+  document.getElementById(boxId).replaceChildren();
   ex.sightings.forEach(s => addSighting(boxId, s));
 }
 
@@ -291,61 +342,125 @@ function verdictClass(v) {
 
 async function postJSON(path, body, resultId) {
   const box = document.getElementById(resultId);
-  box.innerHTML = "<p class='score'>Running doctrine…</p>";
+  const loading = document.createElement("p");
+  loading.className = "score";
+  loading.textContent = "Running doctrine…";
+  box.replaceChildren(loading);
   try {
     const resp = await fetch(path, {
       method: "POST", headers: { "Content-Type": "application/json" },
       body: JSON.stringify(body)
     });
     const data = await resp.json();
-    if (!resp.ok) { box.innerHTML = '<p class="err">Error: ' + esc(data.error || resp.statusText) + "</p>"; return; }
-    box.innerHTML = renderResult(data);
+    if (!resp.ok) {
+      const error = document.createElement("p");
+      error.className = "err";
+      error.textContent = "Error: " + (data.error || resp.statusText);
+      box.replaceChildren(error);
+      return;
+    }
+    box.replaceChildren(renderResult(data));
   } catch (e) {
-    box.innerHTML = '<p class="err">Request failed: ' + esc(e.message) + "</p>";
+    const error = document.createElement("p");
+    error.className = "err";
+    error.textContent = "Request failed: " + (e instanceof Error ? e.message : String(e));
+    box.replaceChildren(error);
   }
 }
 
 function signalList(signals) {
-  if (!signals || !signals.length) return "<p>No signals recorded.</p>";
-  return "<ul>" + signals.map(s => "<li>" + esc(s) + "</li>").join("") + "</ul>";
+  if (!signals || !signals.length) {
+    const empty = document.createElement("p");
+    empty.textContent = "No signals recorded.";
+    return empty;
+  }
+  const list = document.createElement("ul");
+  signals.forEach(signal => {
+    const item = document.createElement("li");
+    item.textContent = signal;
+    list.appendChild(item);
+  });
+  return list;
 }
 
 function renderResult(d) {
-  let html = '<p class="score">Source access: ' + esc(d.source_access) +
-    ' · ' + esc(d.release_status) + '</p><p>' + esc(d.note) + '</p>' +
-    '<p class="verdict ' + verdictClass(d.verdict) + '">' + esc(d.verdict) + "</p>";
+  const fragment = document.createDocumentFragment();
+  const paragraph = (className, value) => {
+    const element = document.createElement("p");
+    if (className) element.className = className;
+    element.textContent = value == null ? "" : String(value);
+    return element;
+  };
+  const card = title => {
+    const element = document.createElement("div");
+    element.className = "card";
+    const heading = document.createElement("h3");
+    heading.textContent = title;
+    element.appendChild(heading);
+    return element;
+  };
+  const addMetric = (parent, prefix, value, suffix = "") => {
+    parent.appendChild(document.createTextNode(prefix));
+    const bold = document.createElement("b");
+    bold.textContent = value == null ? "" : String(value);
+    parent.appendChild(bold); parent.appendChild(document.createTextNode(suffix));
+  };
+  fragment.appendChild(paragraph("score", "Source access: " + (d.source_access ?? "") + " · " + (d.release_status ?? ""))); fragment.appendChild(paragraph("", d.note)); fragment.appendChild(paragraph("verdict " + verdictClass(d.verdict), d.verdict));
   if (d.corroboration_score !== undefined) {
-    html += '<p class="score">Corroboration score <b>' + d.corroboration_score +
-            "</b> · independent roots <b>" + d.independent_roots + "</b>" +
-            (d.official_record ? " · <b>official record</b>" : "") + "</p>";
+    const score = paragraph("score", "");
+    addMetric(score, "Corroboration score ", d.corroboration_score, " · independent roots ");
+    const roots = document.createElement("b");
+    roots.textContent = String(d.independent_roots ?? "");
+    score.appendChild(roots);
+    if (d.official_record) score.appendChild(document.createTextNode(" · official record"));
+    fragment.appendChild(score);
   }
-  html += '<div class="card"><h3>Rationale</h3><p>' + esc(d.rationale) + "</p></div>";
+  const rationale = card("Rationale");
+  rationale.appendChild(paragraph("", d.rationale));
+  fragment.appendChild(rationale);
   if (d.indicators && d.indicators.length) {
-    html += '<div class="card"><h3>Hostile-spread indicators</h3><p class="mono">' +
-            d.indicators.map(esc).join("\n") + "</p>" +
-            "<p>Burst: <b>" + d.burst_detected + "</b> · Orphaned: <b>" + d.orphaned +
-            "</b> · Single origin: <b>" + d.single_origin +
-            "</b> · Clone army: <b>" + d.clone_army_size + "</b></p></div>";
+    const indicators = card("Hostile-spread indicators");
+    indicators.appendChild(paragraph("mono", d.indicators.join("\n")));
+    const summary = paragraph("", "");
+    addMetric(summary, "Burst: ", d.burst_detected, " · Orphaned: ");
+    addMetric(summary, "", d.orphaned, " · Single origin: ");
+    addMetric(summary, "", d.single_origin, " · Clone army: ");
+    addMetric(summary, "", d.clone_army_size);
+    indicators.appendChild(summary);
+    fragment.appendChild(indicators);
   }
   if (d.text_groups !== undefined) {
-    html += '<div class="card"><h3>Ghost signals</h3><p>Text groups <b>' + d.text_groups +
-            "</b> · largest group <b>" + d.largest_group_size + "</b> · sources <b>" +
-            d.distinct_sources + "</b> · listing IDs <b>" + d.distinct_listing_ids + "</b>" +
-            (d.circulation_days !== null ? " · circulation <b>" + d.circulation_days + " days</b>" : "") +
-            (d.freshness_gap_days !== null ? " · freshness gap <b>" + d.freshness_gap_days + " days</b>" : "") +
-            "</p></div>";
+    const ghost = card("Ghost signals");
+    const summary = paragraph("", "");
+    addMetric(summary, "Text groups ", d.text_groups, " · largest group ");
+    addMetric(summary, "", d.largest_group_size, " · sources ");
+    addMetric(summary, "", d.distinct_sources, " · listing IDs ");
+    addMetric(summary, "", d.distinct_listing_ids);
+    if (d.circulation_days !== null) addMetric(summary, " · circulation ", d.circulation_days, " days");
+    if (d.freshness_gap_days !== null) addMetric(summary, " · freshness gap ", d.freshness_gap_days, " days");
+    ghost.appendChild(summary);
+    fragment.appendChild(ghost);
   }
-  html += '<div class="card"><h3>Signals</h3>' + signalList(d.signals) + "</div>";
+  const signals = card("Signals");
+  signals.appendChild(signalList(d.signals));
+  fragment.appendChild(signals);
   if (d.corroboration) {
     const c = d.corroboration;
-    html += '<div class="card"><h3>Base corroboration</h3><p class="verdict ' +
-            verdictClass(c.verdict) + '" style="font-size:18px">' + esc(c.verdict) +
-            '</p><p class="score">Score <b>' + c.corroboration_score + "</b> · roots <b>" +
-            c.independent_roots + "</b></p><p>" + esc(c.rationale) + "</p></div>";
+    const base = card("Base corroboration");
+    const verdict = paragraph("verdict " + verdictClass(c.verdict), c.verdict);
+    verdict.style.fontSize = "18px";
+    const score = paragraph("score", "");
+    addMetric(score, "Score ", c.corroboration_score, " · roots ");
+    const roots = document.createElement("b");
+    roots.textContent = String(c.independent_roots ?? "");
+    score.appendChild(roots);
+    base.appendChild(verdict); base.appendChild(score); base.appendChild(paragraph("", c.rationale));
+    fragment.appendChild(base);
   }
-  html += '<div class="card"><h3>Audit record</h3><p class="mono">' +
-          esc(JSON.stringify(d, null, 2)) + "</p></div>";
-  return html;
+  const audit = card("Audit record");
+  audit.appendChild(paragraph("mono", JSON.stringify(d, null, 2)));
+  fragment.appendChild(audit);
+  return fragment;
 }
 
 function runVerify() {

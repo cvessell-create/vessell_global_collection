@@ -8,6 +8,19 @@ import pytest
 from vessell import metadata_observatory as observatory
 
 
+@pytest.mark.parametrize("declaration", [
+    '<!DOCTYPE testsuites SYSTEM "file:///nonexistent-external.dtd">',
+    '<!DOCTYPE testsuites [<!ENTITY fixture "expanded">]>',
+])
+def test_junit_rejects_dtds_and_entities(tmp_path, declaration):
+    from defusedxml.common import DefusedXmlException
+
+    path = tmp_path / "malicious.xml"
+    path.write_text(declaration + '<testsuites/>')
+    with pytest.raises(DefusedXmlException):
+        observatory.summarize_junit(path)
+
+
 def test_junit_retains_only_outcomes_hashed_ids_and_timings(tmp_path: Path) -> None:
     path = tmp_path / "tests.xml"
     path.write_text(
