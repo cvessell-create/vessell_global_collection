@@ -188,7 +188,8 @@ def review_memory(
         )
         if decision != "correct":
             return None
-        assert replacement is not None
+        if replacement is None:
+            raise AssertionError
         replacement_id = str(uuid.uuid4())
         connection.execute(
             """INSERT INTO memories
