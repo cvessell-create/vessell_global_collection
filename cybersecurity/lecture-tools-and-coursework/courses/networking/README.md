@@ -11,6 +11,15 @@ separate from licensed publisher material and preserved lecture sources.
 | [02](./week-02/notes.md) | Chapters 4-5: physical/data link, Ethernet, IP addressing and transport | Original notes, diagrams and concept JSON; selected-source review, exact course week NOT_VERIFIED |
 | [03](./week-03/notes.md) | TCP/UDP comparison, specialties, SYN floods and reflection/amplification | RFC-grounded draft plus timestamped paraphrases of owner-supplied video transcript; no audio verification; exact course week NOT_VERIFIED |
 
+## Ethernet assignment
+
+The [Ethernet paper draft](assignments/ethernet/response.md) and
+[Word document](assignments/ethernet/ethernet-networks.docx) address media access,
+collision/broadcast domains, representative speed/reach limits, historical LAN
+alternatives and Ethernet adoption. The [source record](assignments/ethernet/source-record.json)
+distinguishes opened public references from virtual-lab observations. This is an
+assistant-authored draft awaiting student review, not submitted work.
+
 ## TCP/UDP discussion resource
 
 Open the [discussion response](week-03/response.md), [searchable notes](week-03/notes.md),

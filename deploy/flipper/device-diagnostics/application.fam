@@ -1,0 +1,13 @@
+App(
+    appid="vessell_device_diag",
+    name="Vessell Device Diag",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="vessell_device_diag_app",
+    requires=["gui"],
+    stack_size=2048,
+    fap_category="Tools",
+    fap_version=(0, 1),
+    fap_author="Christopher R. Vessell",
+    fap_description="Read-only own-device firmware and Bluetooth diagnostics",
+    sources=["device_diag.c"],
+)

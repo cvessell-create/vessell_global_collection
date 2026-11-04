@@ -31,6 +31,8 @@ vessell-workflow = "vessell.workflow:main"
 vessell-game = "vessell.game_bridge:main"
 vessell-game-theory = "vessell.game_theory:main"
 vessell-ambient = "vessell.ambient.cli:main"
+vessell-flipper = "vessell.flipper_bridge:main"
+vessell-flipper-sandbox = "vessell.flipper_sandbox:main"
 vessell-verify-ui = "vessell.verifier_app:main"
 vessell-capture = "vessell.ambient.capture:main"
 vessell-program = "vessell.app.main:main"
@@ -62,7 +64,7 @@ vessell-chat = "vessell.si_chat:main"
 include = ["vessell*", "vessel*"]
 
 [tool.setuptools.package-data]
-vessell = ["schemas/*.json", "py.typed"]
+vessell = ["schemas/*.json", "knowledge/*.json", "py.typed"]
 "vessell.app" = ["*.html", "static/*.html"]
 
 [tool.ruff]

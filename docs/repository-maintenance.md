@@ -19,6 +19,35 @@ are not the primary product setup.
 
 ## Validation
 
+### Python dependency lock
+
+The root [uv.lock](../uv.lock) records exact transitive resolutions and artifact
+hashes for [pyproject.toml](../pyproject.toml), including its optional extras.
+It was generated with uv `0.13.6`. Keep the lock in version control for
+dependency scanning; the existing pip/requirements entry points remain supported.
+Those pip commands do not automatically enforce this lock.
+
+After an intentional dependency change, regenerate and check it:
+
+```sh
+uv lock
+uv lock --check
+```
+
+For a locked installation in a separate environment, select only the extras
+needed for the task (the local-LLM extra includes large model-runtime packages):
+
+```sh
+UV_PROJECT_ENVIRONMENT=/absolute/path/to/separate-venv uv sync --locked --extra dev --extra core
+```
+
+Do not synchronize over an existing working environment without reviewing the
+planned package changes. `uv sync --locked --dry-run --all-extras` checks the
+installation plan without installing it. A lock establishes resolved package
+versions, not vulnerability clearance or runtime compatibility on every platform.
+Standalone Python tools under `deploy/` and `cybersecurity/` have their own
+requirements and are not covered by the root project lock.
+
 Use the selected Python environment. In a checkout with `.venv`:
 
 ```sh

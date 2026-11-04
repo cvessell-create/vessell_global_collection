@@ -217,9 +217,15 @@ async function json(directory, name, value) { await save(directory, name, `${JSO
 async function readJson(file) { return JSON.parse(await readFile(file, "utf8")); }
 
 async function run(program, args, log) {
+  if (!["ffmpeg", "ffprobe", "whisper-cli"].includes(program)) {
+    throw new Error(`Unsupported local executable: ${program}`);
+  }
   const output = [];
   await new Promise((resolve, reject) => {
-    const child = spawn(program, args, { stdio: ["ignore", "pipe", "pipe"] });
+    const options = { stdio: ["ignore", "pipe", "pipe"], shell: false };
+    const child = program === "ffmpeg" ? spawn("ffmpeg", args, options)
+      : program === "ffprobe" ? spawn("ffprobe", args, options)
+        : spawn("whisper-cli", args, options);
     let stderr = "";
     child.stdout.on("data", (chunk) => { log.push(chunk); output.push(chunk); });
     child.stderr.on("data", (chunk) => { log.push(chunk); stderr = (stderr + chunk).slice(-4000); });

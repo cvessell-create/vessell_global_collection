@@ -26,6 +26,22 @@ Superseded setup notes, demonstration skills and reports are in the
 [GitHub agent integration](docs/github-agent-integration.md) |
 [Review workspace](docs/ambient-workflows.md)
 
+[Vessell Creator workflow](docs/vessell-creator-workflow.md): bounded local
+research intake, project-scoped engineering memory, context packets, and
+explicitly gated completion checks.
+
+[Read-only Flipper USB bridge](docs/flipper-bridge.md): local firmware observations
+and explicitly requested local specialist submission; no radio commands or flashing.
+The separate [human-controlled game sandbox](docs/flipper-sandbox.md) adds a
+reviewed companion controller/display around Hail's retained native test slice,
+not the live campaign.
+
+[Local Hivemapper companion](companions/hivemapper/README.md): manually record
+mapping sessions, USD costs and pending/received HONEY, then explicitly save or
+export. Its optional localhost fleet API adapter is disabled by default and
+does not establish original-HDC eligibility. No live phone-app, dashcam, wallet,
+transaction or Flipper integration.
+
 ## Product focus: personal and family protection
 
 VessellFramework is being developed as a **personal and family privacy,

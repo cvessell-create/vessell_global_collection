@@ -37,6 +37,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 from vessell.open_links import extract_urls, repo_files
+from vessell.safe_http import safe_urlopen
 
 STAGING_DIRNAME = ".link-digest-staging"
 
@@ -152,7 +153,7 @@ def clean(text: str, limit: int) -> str:
 def http_fetch(url: str) -> Fetched:
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     try:
-        with urllib.request.urlopen(request, timeout=15) as resp:
+        with safe_urlopen(request, timeout=15) as resp:
             return Fetched(resp.status, resp.read(MAX_BYTES), resp.headers.get("Content-Type", ""))
     except urllib.error.HTTPError as exc:
         return Fetched(exc.code, b"")

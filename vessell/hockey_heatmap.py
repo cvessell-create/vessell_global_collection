@@ -47,6 +47,7 @@ from pathlib import Path
 from typing import Any
 
 from vessell.heatmap import _ansi_bg, _hex_to_rgb, _rgb_to_hex, _text_color
+from vessell.safe_http import safe_urlopen
 
 NHL_API_ROOT = "https://api-web.nhle.com/v1"
 USER_AGENT = "VesselFramework-HockeyHeatmap/1.0"
@@ -426,7 +427,7 @@ def _get_json(url: str, timeout: float) -> Any:
     if not url.startswith(NHL_API_ROOT + "/"):
         raise ValueError(f"refusing to fetch non-NHL URL: {url}")
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(request, timeout=timeout) as response:
+    with safe_urlopen(request, timeout=timeout) as response:
         payload = response.read(MAX_RESPONSE_BYTES + 1)
     if len(payload) > MAX_RESPONSE_BYTES:
         raise ValueError(f"response from {url} exceeds {MAX_RESPONSE_BYTES} bytes")

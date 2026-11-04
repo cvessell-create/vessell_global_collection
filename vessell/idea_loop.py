@@ -17,9 +17,11 @@ import time
 import urllib.error
 import urllib.request
 from collections import Counter
+from collections.abc import Callable
 from pathlib import Path
-from typing import Any, Callable
+from typing import Any
 
+from vessell.safe_http import safe_urlopen
 from vessell.si_chat import MEMORY_PATH, OLLAMA_URL, PERSONA, ROOT, LoopMemory
 
 SCHEMA = "vessell-game-idea/v1"
@@ -59,7 +61,7 @@ def ollama_generate(url: str = OLLAMA_URL, timeout: float = 180) -> Generate:
                 "options": {"temperature": 0.8, "num_predict": max_tokens}}
         req = urllib.request.Request(url.rstrip("/") + "/api/chat", data=json.dumps(body).encode(),
                                      headers={"Content-Type": "application/json"})
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
+        with safe_urlopen(req, timeout=timeout, allow_loopback=True) as resp:
             return str(json.loads(resp.read()).get("message", {}).get("content", "")).strip()
     return gen
 
