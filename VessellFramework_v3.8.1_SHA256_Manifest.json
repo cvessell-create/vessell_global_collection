@@ -1,6 +1,6 @@
 {
   "package_version": "3.12.0",
-  "generated_utc": "2026-11-08T17:49:18.858046+00:00",
+  "generated_utc": "2026-11-08T18:01:19.855512+00:00",
   "runtime_state_claim": "UNVERIFIED/NOT APPLIED",
   "runtime_state_scope": "Historical private assistant-skill installation; distinct from verified local 3.12.0 software.",
   "files": [
@@ -46,7 +46,7 @@
     },
     {
       "path": ".github/workflows/ci.yml",
-      "sha256": "af529c0027cd9831aa5f770998b1239db20e4e72d02241d016aef86c50c35e3d"
+      "sha256": "eaeb9c16888a7242c42f9fbc3c0d3185fd7b45858603cbf9fc865254b1070504"
     },
     {
       "path": ".github/workflows/copilot-setup-steps.yml",
@@ -1274,7 +1274,7 @@
     },
     {
       "path": "pyproject.toml",
-      "sha256": "52226ffd8224986dcf45732ca7f42665578dab161c019283b7bd5d7a792af740"
+      "sha256": "a7d0849f721cc4f1908cfe11a09099ca1883a010eb65f1f929091f3351d21a0c"
     },
     {
       "path": "r/convert_python_memory_db.R",
@@ -2002,7 +2002,7 @@
     },
     {
       "path": "uv.lock",
-      "sha256": "8f7410017341987b3b61f60d9b3b5bb30f07dd9b5ef2e6d72893c2f2dca706e0"
+      "sha256": "acc01b60087012f450dd552af71d1a1b7162e35bbbbb3cd704892c28786309d1"
     },
     {
       "path": "verify_manifest.py",
