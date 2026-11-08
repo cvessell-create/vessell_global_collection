@@ -42,6 +42,20 @@ with launch() as client:
 it runs within your process. `VerifierClient` connects to an already-running
 server. Both call the canonical Python verifier.
 
+The client accepts HTTP(S) loopback origins only (`localhost`, `127.0.0.1`,
+or `::1`), with no credentials, query, fragment or application path. Its transport
+pins validated addresses, bypasses environment proxies, and revalidates redirects.
+Credential-bearing requests in the shared HTTP transport reject redirects.
+API values, including score and Boolean fields, are rendered as DOM text rather
+than concatenated HTML.
+
+The shared local report writers reject `..` and symlink components, and use
+exclusive random temporary files followed by atomic replacement. Explicit
+operator-selected absolute output paths remain supported, including directories
+outside the checkout. This is not a repository sandbox or protection against an
+adversary concurrently replacing parent directories. The two evaluation outputs
+are individually atomic, not a single filesystem transaction.
+
 ## Static browser bundle
 
 The [Pages HTML](index.html) runs a separate Pyodide bundle. Runtime and Python

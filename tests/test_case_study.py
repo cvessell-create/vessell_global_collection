@@ -120,12 +120,13 @@ def test_failed_write_does_not_acknowledge_correction(tmp_path, monkeypatch):
     write_snapshot(path, original)
     register_dependent(original.id, "managed-json", str(path))
     correction = disavow(original, "operator", "withdrawn", corrected_text="Withdrawal")
-    original_write = Path.write_text
+    from vessell import case_study
+    original_write = case_study.write_output_text
 
-    def corrupt_write(self, data, *args, **kwargs):
-        return original_write(self, "{}" if self == path else data, *args, **kwargs)
+    def corrupt_write(destination, data):
+        return original_write(destination, "{}" if destination == path else data)
 
-    monkeypatch.setattr(Path, "write_text", corrupt_write)
+    monkeypatch.setattr(case_study, "write_output_text", corrupt_write)
     with pytest.raises(ValueError, match="read-back"):
         repair_snapshot(original, correction, path)
     dependent = propagate_correction(original.id)[0]

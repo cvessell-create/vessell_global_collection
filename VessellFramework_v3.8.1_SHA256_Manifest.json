@@ -1,6 +1,6 @@
 {
   "package_version": "3.12.0",
-  "generated_utc": "2026-10-15T21:35:59.995761+00:00",
+  "generated_utc": "2026-11-08T17:49:18.858046+00:00",
   "runtime_state_claim": "UNVERIFIED/NOT APPLIED",
   "runtime_state_scope": "Historical private assistant-skill installation; distinct from verified local 3.12.0 software.",
   "files": [
@@ -22,7 +22,19 @@
     },
     {
       "path": ".github/copilot-instructions.md",
-      "sha256": "c98b148d92e80ec61f60bc7ba0e73d8f2df7796b5689a5a6476988e28747dcb7"
+      "sha256": "98360d88e5a61f431be24e55836429d5ba9a78309ac2c1aeb79dd2cedba3ff8e"
+    },
+    {
+      "path": ".github/instructions/aikido_rules.instructions.md",
+      "sha256": "95f3f5b8e0c17f7e81fd09f9b26bc65db24acd750c99c9d9c62ec7e5fff8fd1f"
+    },
+    {
+      "path": ".github/prompts/vessell-build.prompt.md",
+      "sha256": "e4a12edb15a516ed73168b67071f2fae863fc68b1e88cca25101f157d24f7a14"
+    },
+    {
+      "path": ".github/skills/network-lab-portfolio/SKILL.md",
+      "sha256": "fb6e88176c72bf3fe57cd080b7f044a433300a5629172df0b0732b1f55906c74"
     },
     {
       "path": ".github/skills/r-inferential-workflow/SKILL.md",
@@ -34,27 +46,31 @@
     },
     {
       "path": ".github/workflows/ci.yml",
-      "sha256": "2f2ae35d6eab7b66cc40800d2b81fa5f35f5e485e5c79cb14a82c10a30d61010"
+      "sha256": "af529c0027cd9831aa5f770998b1239db20e4e72d02241d016aef86c50c35e3d"
     },
     {
       "path": ".github/workflows/copilot-setup-steps.yml",
-      "sha256": "9b58aad19aaa21ebfa38fee2f3ee27696b88d4e96cffb1b3ba1920d9bfd2385f"
+      "sha256": "f533ee0b48487aa87b47bd0164d0666785b642cf8fdb89ea716ddfda9b92b347"
     },
     {
       "path": ".github/workflows/dashboard-pages.yml",
-      "sha256": "83dfa674534e9be869f4517fc6ade0926e6336b227e41288ed084a6b59b7fe0f"
+      "sha256": "d538a46f652a106d82954d8460770a3cc08179fd50b6fef3caa416b3f4e1868e"
     },
     {
       "path": ".github/workflows/github-observatory.yml",
-      "sha256": "368f6a93ba83e4230e12cfd4ec07271fa3d4cbc84d854e70516ac4b33f68c243"
+      "sha256": "6dcadd38fa859a213fc26809bf96275206619412db9c3facc24b3528edc1eb64"
     },
     {
       "path": ".github/workflows/run-framework.yml",
-      "sha256": "3678a9b7ad672d85c566547d0d9d34f377a5b20d2f4cac768a1653cba019a4a2"
+      "sha256": "2998530a90461eb0d7302c805c8dd9774b4bc59f4dff328451d837b62f722e2e"
     },
     {
       "path": ".gitignore",
-      "sha256": "53a52c8cac378046ccfef70cf62b9284b386a684af4d4f069d60531daaca4c66"
+      "sha256": "e96eda6bb30743b7c37a026f4b332fe79a1fac2970937a5a678a07f7875832d8"
+    },
+    {
+      "path": ".vscode/c_cpp_properties.json",
+      "sha256": "f3201d5e52b09cf6b7da0fe0d2794ce1a4c1ed5c7a2d873842aea3166e40cce2"
     },
     {
       "path": ".vscode/extensions.json",
@@ -66,7 +82,7 @@
     },
     {
       "path": ".vscode/settings.json",
-      "sha256": "b8d560bf0694a461991a19463da1de3f6185ef169710fbacfa14dd787eafb584"
+      "sha256": "192f325f483169050782d43462502dce208dc750200b2d6f43b6efec6c85380f"
     },
     {
       "path": ".vscode/tasks.json",
@@ -122,7 +138,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "8de4d0a764f11d21bdc6ec3d66d1fc9e1c212168eb5b688b4af2d2ca546bffd7"
+      "sha256": "95ec4dfe9895f2a1e061074afff8ffe222e55789e8a85d843b3fb59a09b6ba7c"
     },
     {
       "path": "SECURITY.md",
@@ -130,7 +146,7 @@
     },
     {
       "path": "SKILL.md",
-      "sha256": "7db767111ef07c2dd7d5ea01c89dcb09f75774af26235812d30209775f1ec34d"
+      "sha256": "9cbfd7f0d3b88b8ae886790cccbea823c74994c559fb1d8dcf1b58762b039dc5"
     },
     {
       "path": "SQL_QUICK_REFERENCE.md",
@@ -146,7 +162,7 @@
     },
     {
       "path": "VesselFramework_Agent.md",
-      "sha256": "4e2536ea482faafe510a46ff0ed2b3536be602e02930fe9e1c5d82236cdf3f04"
+      "sha256": "ec2c9cf4a62c400d6d51e4d59910f6c1c849c2a68f912d5eef7e83f77fc120fe"
     },
     {
       "path": "VesselFramework_Agentic_SOC_Analyst_SKILL_v0.1.md",
@@ -202,11 +218,11 @@
     },
     {
       "path": "VesselFramework_Search_Gate_SKILL_v0.1.md",
-      "sha256": "37e352d040e6d2e71948061fdac8bf22263088d89c13c2b7b509148795354a1b"
+      "sha256": "aa75dd06d5785604014a98f0376a267434f9c49b49e0542974f8682b18bd6145"
     },
     {
       "path": "VesselFramework_SingleFile_EvilTwin_v0.2.py",
-      "sha256": "656d512d3eb85b6be20e95affb06df9da21dbc34f30ebacef43b5cb6c52f7341"
+      "sha256": "17bae26817819ebfeca952d1b3a2e6dae577e60814e74aec2f16af73fcbea4f7"
     },
     {
       "path": "VesselFramework_Skill_Creator_SKILL_v0.1.md",
@@ -297,8 +313,376 @@
       "sha256": "6d9022d1798c7cb34ddd6eaa78e71156c20c37e58299c592638aef68e4ad6be3"
     },
     {
+      "path": "companions/hivemapper/README.md",
+      "sha256": "935264766aa124767778ecc899c42e44ae5e413b6990bd65ffffce39a5203c39"
+    },
+    {
+      "path": "companions/hivemapper/account.html",
+      "sha256": "e7bc8d82abcc5c7f6a533c519e79e174adc5049dee8ea825ce92eefc3214ba30"
+    },
+    {
+      "path": "companions/hivemapper/account.js",
+      "sha256": "c7ba0c0190051336c6e3566a73ebd6834aad8a1491be3784d13a6782b02f148b"
+    },
+    {
+      "path": "companions/hivemapper/app.js",
+      "sha256": "32e52a9fc4d6be7867948c5fa64976a76b5084e4926aa4da95d36a790b591210"
+    },
+    {
+      "path": "companions/hivemapper/index.html",
+      "sha256": "33535fea91dcace41ed05a0e6e5515d6ed0fcda2feaff1627454b51840df5eb6"
+    },
+    {
+      "path": "companions/hivemapper/logic.js",
+      "sha256": "bbf44e10e593de2502dc4e4fe8fd3911963ebe47a2577937a9e3f59d44c62f3a"
+    },
+    {
+      "path": "companions/hivemapper/server.cjs",
+      "sha256": "eff79f62970e7e06fccca2e915f35071ea935404aec0732f6bde7bb2068dae1a"
+    },
+    {
+      "path": "companions/hivemapper/style.css",
+      "sha256": "375e9c0314ea4843c92ffd7f7720d34f6d6f6d7377e168fbac6a768f5a89d30e"
+    },
+    {
+      "path": "companions/hivemapper/tests/account.test.js",
+      "sha256": "8342ecbc4382004700d3f1b6b27cb532c1e6a8c826d7f89a9181321dc0c9a005"
+    },
+    {
+      "path": "companions/hivemapper/tests/app.test.js",
+      "sha256": "578dc276f2c150cdb886e79498902b5cf5da4ec3ee45171594066b601860ed43"
+    },
+    {
+      "path": "companions/hivemapper/tests/logic.test.js",
+      "sha256": "2a7d04f954ce300c602f074579d7b70e38e2db9fb702c4865686db28353c62a6"
+    },
+    {
+      "path": "companions/hivemapper/tests/server.test.js",
+      "sha256": "4eee771cfc6a510ad7cfe3a2971c0ce2273a071fa8bdb7a296aaac68f2eedded"
+    },
+    {
       "path": "compose.ambient.yml",
       "sha256": "3a9495f342468e13c94d2c61a2ec58ff2d49b18cf315bf6930e0be3aa426cd36"
+    },
+    {
+      "path": "cybersecurity/README.md",
+      "sha256": "5e5b96672643baa4c58bfa8d9d51fdce776a1aab0f526dc2c836dae105fad89d"
+    },
+    {
+      "path": "cybersecurity/authentication/README.md",
+      "sha256": "a9b0f3611c9c54542a2fd1f1f635934107fd7f847a4830d869a3b45f3e716234"
+    },
+    {
+      "path": "cybersecurity/authentication/authentication-gate.mjs",
+      "sha256": "c1807f92bd4a5bca33cf0d695450e82736e5bfac129549d62d5d83afac57060f"
+    },
+    {
+      "path": "cybersecurity/authentication/authentication-orchestrator.mjs",
+      "sha256": "02dac88f50c334c66c02b8c15626137eefb82e80e85392bda1852e26280605d1"
+    },
+    {
+      "path": "cybersecurity/authentication/test/authentication-gate.test.mjs",
+      "sha256": "69d659fcc9c0b6844a523be6fb979ffb04a15e6d6be2b330bd18f763faad8876"
+    },
+    {
+      "path": "cybersecurity/authentication/test/authentication-orchestrator.test.mjs",
+      "sha256": "eaa543de84ae4f1d2eb766709203dab41340746d6d090fc8e570edd65005bde2"
+    },
+    {
+      "path": "cybersecurity/authentication/test/totp.test.mjs",
+      "sha256": "e1db47ca774d767542e2b8c5e40183a872ddc5d41a63ba301f0340756cc59316"
+    },
+    {
+      "path": "cybersecurity/authentication/totp.mjs",
+      "sha256": "3396577be4735152d00e8309bd62359e1dc899e42c56ce9cf0786e4994c38702"
+    },
+    {
+      "path": "cybersecurity/author-sources/provenance.json",
+      "sha256": "20ed0d110c9a85590bba1b2e6cb664758fee67f8acd775520b1adf8a9486ded2"
+    },
+    {
+      "path": "cybersecurity/awesome-hacking/LICENSE",
+      "sha256": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673"
+    },
+    {
+      "path": "cybersecurity/awesome-hacking/README.md",
+      "sha256": "9497243ab8ff5b710ee36280402aa5096fab7c79d4886b575dea3c7e47ffc592"
+    },
+    {
+      "path": "cybersecurity/awesome-hacking/catalog.json",
+      "sha256": "f21cb49bd6e0fb179d2a7ef187f19356bd80fcae65a0d37b3853ca873842af29"
+    },
+    {
+      "path": "cybersecurity/consolidation.json",
+      "sha256": "6c8b097b556f6f4cb7f8bf9e18fc8076fd5a0697946afa1dd948a627f9a605a8"
+    },
+    {
+      "path": "cybersecurity/docs/architecture.md",
+      "sha256": "59995bfed3be7320595434521f9975e63fcb4e2b2bc15cf1c73fdf0d80e00b17"
+    },
+    {
+      "path": "cybersecurity/docs/security-model.md",
+      "sha256": "10ca9357e997070d22623d29fc2616714143d60bb149eaa0f79841ab3507c0e2"
+    },
+    {
+      "path": "cybersecurity/docs/test-results.md",
+      "sha256": "c4b8f41433b0dfdab03d3a039fe2e1a2f3bf5b1724e4b1559f8a83dff42cf3cc"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/README.md",
+      "sha256": "569e02d6b4d824b59fb0bd076a44b32061e35e6b097a4bea00574690c2b7eeb5"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/authorization.example.json",
+      "sha256": "6f9f1f12d2217c3dc9aec14f9a21636804f278a351c31d28d8fd8945b80ab982"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/batch-transcribe.mjs",
+      "sha256": "73d5e87f50444b8bf485c5c575befe7f0fa48cf993d9cfdb8ab6c9f9a29497c5"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/README.md",
+      "sha256": "f572992c50b3620166406b0045a6e19706fdfe787d81170cc5b11de21e1b8b23"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/assignments/ethernet/ethernet-networks.docx",
+      "sha256": "ebd689d43a90212079371658269b6246cfe4191c004bc14bf0eaf396fc0b8d83"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/assignments/ethernet/response.md",
+      "sha256": "f64b5a2ddfe20eeac15af879b746c2c83ddf3115d75a25194c57be14b8581896"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/assignments/ethernet/source-record.json",
+      "sha256": "53c7c72693f8f2a56fd1321b7c9daa6ba6a4a806829ccc75e2596efae1ba27d0"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/book-guide/chapter-map.json",
+      "sha256": "58882cf91f63f41ab7360f2c59046e0ba305459909b8c85bd267d2c0da3d4a35"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/book-guide/notes.md",
+      "sha256": "c70a6130f35a2378e3524af037892182bc39a5f525609393b2942e83f44dfbf7"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-01/notes.md",
+      "sha256": "43650026e57d30c89bce0fe2c704330237d7fe2d84823cae6b08653cd3d3e862"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-01/source-record.json",
+      "sha256": "451edbe77f9075ca51f25ffe00bd2deab1d86cb5b3a2a05b9b2e21d93e3423a0"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-01/sources/local-whisper-transcript.srt",
+      "sha256": "63f07bb4cdc238c7ea18983ed7fbf547a47efd49476b007ddeaf0da20a5bf0fe"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-01/sources/local-whisper-transcript.txt",
+      "sha256": "dbd11fa3eea2175076cdd824aba47a9d990e23062b04d44cd9971c9b84364476"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-01/sources/search-extraction.json",
+      "sha256": "6e8d0360a460464c3ded1ed732e813cf0572167cab8afc955fc597f33dfa1e0e"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-01/sources/search-slides.txt",
+      "sha256": "efae90a72553322c62fb8947cbf5ddf8d78cd65e39f809bae7eaa8b28ed94723"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-01/sources/search-transcript.txt",
+      "sha256": "76ba7d4da8848159dc6c68bfe341072074666643c85258dac710f0c2a3eb519b"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-02/concepts.json",
+      "sha256": "060b280a5c1142f06e236c348c4ebd42363b5a496ed5bdfea316b7384a0fd9ae"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-02/diagrams.md",
+      "sha256": "77448ef78260dca23fbf9e3b86d909e9b858c9b2d495f367a788e3614fec57b9"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-02/notes.md",
+      "sha256": "fee0626b76d51a3370ad643dafd20b682a002360d0baf381eeba62a7a70c1d7b"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-02/source-record.json",
+      "sha256": "d11fa4ea78ce8ac9ea91473716f4b32f33d3fd53200c2cf18924822098a36de1"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-03/knowledge.json",
+      "sha256": "145ece6e78d0d0eafaba78cddaf4b7a60c7329287fdb554dc6059ddb0527173d"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-03/notes.md",
+      "sha256": "4e8cdc12a96ea0170e5efa36c73b5a05dfd633da7bf5fd67dbf11cdfd4ac1918"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-03/response.md",
+      "sha256": "b629ba323b516f04913c33755607c5a65cf3bf6bcad6362ab0582a8cda6b8473"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-03/source-record.json",
+      "sha256": "8428b05ec87ebc659d00bab55468f76b651f55ab7504a7b60540f0c75f764500"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/knowledge.mjs",
+      "sha256": "a92cf7948ee318140fc52f800262638fffb77acfb2a437e326807fa124f9244d"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/labs/network-infrastructure/learning-record.json",
+      "sha256": "2610879881db636f2a9396cc66ddf01f59d95601f176506a5df4463281a74126"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/package.json",
+      "sha256": "462de3952502c276f33403f55b44db2ea6dab5c573d20884967acd892f24f26f"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/portfolio/demo-course/week-01/sources/search-transcript.txt",
+      "sha256": "7c022e679446543ff098a99a605283cd94c26200e5bbffd92cbb0dc7c7a8c964"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/portfolio/questions.json",
+      "sha256": "de54e89faabbbf841d3d0b3c16bf3d7c2ce6e288a4181b4c77ec432017f3c0ba"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/portfolio/research.json",
+      "sha256": "a0beb65257d10bdd9ae8d29b40a25a808da36d0e2a9b29630571c9691b6875db"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/scripts/build-lab-portfolio.mjs",
+      "sha256": "1673ffcb0769531f21a9e984908bf7d42ee9ed24b93f182a9da17ff9e542bfdf"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/scripts/build-portfolio.mjs",
+      "sha256": "ddafed48b2ddaefb96913fa8d6fcf87c5245fa4d21afbddd7d4f2440f95c19bc"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/scripts/validate-course.mjs",
+      "sha256": "e2c65d89c8f22803949f886b914b5427ea21f135549dcad35601f4152a3828c9"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/test/knowledge.test.mjs",
+      "sha256": "da573534ac6e197d8ad68781b8528921349fd9b13fde8b1a5319beaf9bab15e6"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/test/lab-portfolio.test.mjs",
+      "sha256": "a6d2e3d4e2b3e89ee107c9e44d2d0a6814822f02a17dbbcf2f388c5aa0ba8da6"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/test/media-boundary.test.mjs",
+      "sha256": "ed28beac94610efa27afda3c72f8f6c2014091cae0a2886c47a12e72683e1e19"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/test/portfolio.test.mjs",
+      "sha256": "275ce2d2d61e3234a2637464b433e99b514f00b5bcb0f8a379be38f825f9fdcb"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/test/replay.test.mjs",
+      "sha256": "37590798f7aa8bd63606ef804d9b1b9942338d0ac4db8acba53335e50af641a0"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/test/toolkit.test.mjs",
+      "sha256": "b74968051317a7bd6edcb6b91d65155b0c0d8fdc86c09545d406f4e669b7716f"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/toolkit.mjs",
+      "sha256": "6223bbbfe4861ea988f85dd3b546eaf521f39aac0a9457da332df2cc32efe4fa"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/validation.json",
+      "sha256": "9445a7235e0f4fef22c9d2388b38353dec914f12200901d30019364d9877a88e"
+    },
+    {
+      "path": "cybersecurity/metadata-lab/ATTRIBUTION.md",
+      "sha256": "138312759e6fd262533fa124f26ffb1e7ba04ee4e64e83528b2c20b95f4a5446"
+    },
+    {
+      "path": "cybersecurity/metadata-lab/README.md",
+      "sha256": "29d3712aba9cf36e7f4331280c273c6649041dc246c13a6dbef25a067f3029a4"
+    },
+    {
+      "path": "cybersecurity/metadata-lab/analyze-report.mjs",
+      "sha256": "b2ab3075ed7ae3f268f0039de4a194084cfedfc0d0bd726c2a440564d83bd215"
+    },
+    {
+      "path": "cybersecurity/metadata-lab/decode_ds_store.py",
+      "sha256": "26cb840713de2c2a269fd8c31f4d97522f14e1e2d1d1d1f31d1178d87814ca4d"
+    },
+    {
+      "path": "cybersecurity/metadata-lab/metadata-context.mjs",
+      "sha256": "74d70a85ab621023d47ffc1c1af033f5fb39a9612ba8a72b14e10273549e0ddc"
+    },
+    {
+      "path": "cybersecurity/metadata-lab/requirements.txt",
+      "sha256": "a84c351538e068261c7a4137189b881af940cec2f095745c46633825ce5104dd"
+    },
+    {
+      "path": "cybersecurity/metadata-lab/test/metadata-context.test.mjs",
+      "sha256": "589fc979ccef364fce65be5da3f071fea341ceb395f324b395af0214797b16b5"
+    },
+    {
+      "path": "cybersecurity/metadata-lab/test/test_decode_ds_store.py",
+      "sha256": "c8e7ead39d358bb2a0e31a8ef36779b257610e7765067e6ccb696031884f2a83"
+    },
+    {
+      "path": "cybersecurity/package-lock.json",
+      "sha256": "dc2606efc810ffc4831fc0d3a5bd307b78e1597a8f5206beacc1948ce3937f1c"
+    },
+    {
+      "path": "cybersecurity/package.json",
+      "sha256": "4854e8b5a89ab39d199469fcf060de775bc5e3a94a5029cb05c715634c0756bd"
+    },
+    {
+      "path": "cybersecurity/password-lab/README.md",
+      "sha256": "f78725caac1106617090bd7190c03bd6b83005f60dfd581811f1d44b578d1205"
+    },
+    {
+      "path": "cybersecurity/password-lab/formulas.mjs",
+      "sha256": "a7bc2bafe347b3b2d96d4d0111a146f761f39e5b58c487d9a477e88560de757a"
+    },
+    {
+      "path": "cybersecurity/password-lab/lab.mjs",
+      "sha256": "71b2d85d3cdaba161f1b37727f924e55a4c937a6e011b1c3da9759ac41386b0d"
+    },
+    {
+      "path": "cybersecurity/password-lab/package.json",
+      "sha256": "a09b9e16050b6f0b1febb81a30e73359b85730b8b058ba168235e3d9d3af0fd4"
+    },
+    {
+      "path": "cybersecurity/password-lab/rules.mjs",
+      "sha256": "aa67c194c9c7f9a95fe64cf8e2ee76f138fdeac78811488947505a3f29b13ff6"
+    },
+    {
+      "path": "cybersecurity/password-lab/test/formulas.test.mjs",
+      "sha256": "1adb92b8b15be9bc3f8de986601663996af0747011d3cebf72998e06e71aa7c6"
+    },
+    {
+      "path": "cybersecurity/password-lab/test/lab.test.mjs",
+      "sha256": "c54568582cd519c63d01a9b7efce0dd7412efa1e047f19d351d3da0b72b94b82"
+    },
+    {
+      "path": "cybersecurity/password-lab/test/paper-properties.test.mjs",
+      "sha256": "97ea52f19d674772f30353b0d7f3059ffba3eb9e07ef46e46f0d6844c8cee85b"
+    },
+    {
+      "path": "cybersecurity/password-lab/test/rules.test.mjs",
+      "sha256": "4b39cc3a0c7a3ec6da4bcc01aed6db5358b8b8f01a5d488c2d96cb8231b84416"
+    },
+    {
+      "path": "cybersecurity/research/Vessell_Case_Policy_Transform_APA7.docx",
+      "sha256": "fe0378658a5db3faac33e206a27e92644e12e4ecfe4b47bf41540551fe429c80"
+    },
+    {
+      "path": "cybersecurity/skills/authorized-assessment-extraction/SKILL.md",
+      "sha256": "678ac7c20eab18ec6fa39a4c984eada6dd8777467e77f2a9cdae42d07ebe8776"
+    },
+    {
+      "path": "cybersecurity/skills/networking-course/SKILL.md",
+      "sha256": "5ba5470a55fdb25cff9050f00217e15c5fd3baedb0ca971c2a738b6ecfca10f6"
+    },
+    {
+      "path": "cybersecurity/validation.json",
+      "sha256": "3cdfc5bce2bbc169fc9c7005019b85781daa85df54aaee809c6142e89ed655a8"
     },
     {
       "path": "dashboard/README.md",
@@ -357,12 +741,40 @@
       "sha256": "237f68beb9e5198d94b217868a1d08f3a26a58f9d9837a10b3ce09bec8a8727f"
     },
     {
+      "path": "deploy/flipper/device-diagnostics/.gitignore",
+      "sha256": "1706d84650f3106a5e4160c0ce7c885fb00320d3d7513e484d83894646db1d8f"
+    },
+    {
+      "path": "deploy/flipper/device-diagnostics/README.md",
+      "sha256": "e0465af4d6c79ce76c7b5ee0f5d4a7143452baec970ddfc3162ade11d340a91d"
+    },
+    {
+      "path": "deploy/flipper/device-diagnostics/application.fam",
+      "sha256": "13a1f4d164e75b60d4cc0b212e826c3a82043dd19f1e05f7dfaceb299d9100f2"
+    },
+    {
+      "path": "deploy/flipper/device-diagnostics/device_diag.c",
+      "sha256": "349c1d4d3f6a16d0be0928f164367e129612a0e413673a2eaba1b817cbdaf599"
+    },
+    {
+      "path": "deploy/flipper/device-diagnostics/diag_fields.h",
+      "sha256": "47dde48e27d8342f54b3d92c69a11ad7a751b97c03a84c7dd823b90f89e6b21d"
+    },
+    {
+      "path": "deploy/flipper/device-diagnostics/requirements-build.txt",
+      "sha256": "e3002f2a657f9a5268623f5106a3e6335b82f29c03d4393b9fea6c218a69e9e5"
+    },
+    {
+      "path": "deploy/flipper/device-diagnostics/test_diag_fields.c",
+      "sha256": "9e40b8a35f888de5ce920b50c4ff0417cfa18f5e90280cc3d071d2affa5c8f80"
+    },
+    {
       "path": "docs/agent-capabilities.json",
-      "sha256": "c7bee4cb019067bbf53cba9ad0c11c9ffbf0d22a10779e3de75b5789655ab958"
+      "sha256": "c608b28ae54ab5426074426d1f2e6bc5545f7e2455820ccaf76f5008510ccf8c"
     },
     {
       "path": "docs/agent-reference-index.json",
-      "sha256": "270021e29b521c7d4526ee3e8e44463f70b4fb181360e56fc51945459f004e2b"
+      "sha256": "80838ea22e78a1352b34a2b1948060c1a878f79173d54293a5347b689d875564"
     },
     {
       "path": "docs/agent-search.js",
@@ -398,11 +810,23 @@
     },
     {
       "path": "docs/claim-verifier.md",
-      "sha256": "01d25e9ca9ffed794b42747b271d8a86fc1aaf6ea59dbba4b816bfc1389cb1d8"
+      "sha256": "76cba409ae7b30de74b8d8e40cd55600ca09f84c9c5e94eb5d241470a7e21822"
     },
     {
       "path": "docs/evaluation-methods.md",
       "sha256": "0aeeef0c1c6900117ad5bf225f2cf846664485d17a3d1a5d41a6aaf7596d41d6"
+    },
+    {
+      "path": "docs/flipper-bridge.md",
+      "sha256": "e5645b79a3bdcbaa0dec581211e0e5739880a3cba52ed73302fa7db8fba3709b"
+    },
+    {
+      "path": "docs/flipper-catalog-apps.md",
+      "sha256": "854c93c1a4f4a0362cbdb782ffa960abe6cf4c42f27d50515f193c40f63fd99b"
+    },
+    {
+      "path": "docs/flipper-sandbox.md",
+      "sha256": "d6f3acd980ac5b4f2d958e3c4989958c43d4d4352ca1c059e8933f1cf9d27bc3"
     },
     {
       "path": "docs/free-method-courses.md",
@@ -414,7 +838,7 @@
     },
     {
       "path": "docs/game-integration.md",
-      "sha256": "363faa4dc6dfecc9b9db654ee5f4bc3274d86c358bb77d8c2135647253b31bef"
+      "sha256": "e5f216487ad00d96eb075f7937bc0dac2be4e9d2c79f592b73f11c8b84ec0e3a"
     },
     {
       "path": "docs/game-theory-framework-audit.md",
@@ -534,7 +958,7 @@
     },
     {
       "path": "docs/index.html",
-      "sha256": "5e0079feeafb378e760b8b179a28eec3256eb7b5d20f50e3be85ae074ee2a74b"
+      "sha256": "68807c64ef2fc7b099156f918fc737f92f8521216da0c350ee908c0e57135780"
     },
     {
       "path": "docs/knowing-field-framework-audit.md",
@@ -609,8 +1033,20 @@
       "sha256": "f011c355e4e638eb867cbcebe0afc92b061f7255c7aa052b59af0d46f9cda97a"
     },
     {
+      "path": "docs/reference-catalogs/LICENSE-awesome-python",
+      "sha256": "40adf29211f429da45be3e92cf2c4955f980e5d39d82b6c49fff8ccd18bad5ec"
+    },
+    {
+      "path": "docs/reference-catalogs/awesome-python-catalog.json",
+      "sha256": "d7a82c17c7f35e9a8394839deebbeefc7791288fe54a2f05c92f079c5462351c"
+    },
+    {
+      "path": "docs/reference-catalogs/awesome-python.md",
+      "sha256": "661dd281c4f03e031aaca4f2113f47bb0b68e23823242411d823a785bb60d38f"
+    },
+    {
       "path": "docs/references.md",
-      "sha256": "436818ff9069a5e53a0e2e3a1781885877fa62d6e76ddef25f37161430a0451b"
+      "sha256": "a506421debae684d9c7684a7c4854497c04461104677f46c550dd39c60890263"
     },
     {
       "path": "docs/replay-lab.md",
@@ -618,7 +1054,11 @@
     },
     {
       "path": "docs/repository-maintenance.md",
-      "sha256": "e6c150f21d2207f579873411bcd74cdd7a0d0fe6ad9ea6289175eca9b57c271c"
+      "sha256": "60b7ee8b7e7f84e66512533b55d02caaa42fb1f2d2aaa53805b4a6318b56f22d"
+    },
+    {
+      "path": "docs/security-auto-triage.md",
+      "sha256": "d6f9de30025093ee4284bb619a56d0a0a94bb666f3732304c0b177c3c4fd4cf7"
     },
     {
       "path": "docs/si-loop-development-judgments.md",
@@ -661,6 +1101,10 @@
       "sha256": "f0db6ac0cb0ef18f685f9d37dfeaf33f69e50c98b19b2295590328009498e960"
     },
     {
+      "path": "docs/vessell-creator-workflow.md",
+      "sha256": "da37fdfcadf80cee536553c0c7f74e6230c0cb51728c70fb81b044d685fc9acd"
+    },
+    {
       "path": "docs/vessell-formula-research-report.md",
       "sha256": "9cdf23c5af43b73577a4ecf25b3f18e78be6963ea3476723c825444e5f2fd3cc"
     },
@@ -669,8 +1113,16 @@
       "sha256": "3c36490f63f2546ccd12124cd2a408bb4df8969aef813bd05341065d291eaf75"
     },
     {
+      "path": "docs/vessell-task-command.md",
+      "sha256": "335ba59ad953bbcb77817ee25413a738f61f5cba1722b665a51e61c096029452"
+    },
+    {
       "path": "docs/washington-rcw-19.74.md",
       "sha256": "f9e084aac0dc279cef26bd982f8d4b0229ee0d981949c20cd21b897b855f1329"
+    },
+    {
+      "path": "docs/web-research-engine.md",
+      "sha256": "3041c478b9b2e3cfb70ea691bb6698e5c856450972032c017423fd6460369365"
     },
     {
       "path": "example_asset_inventory.json",
@@ -703,6 +1155,10 @@
     {
       "path": "examples/organizational_psychology_evidence_catalog.json",
       "sha256": "e408d4be59866cc1f57a0d26f5531c43f66e96fc6ec16ef1f82d8229c586056b"
+    },
+    {
+      "path": "examples/security-triage.synthetic.json",
+      "sha256": "8252d185912e7cadddbf831937cd34694b955663bc7f4b0a6ceb509f635a0200"
     },
     {
       "path": "frontend/app/api/github/[action]/route.ts",
@@ -766,11 +1222,11 @@
     },
     {
       "path": "frontend/package-lock.json",
-      "sha256": "feef79b3e89f0fcd05e582e1bc37d1f57e9a299ef1f6e29d2ead3ffe0c53cc6e"
+      "sha256": "cfc9e4cfd717eb6b215e5b6ed655a322026c64ec911da417771a65452134ab38"
     },
     {
       "path": "frontend/package.json",
-      "sha256": "0d7e3679e995d7fce8672d5dcedc45ba186998931b699d2a72d7b80f1e324007"
+      "sha256": "cc927557874b9b63debd236fe9c6e457553fbf73aee6ffb5ce8f7a88962ecae2"
     },
     {
       "path": "frontend/tests/auth.test.ts",
@@ -814,11 +1270,11 @@
     },
     {
       "path": "mnt/skills/user/vessel-framework-analyst/SKILL.md",
-      "sha256": "7db767111ef07c2dd7d5ea01c89dcb09f75774af26235812d30209775f1ec34d"
+      "sha256": "9cbfd7f0d3b88b8ae886790cccbea823c74994c559fb1d8dcf1b58762b039dc5"
     },
     {
       "path": "pyproject.toml",
-      "sha256": "5c232be51b9556bba82409d76e29a52d3378b4caad657b666da0a88d956b7a04"
+      "sha256": "52226ffd8224986dcf45732ca7f42665578dab161c019283b7bd5d7a792af740"
     },
     {
       "path": "r/convert_python_memory_db.R",
@@ -875,6 +1331,10 @@
     {
       "path": "r/test_statistics_environment.R",
       "sha256": "01e1475f7286cd78ce9407378f082d21bf7fdcf4627ec934ad5102a5df6265ec"
+    },
+    {
+      "path": "requirements-research.txt",
+      "sha256": "fa45419d9b8cc4eb57b1464623b2dc68bcc94bedb8fc55f1a5494c11ed381a62"
     },
     {
       "path": "requirements/agent.txt",
@@ -961,6 +1421,10 @@
       "sha256": "2ef5e62deba99d62d21b6ce8b09b6b5164f6bcbe698a09b49f24365a8de91c6c"
     },
     {
+      "path": "schemas/catalog.schema.json",
+      "sha256": "ed0a48b4f72d20af6dc7a5197c2597a17014ee31a9aa71170c625355dae6b009"
+    },
+    {
       "path": "schemas/claim.record.schema.json",
       "sha256": "9d49224474204b6a9c0a1afd0ffeadaeddf8458fdf737db775c519ff9f78c875"
     },
@@ -998,11 +1462,19 @@
     },
     {
       "path": "schemas/search.record.schema.json",
-      "sha256": "3714f08e0fda36ef365277688983988c41fe9574c1bd6e6db00fca5816cda31c"
+      "sha256": "b3b19711091a81f145b6688b727f3e200324c8054f04e134408c0937392f6637"
     },
     {
       "path": "schemas/skill_record.schema.json",
       "sha256": "e09e6f99e040ba504e048173fa95d6c768ed5c6a3216f9cd70276d7ecd584aba"
+    },
+    {
+      "path": "schemas/task-definition.schema.json",
+      "sha256": "475e9c92b7b38573cf44f8a823a39b3824b68e00a0b781093b7ad23e49c311f4"
+    },
+    {
+      "path": "schemas/verification-command-registry.schema.json",
+      "sha256": "c69f9459b39616bc062b546d7b18bcb294b5dc3bd724520ac478b8c23d563c07"
     },
     {
       "path": "schemas/verification.record.schema.json",
@@ -1035,6 +1507,10 @@
     {
       "path": "setup.py",
       "sha256": "1b23310bdfe19c5b478f0f50fc8586005c03f81beaa093ac34ea987d5d0af81b"
+    },
+    {
+      "path": "tasks/research/cybersecurity_research.json",
+      "sha256": "8ccd554a5b5ff84fd5a9b171d7ddb282629241d75e4135daba092e447817a0b3"
     },
     {
       "path": "tests/conformance/test_maskirovka_convergence.py",
@@ -1129,6 +1605,10 @@
       "sha256": "38c073e162247ca2ea521021f83257ebef496d219e7e997d2ea062bfd517cc02"
     },
     {
+      "path": "tests/test_agent_ssrf.py",
+      "sha256": "c095dd98c09352ff43ab6f3715a4c470854b4bee75f3b60dae1caaa4d8990c60"
+    },
+    {
       "path": "tests/test_agentic_soc.py",
       "sha256": "8f20dd08809bfa8ea499832801d57c2f7c0932ea46b6893fbb36d0ce4c2c83ad"
     },
@@ -1150,7 +1630,11 @@
     },
     {
       "path": "tests/test_case_study.py",
-      "sha256": "b70a9087fcf611dffa2b3b73a57984ae55f794526b9e874409b7bb197b12bd22"
+      "sha256": "5b1f0ee9beb88378c8ad1491bff86019cf98e4f3a85f6db02c17abdd07b76ccf"
+    },
+    {
+      "path": "tests/test_catalog.py",
+      "sha256": "12ae825e205ecef6922c67b5ed09851f0ed9d8887fab1c5b1fcd05e2c5c36fa2"
     },
     {
       "path": "tests/test_causal_paths.py",
@@ -1159,6 +1643,10 @@
     {
       "path": "tests/test_chat_duel.py",
       "sha256": "e0ff1396edae0300d3ac9ce58979a5afe51b4b1f3666b71f8610788797ac8765"
+    },
+    {
+      "path": "tests/test_cisa_kev_http.py",
+      "sha256": "976e8755e5fe967469a55782788dd3c33366aecbeb0010cf388fa4ecf28b2e05"
     },
     {
       "path": "tests/test_cisa_kev_intake.py",
@@ -1171,6 +1659,14 @@
     {
       "path": "tests/test_claim_lifecycle_api.py",
       "sha256": "e2fb8ca87e7b6d7271fcdbfe05037e82a0061c3430a96369b05e96f08236abd7"
+    },
+    {
+      "path": "tests/test_creator_context.py",
+      "sha256": "d4059943a77888df581635c228a2f602cc656ffc7ef838cdd0403012c2a31151"
+    },
+    {
+      "path": "tests/test_creator_finish.py",
+      "sha256": "cc4c03b2337d1378e41d637e2f69bc806bb84233844b421de0cdf4ebaefe27e8"
     },
     {
       "path": "tests/test_data_evidence.py",
@@ -1201,6 +1697,14 @@
       "sha256": "b2fc54fafc7b0d9c614673d778844ab70b900a15668f38019626640d732a39cf"
     },
     {
+      "path": "tests/test_flipper_bridge.py",
+      "sha256": "f9b47caced48237e06739b371e1f7d3859239946ec2e4337ee8a77edeb4eae18"
+    },
+    {
+      "path": "tests/test_flipper_sandbox.py",
+      "sha256": "03ad8b45c8ad8b6598e4ea4c55a257bc2740a562fc0a945f1d53f6c873a8072c"
+    },
+    {
       "path": "tests/test_footprint.py",
       "sha256": "fd01a9b03a0b73b6d110a6612323035a4d59bc8aee3219de18fc5f48aaea84b2"
     },
@@ -1225,6 +1729,10 @@
       "sha256": "188a9efd2762bee0ab239bbfbed259da0be861fe2eef3ec2a2a110426c2851f4"
     },
     {
+      "path": "tests/test_game_worker_guards.py",
+      "sha256": "19a7c88b40bc4f7061b978c64e09260c93cb5afa303773ca17f433f67d47b0fc"
+    },
+    {
       "path": "tests/test_harm_gate.py",
       "sha256": "1b5898f25db5c5a4355bbdd9e19733e80148f9bbec41535f6a3ad7574c67c506"
     },
@@ -1234,7 +1742,7 @@
     },
     {
       "path": "tests/test_hockey_heatmap.py",
-      "sha256": "9739b69a387f0b1227adc8a8dd06da73de5aa30b8f417047ddaed9afa290b4fd"
+      "sha256": "1cec7ded9427659148e35e3e725ca996d97066186bc597bdc5a00eb2c5a4a01d"
     },
     {
       "path": "tests/test_hosted_agent.py",
@@ -1251,6 +1759,14 @@
     {
       "path": "tests/test_intelligence_filing.py",
       "sha256": "3eea023f996b66b491c6d1ff9d67c0200db47922e78b6b767d47145f59b1a82a"
+    },
+    {
+      "path": "tests/test_knowledge_intake.py",
+      "sha256": "7d0873e84076262c4c4bb811aca805f7689a9a4cf86d0e51772c49c123561a97"
+    },
+    {
+      "path": "tests/test_link_digest.py",
+      "sha256": "f6cfb2dd7ac063ffe8d6435eca603acd125cba6e6b1aeae866cb131be921778e"
     },
     {
       "path": "tests/test_live_event_verification.py",
@@ -1270,19 +1786,27 @@
     },
     {
       "path": "tests/test_metadata_observatory.py",
-      "sha256": "f4ece684f3e72fbb144f683c28bff515c578b751e628172c1bdd65843275d7ac"
+      "sha256": "ea2bed0a1698d2306af266c686d85846899ae239adcd3f00823013bda523a9f1"
     },
     {
       "path": "tests/test_microsoft_intune.py",
       "sha256": "7866cb8aa1ae337693bb57f6cbd289a6121f644ce402efa517b1d0e6c2ea0302"
     },
     {
+      "path": "tests/test_open_links.py",
+      "sha256": "56b382ee431c3739df3bf207b3e24f94fbdd8378e0b9d5510acc7f9118d496b6"
+    },
+    {
       "path": "tests/test_os_sandbox.py",
       "sha256": "dface3685901f2f07f32ada1265f18c156378d809093855ec721ee3d2ec003f8"
     },
     {
+      "path": "tests/test_output_files.py",
+      "sha256": "408bac3598ef410663de8456485cb0747ea5dfba4576277380a63d626686e835"
+    },
+    {
       "path": "tests/test_paper_source.py",
-      "sha256": "0763aac9a1586bea21eaca96bda0d774ca3ec402891f0c921abe20ab00c00cbe"
+      "sha256": "35e4166903b8fbaee534c28d8effbf32b255a180d23235a06967a08587acb2a1"
     },
     {
       "path": "tests/test_path_sync.py",
@@ -1345,12 +1869,24 @@
       "sha256": "e4aa1703c20270864058d81e96408d13106ca8954fd712d6a9439ff5305c2444"
     },
     {
+      "path": "tests/test_research_pipeline.py",
+      "sha256": "3a61770142664ffe7e0567653138d4ac146bdaf57262d11dbde90501ce36703e"
+    },
+    {
+      "path": "tests/test_research_quality.py",
+      "sha256": "304ad032637a25be9dca16b89d10746b8432355a11eff15f4af231913ee0a77a"
+    },
+    {
       "path": "tests/test_root_script_validation.py",
-      "sha256": "0480503d7301511555f31a9b29f0d711f842691e3ce8910c4db6968d945c5de9"
+      "sha256": "0a81494bcd105a64e37d9824821f0ccba5e8147af2576616c43b394ee679c9a4"
     },
     {
       "path": "tests/test_runner_safety.py",
       "sha256": "a64981fd70bb3c6dfcb585b41f4facfd39d4cf064ce0dbb0b735cc7555e02850"
+    },
+    {
+      "path": "tests/test_safe_http.py",
+      "sha256": "3e3e588586c801450f4935662587c94a24f8962533f37640730fff6f8d5dbcf5"
     },
     {
       "path": "tests/test_scan_reporting.py",
@@ -1366,11 +1902,15 @@
     },
     {
       "path": "tests/test_search_gate.py",
-      "sha256": "2dd7d302e42a985f27c29e1d05faf4aa9bc8b8cba2be038996cb3a473e2a3eda"
+      "sha256": "f3450c0476314e38322cc4a189ccbb84587a32065d6e34f7bf4b19acc750b7be"
+    },
+    {
+      "path": "tests/test_security_triage.py",
+      "sha256": "b36b92fa818f18968a1088283daf0e2f7fb316f2627829b83090387b5c15e4c9"
     },
     {
       "path": "tests/test_si_agent.py",
-      "sha256": "d832be28a2bebf652de0a5ab135e8a75cec0db17262ca65378267a63e8269a7f"
+      "sha256": "b4fb0fcc92cee19c010368897cae53616c4360f9814a585f31a2e2854b27ae01"
     },
     {
       "path": "tests/test_si_chat.py",
@@ -1390,7 +1930,7 @@
     },
     {
       "path": "tests/test_source_readers.py",
-      "sha256": "e3dfe0f9fe262c4e7e37c9cddc3c411c49a0308108dbb6e4e205a97a689fe3a2"
+      "sha256": "9603156d76b9fbdfb09d2f3f78b00d4ede22aff01da6eeb540a3369ea85d6588"
     },
     {
       "path": "tests/test_specialist_agent.py",
@@ -1417,6 +1957,10 @@
       "sha256": "009b833c081f6a743e0ed29d168b4a34dd3e2282c7a1c8339835d5ffe038e9a3"
     },
     {
+      "path": "tests/test_task_workflow.py",
+      "sha256": "435eee468fb8fc17b27b3bd781742041af0fa487ba7263280729d3c9257099d1"
+    },
+    {
       "path": "tests/test_tooling.py",
       "sha256": "633acf45a483a6377af88bb3e1e318391c824aa095c8615f5420b9fdf9050d02"
     },
@@ -1429,12 +1973,20 @@
       "sha256": "14c377dc59c4a85171b86f4f0e59812f0c18a44e21a4c4d1d982eb3a1da2cc5c"
     },
     {
+      "path": "tests/test_verifier_dom.js",
+      "sha256": "4f231da52a880146cd5d4f2450ca8d2cd8d36b61e50bdc9435383d86b728a751"
+    },
+    {
       "path": "tests/test_verify.py",
       "sha256": "9bbfd53685ca046440aff2ce8fd44f6a1f43ca55572b70bd702a9ac5df4809c4"
     },
     {
       "path": "tests/test_web_app.py",
       "sha256": "e5a4763b0b188350f153b8d71623cd501237f20aee1d1055ea637b40e93e637e"
+    },
+    {
+      "path": "tests/test_web_engine.py",
+      "sha256": "3b9b45e47f445edd4b3bed89391b2247810ad08031380ba41ea33b2170a73d4d"
     },
     {
       "path": "tests/test_weighter.py",
@@ -1449,6 +2001,10 @@
       "sha256": "f5b9e8cb338dc14d84c5693340d2cc7186cbb839423be41aeba765b71b8a9306"
     },
     {
+      "path": "uv.lock",
+      "sha256": "8f7410017341987b3b61f60d9b3b5bb30f07dd9b5ef2e6d72893c2f2dca706e0"
+    },
+    {
       "path": "verify_manifest.py",
       "sha256": "873a3fdc73de5fd792dcc9c1b2a7469159ea81382ef36c1ff1211009d4f005dc"
     },
@@ -1458,7 +2014,7 @@
     },
     {
       "path": "vesselframework_agent.py",
-      "sha256": "76714f8e2a582b644e85f5f1f4e10b6471ef1a8044990dc249e4ead76a60b355"
+      "sha256": "20776800ac933adca0f36b18e283f00af71382a3d35f5337286e79b77b922dff"
     },
     {
       "path": "vesselframework_case_runner.py",
@@ -1526,7 +2082,7 @@
     },
     {
       "path": "vessell/app/client.py",
-      "sha256": "bc859ae2d1b64c212f2dd3db0decc2cb67598de609ba0a0b099f6c3ae9b4092e"
+      "sha256": "0998e35053455408f1b9241ce4d7767a962fb7278ae79106845e81d7218a98cc"
     },
     {
       "path": "vessell/app/defense_planning.py",
@@ -1554,7 +2110,7 @@
     },
     {
       "path": "vessell/app/remediation_dashboard.html",
-      "sha256": "9931f711320ffa34f42b5be9792200839a3945f4896dc357c39beb33a4357a29"
+      "sha256": "cf629b91f644660ea6fd771213eb8eb64df98472e2273aa696094d3764d3e2c6"
     },
     {
       "path": "vessell/app/remediation_orchestrator.py",
@@ -1578,15 +2134,15 @@
     },
     {
       "path": "vessell/app/sources/cisa_kev.py",
-      "sha256": "1caab134db9b4044142d9ea33a57a9cdd93119b7d2a82fc6a1378252a9581e0d"
+      "sha256": "550656f16b0b027643fb71391b599dcd8e6bfc0f179ee34091f3e3da54313b90"
     },
     {
       "path": "vessell/app/static/index.html",
-      "sha256": "b73203b86bf21b90f9f75ff8a4e036d80fc9b5be6274f8ed72901d923383128e"
+      "sha256": "f15b1a69215943704f45fe37a9b8b74f401e767015405449dab7c49a71773d67"
     },
     {
       "path": "vessell/attack_surface.py",
-      "sha256": "48eb0d68ea09a36f49dab4d22e7f9538eea7da701b59357a0878af2a350cafcf"
+      "sha256": "8baf6763caf1f29e86d340757a0c653e587ad79f858cf946c748ad8fd8950366"
     },
     {
       "path": "vessell/blockchain_simulation.py",
@@ -1594,7 +2150,11 @@
     },
     {
       "path": "vessell/case_study.py",
-      "sha256": "7b760bc63c5c9449f8b4eb128c10032680acb0b9930822200eba6d757e940ae2"
+      "sha256": "6f8933ad8075db0699c31ecb257b67dd0452fdc2a79e8daeee491e0f0edb81c1"
+    },
+    {
+      "path": "vessell/catalog.py",
+      "sha256": "6935a50eee997dd62ff3399dbfe56b43f56ac36a841793749e046fd7ff950575"
     },
     {
       "path": "vessell/chat_duel.py",
@@ -1602,15 +2162,27 @@
     },
     {
       "path": "vessell/cli.py",
-      "sha256": "64d9349605fff00a8fe2bd86257907859b6b29824ac9ce1ac2d9636744b54102"
+      "sha256": "d20ca2b6c0bd3362e85e8861762d85e7060e25de02bdcf78d0c671117176d798"
+    },
+    {
+      "path": "vessell/creator/__init__.py",
+      "sha256": "7ea7bbf49593f01f485be3a6048e5838916cf549c18bba2ecc9292315089bc11"
+    },
+    {
+      "path": "vessell/creator/context.py",
+      "sha256": "c66b9e72d9a9e1dfc512a0572aa5853bf674bd018a4ef706c17f8ad27c70c349"
+    },
+    {
+      "path": "vessell/creator/finish.py",
+      "sha256": "7a0552b3025f82a113a9de8581356427c3a0d71510a6651d439d5ab677a3bc07"
     },
     {
       "path": "vessell/data_evidence.py",
-      "sha256": "390cdea35a37a18cfed4677fa0326e57f1b857305ac1850e5c81658f1a0f32f0"
+      "sha256": "35896ac0f7ae808779de5941c5cca0274ee096d5ec475f3d78f159b6fa3cbcce"
     },
     {
       "path": "vessell/evaluation.py",
-      "sha256": "fd0df455b07032bf6246d6a54164fc05b719f551ac59b2db28f55a4ee1812328"
+      "sha256": "34e3518a989e4ed8c7f48bcdf08958e7686a51d84486be575403aaf1c7df6743"
     },
     {
       "path": "vessell/evidence_assessment.py",
@@ -1621,12 +2193,20 @@
       "sha256": "57dc81bb097003f701121c9b8f90878573994b50bece1d4d06ed6bbf2870ce61"
     },
     {
+      "path": "vessell/flipper_bridge.py",
+      "sha256": "4d9b5e4d10d2a86ac84def94d38fbe591e676d183cc172b3789c8a52373ef47a"
+    },
+    {
+      "path": "vessell/flipper_sandbox.py",
+      "sha256": "c5827657d6c88c3d5be89aea602a84ad63b6f1d828c02711629f32ee5fbd11b6"
+    },
+    {
       "path": "vessell/footprint.py",
       "sha256": "b0fd56a29533fcb9a3f790888e631b325b30dd7c16228277de10cd0c6eb23eb9"
     },
     {
       "path": "vessell/footprint_scan.py",
-      "sha256": "15c102374c0c214e5e501ac22c70ba250da75f3793f04713375b35f13fadd8b9"
+      "sha256": "a9b460133af71bdba1de26b1b9869a96d907ce3cfb5e5d720c15a4e204332af1"
     },
     {
       "path": "vessell/formula.py",
@@ -1638,7 +2218,7 @@
     },
     {
       "path": "vessell/game_bridge.py",
-      "sha256": "79ae25dfeedf8ed0ff71ffb5dfe55d88029255cc2584235fe927c21ee262ef09"
+      "sha256": "b6bbd0319c9f972f0d2556e77217e881e9016e3209e22074a74602a31faafe7a"
     },
     {
       "path": "vessell/game_theory.py",
@@ -1653,12 +2233,16 @@
       "sha256": "714ca708dc66694b58184a7a0317c3f5037d4e01091477143ec687c84d8a29ec"
     },
     {
+      "path": "vessell/hf_local.py",
+      "sha256": "71b5edfd04d6a6528d44141f508aa6ca05b9c92ad34c8da1eea5cf33f8b060b0"
+    },
+    {
       "path": "vessell/hockey_heatmap.py",
-      "sha256": "135949f1c8ade6c1b2e0c2ce075bff884c253eabb0eae8222c0bf028c09d1817"
+      "sha256": "12b25ecfe4e82c0b5fd5e63f783764a6d210606bdea0b6c26efd5602a3d06de1"
     },
     {
       "path": "vessell/hosted_agent.py",
-      "sha256": "9ab01f169161b98d2c311be59407d7c4da9b775ad08699ed2dfd54d6835d0b06"
+      "sha256": "e6dc1bdb375a6f157fd02527b2c723158c18145c253dfea3b538c9fab8b46f5e"
     },
     {
       "path": "vessell/huggingface_integration.py",
@@ -1666,7 +2250,27 @@
     },
     {
       "path": "vessell/idea_loop.py",
-      "sha256": "7d903e8abe497fce21fdb12411475bd0a9776e53629b55d1145e2ab79468497b"
+      "sha256": "c8bf6ef04d260a1b2557ed485680c1628717b1e7fa4f98f9d3d8d2c3f882ccc8"
+    },
+    {
+      "path": "vessell/intake/__init__.py",
+      "sha256": "21439653d3155038d10c7fbd1b9a60983ac4fe57445df16276f9d88b1a32d5b7"
+    },
+    {
+      "path": "vessell/intake/store.py",
+      "sha256": "99b52c82ac1905b244820d428aed7a3ebabeadc31f3d532e3b341c2db7c710bc"
+    },
+    {
+      "path": "vessell/intake/web.py",
+      "sha256": "63ecc8c204f199381d21d81e0848e47922fa48aad5b7793db7fa0c533e69a7f2"
+    },
+    {
+      "path": "vessell/knowledge/verification-commands.json",
+      "sha256": "b99b0668b548964e9342c73ac76d1f2a7f8b38019d034c804fcee31abf888027"
+    },
+    {
+      "path": "vessell/link_digest.py",
+      "sha256": "ba317c2582b65203d051428748019324fb4ff44112e00183078a95be1f297644"
     },
     {
       "path": "vessell/loop_models.py",
@@ -1678,23 +2282,31 @@
     },
     {
       "path": "vessell/memory_store.py",
-      "sha256": "4e673f74c9bdafd3fbe62e57d245db7c1f2ae2e2c93f7d358f17462339f59ac5"
+      "sha256": "226e1a17b7725a519e16fc3740abb95c643de50fca20fe2b49db2a18b2af8192"
     },
     {
       "path": "vessell/metadata_observatory.py",
-      "sha256": "f976db8816b08c7481f00d1b7559f44b035ab8050a72f518cc0302d33ef80910"
+      "sha256": "6ef40b42e8351c32ae90189445e00a3d436efdb329dfad2951e224d87b621960"
     },
     {
       "path": "vessell/myth_corpus.py",
-      "sha256": "ad7203a8918b127725063c505ca0fd292ced1701da736793cb66464bc1884df3"
+      "sha256": "983cbfa16178197261a4a84aa88da84d45cc694d38d744b2ca06f3e23df81a6d"
     },
     {
       "path": "vessell/name_search.py",
       "sha256": "9ec210a7943fcbba89d1f238aadba00ff06628a84f95a0010f0e0fe5d0d58715"
     },
     {
+      "path": "vessell/open_links.py",
+      "sha256": "a976e325b703cc1be98897c7df7e46546f36de8b2e215f8c956dfd38e8671c84"
+    },
+    {
+      "path": "vessell/output_files.py",
+      "sha256": "f7665459393efeb3bf764756b31fdd2ce8804b663a3ad196c63490fd1122cb25"
+    },
+    {
       "path": "vessell/phase0_loop.py",
-      "sha256": "d756529903d6b06747b30147fd21d93a79d901cc063ab9d31636199e44951dbd"
+      "sha256": "27a2cf7b2a159ca9a83af4a6c3bfb99ee813d923e1da8d8cae59bcf2f946361c"
     },
     {
       "path": "vessell/posture_agent.py",
@@ -1733,12 +2345,44 @@
       "sha256": "1f38498827d49d6532d8612e34279d5bdc33039eae443dabb6c5f800797c384c"
     },
     {
+      "path": "vessell/research/__init__.py",
+      "sha256": "475596336f562fb84e15583a20c5026fc4fe47ab877268dc5abd4814981db97d"
+    },
+    {
+      "path": "vessell/research/acceptance.py",
+      "sha256": "a8f2b7b5eb62c20e76226a333473b5e4e098e8daca64f54a3db822ebed8983a6"
+    },
+    {
+      "path": "vessell/research/cli.py",
+      "sha256": "85f762b5b8d2b92841d2422e1ffff5b6b904b80e409380e469791e83113bdcc5"
+    },
+    {
+      "path": "vessell/research/pipeline.py",
+      "sha256": "a9dfce09da487bf7ba7a90feb9179e14406f963ce9cb55f3c14f9e14dcbe7307"
+    },
+    {
+      "path": "vessell/research/quality.py",
+      "sha256": "daed745c177c6435a018da286baa274e10a1ba7b05d1451cc93e0ad302208e67"
+    },
+    {
+      "path": "vessell/research/safe_fetch.py",
+      "sha256": "851bea64c53ace3089750771b3a9bde3a3d13fe69afd71f40f0411fd7915cb45"
+    },
+    {
+      "path": "vessell/research/web_engine.py",
+      "sha256": "36799640a8be30f7e59df555988ebd17ae3832230f95e212e46e0be01c8f5092"
+    },
+    {
       "path": "vessell/research_catalog.py",
       "sha256": "13f8d25a58a1590056a48c4da28dd34bfb73e1d44c2b6e91bb580906aa7be0d9"
     },
     {
+      "path": "vessell/safe_http.py",
+      "sha256": "8d96b91071b2e83e42c1c209c616bdce8b96bc7db089821792e43647fb8ee26c"
+    },
+    {
       "path": "vessell/scan_reporting.py",
-      "sha256": "aa90ca9fa021effe0e8615500a85863b2907312aa767da02b123f8a8d971fa02"
+      "sha256": "fd30df7e5f520501fce9fb2227827d239e8cf65faf734109ff1437b0dc136910"
     },
     {
       "path": "vessell/schemas/case-study.schema.json",
@@ -1781,8 +2425,20 @@
       "sha256": "bdc3e1a12ef40a88639be3251eb6d082ddcefed1670c71fd4daf45e570168088"
     },
     {
+      "path": "vessell/schemas/security-triage.schema.json",
+      "sha256": "73dacc31aa155f7df0fb8d54c58346ab1ad59567fc3a762b4980fce580d0426d"
+    },
+    {
       "path": "vessell/schemas/skill_record.schema.json",
       "sha256": "e09e6f99e040ba504e048173fa95d6c768ed5c6a3216f9cd70276d7ecd584aba"
+    },
+    {
+      "path": "vessell/schemas/task-definition.schema.json",
+      "sha256": "475e9c92b7b38573cf44f8a823a39b3824b68e00a0b781093b7ad23e49c311f4"
+    },
+    {
+      "path": "vessell/schemas/verification-command-registry.schema.json",
+      "sha256": "c69f9459b39616bc062b546d7b18bcb294b5dc3bd724520ac478b8c23d563c07"
     },
     {
       "path": "vessell/schemas/verification.record.schema.json",
@@ -1798,7 +2454,11 @@
     },
     {
       "path": "vessell/search_gate.py",
-      "sha256": "f50f90d2edda8c538c03bc4b41ab91315d39207814f673d36d4ed593bb0862af"
+      "sha256": "37d695a9ec94e136ec354d4fe6d033a63977d3da81d27ee452056b58babf22a5"
+    },
+    {
+      "path": "vessell/security_triage.py",
+      "sha256": "d53995347286a83a252ec33b5d3d459b29fdbb5b4a555102de99de19ec5e359c"
     },
     {
       "path": "vessell/si_agent.py",
@@ -1810,7 +2470,7 @@
     },
     {
       "path": "vessell/si_chat.py",
-      "sha256": "75d0ab67f161cb14f2263345e67c700901ab217acfcb4e0b01e5657c8cb8185c"
+      "sha256": "2fe401993983ef80b81e2dc916c52b3a6d428de1bdee8f42b5ffb75a6acab02f"
     },
     {
       "path": "vessell/si_levels.py",
@@ -1818,11 +2478,15 @@
     },
     {
       "path": "vessell/source_readers.py",
-      "sha256": "82af3c2559fab9a4f9f9dfb05d4a75115448457ce06cbc3e6de5e5afd37a7d5a"
+      "sha256": "3a9a63c874259422e84625a7749c638480492757612f67ae2d1696ed3b31944a"
     },
     {
       "path": "vessell/story_corpus.py",
       "sha256": "e0f57347ca8ae84846fa1cef9e4bbfe67cb40139fa2d505a7423a1760f597a8b"
+    },
+    {
+      "path": "vessell/task_workflow.py",
+      "sha256": "5c2aa23dda7864287c1557064106f5e5b9f300fbb0be12daf78acd33d9e0ef3a"
     },
     {
       "path": "vessell/tooling/__init__.py",
@@ -1842,7 +2506,7 @@
     },
     {
       "path": "vessell/validation.py",
-      "sha256": "fc80535dbebc703a14f345b37392ac4360d1b4bc32584f6ab829b65abc545c77"
+      "sha256": "436d8408c6ceedf0c7697ad164a686e86fb551aeab67fb406e40e1770f0b1af3"
     },
     {
       "path": "vessell/verifier_app.py",
@@ -1854,11 +2518,11 @@
     },
     {
       "path": "vessell/weighter.py",
-      "sha256": "1b0f98089398e8e94b85cfa08cf4f0a56f4faf9dfdd2b78d767ddec2386dd8a5"
+      "sha256": "a8dc12264bd5dd7dd4de568218b6dceb335f114710f38c145cc5764af32cb669"
     },
     {
       "path": "vessell/weights.py",
-      "sha256": "91fbf46182e9d8efa570d007cd0ee8a4ff4cc95a1bde7160178d7e69fd6ab896"
+      "sha256": "b92b5e1480bfc78f39f8e8041b9334f25f1182fa2b67d31e513e270de3a346b8"
     },
     {
       "path": "vessell/workflow.py",

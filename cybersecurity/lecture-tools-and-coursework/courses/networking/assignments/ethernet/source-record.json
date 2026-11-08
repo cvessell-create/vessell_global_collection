@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "collected_at": "2026-11-01",
+  "assignment": "Ethernet characteristics, historical alternatives, and adoption; 2-3 pages with citations",
+  "authorship": "Assistant-generated draft for student review; not an instructor answer key or submitted work",
+  "human_review": "PENDING",
+  "citation_style": "APA-style author-date; no instructor-specific rubric supplied",
+  "sources": [
+    {
+      "id": "cisco-vlan",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/lyr2-fwd/vlan/vlan-configuration-guide/configure-vlan.html",
+      "access": "PRIMARY_OPENED",
+      "sections_reviewed": "Opening definition and restrictions, including inter-VLAN routing",
+      "supports": "VLAN broadcast-domain boundaries and routing between VLANs",
+      "limit": "Not evidence of tested isolation in the student's VM"
+    },
+    {
+      "id": "cisco-copper",
+      "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst2960/hardware/installation/guide/2960_hg/higcable.html",
+      "access": "PRIMARY_OPENED",
+      "sections_reviewed": "10/100/1000 ports and copper cabling requirements; supplemented by opened IE3000 cable appendix",
+      "supports": "10BASE-T and 100BASE-TX cable categories; four-pair 1000BASE-T cabling",
+      "limit": "Legacy equipment documentation, not a current purchasing recommendation"
+    },
+    {
+      "id": "cisco-optics",
+      "url": "https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/data_sheet_c78-455693.html",
+      "access": "PRIMARY_OPENED",
+      "sections_reviewed": "10GBASE-SR descriptions and optical parameters table rows for SR and LR",
+      "supports": "10GBASE-SR OM3 300 m / OM4 400 m and 10GBASE-LR 10 km",
+      "limit": "Opened extract plus targeted table reads; no optical link testing"
+    },
+    {
+      "id": "cisco-ethernet",
+      "url": "https://www.cisco.com/en/US/docs/internetworking/troubleshooting/guide/tr1904.html",
+      "access": "PRIMARY_OPENED",
+      "sections_reviewed": "CSMA/CD, full-duplex operation and physical characteristics tables 4-3 and 4-4",
+      "supports": "Legacy collision/backoff operation, full-duplex point-to-point operation, coaxial and twisted-pair reach",
+      "limit": "Historical source contains dated generalizations and a problematic standards chronology; those statements are not adopted"
+    },
+    {
+      "id": "chm-lan",
+      "url": "https://www.computerhistory.org/revolution/networking/19/381",
+      "access": "PRIMARY_OPENED",
+      "sections_reviewed": "Connections, Ethernet, Local Area Warfare; linked ARCNET and Token Ring artifact descriptions also opened",
+      "supports": "Peripheral-link ancestry, token-based competing LANs and DEC/Intel/Xerox backing",
+      "limit": "Museum historical synthesis, not an original standards specification or quantitative market study"
+    },
+    {
+      "id": "ea-10g",
+      "url": "https://ethernetalliance.org/subcommittees/10gbase-t/faqs/",
+      "access": "PRIMARY_OPENED",
+      "sections_reviewed": "Drivers of adoption, available ecosystems and BASE-T migration",
+      "supports": "10GBASE-T up-to-100 m reach, infrastructure reuse, cost efficiency and multispeed migration",
+      "limit": "Industry-group advocacy with dated forecasts; forecasts are not treated as actual subsequent outcomes or proof of historical market causality"
+    },
+    {
+      "id": "ieee-history",
+      "url": "https://standards.ieee.org/beyond-standards/ethernet-50th-anniversary/",
+      "access": "PRIMARY_OPENED",
+      "sections_reviewed": "Publication metadata; 1970s origins and 1980s standardization",
+      "supports": "1973 Ethernet origin and 1983 IEEE standardization",
+      "limit": "Retrospective institutional history; unrelated article claims are not adopted"
+    },
+    {
+      "id": "uh-aloha",
+      "url": "https://manoa.hawaii.edu/engineering/about-us/history/alohanet.php",
+      "access": "PRIMARY_OPENED",
+      "sections_reviewed": "Opening history paragraphs",
+      "supports": "June 1971 inter-island packet-radio operation and influence on Ethernet",
+      "limit": "Institutional historical account; not characterized as an office wired LAN"
+    }
+  ],
+  "local_context": {
+    "course_material": [
+      "week-01/notes.md and source transcript 00:21:57-00:26:01",
+      "week-02/notes.md physical/data-link explanations"
+    ],
+    "independent_corroboration": false,
+    "lab_observations": [
+      "Shared VM screenshot showed VLAN ID 2 for an ARP request from 172.30.0.254 targeting 172.30.0.2",
+      "Shared workVPN capture showed conflicting ARP claims for 10.0.1.1"
+    ],
+    "lab_evidence_status": "Observed through session screenshots; original PCAP and exported screenshots were not acquired locally",
+    "excluded": [
+      "Authentication secrets and response values",
+      "Unverified assertions that credentials were recovered",
+      "Claims that VLAN tagging or ARP duplication measures physical collisions"
+    ]
+  },
+  "search_records": [
+    {
+      "query": "cvessell-create/VessellFramework_Local_Rebuild",
+      "tool": "gh repo view --json nameWithOwner,url",
+      "scope": "One canonical repository lookup",
+      "result_count": 1,
+      "limit_hit": false,
+      "primary_source_opened": true,
+      "status": "SOURCE-ESTABLISHED",
+      "primary_source": "https://github.com/cvessell-create/VessellFramework_Local_Rebuild",
+      "what_was_not_checked": "No remote files changed; local unrelated modifications retained"
+    },
+    {
+      "query": "Ethernet access/duplex/VLAN boundaries, media/reach, LAN history and adoption",
+      "tool": "web_search discovery followed by web_fetch and targeted extract reads",
+      "scope": "Eight cited web pages plus supporting official/museum pages; only the sections listed above support the draft",
+      "result_count": 8,
+      "result_unit": "Cited pages opened, not total search-engine hits",
+      "limit_hit": true,
+      "primary_source_opened": true,
+      "status": "SOURCE-ESTABLISHED",
+      "what_was_not_checked": "Search backend totals unavailable; several extracts truncated and only relevant sections read. One older Catalyst URL returned 404 before the canonical appendix was opened. No full IEEE standard, textbook assignment rubric, complete course source, historical price comparison, or physical link measurement was checked."
+    }
+  ],
+  "formatting": {
+    "word_body_font": "Times New Roman, 12 pt",
+    "word_body_line_spacing": 1.0,
+    "margins_inches": 1,
+    "reference_font": "Times New Roman, 10 pt",
+    "note": "Single-spaced compact draft with APA-style citations, not full double-spaced APA manuscript formatting.",
+    "pagination": {
+      "application": "Installed Microsoft Word",
+      "method": "repaginate, then compute statistics with statistic pages",
+      "measured_pages": 3,
+      "includes_references": true,
+      "visual_layout_review": "PENDING_STUDENT_REVIEW",
+      "pdf_export": "Not produced: Word save-as command failed; Pages export was blocked by macOS Automation permission. No permission bypass attempted."
+    }
+  },
+  "publication": "Local draft only; no commit, push, LMS submission or owner verification performed"
+}

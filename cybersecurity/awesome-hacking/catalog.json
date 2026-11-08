@@ -1,0 +1,819 @@
+{
+  "source_list": "Awesome-Hacking",
+  "source_url": "https://github.com/cvessell-create/Awesome-Hacking",
+  "generated_utc": "2026-10-23T21:56:30.983642+00:00",
+  "language_filter": [
+    "JavaScript",
+    "Python",
+    "TypeScript"
+  ],
+  "total_links_found": 80,
+  "included": 9,
+  "excluded_other_language": 71,
+  "lookup_errors": 0,
+  "catalog": [
+    {
+      "name": "CTF",
+      "url": "https://github.com/apsdehal/awesome-ctf",
+      "language": "JavaScript",
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 11943,
+      "description": "A curated list of CTF frameworks, libraries, resources and softwares",
+      "archived": false
+    },
+    {
+      "name": "Free Programming Books",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "language": "Python",
+      "license_spdx": "CC-BY-4.0",
+      "license_name": "Creative Commons Attribution 4.0 International",
+      "stars": 399923,
+      "description": ":books: Freely available programming books",
+      "archived": false
+    },
+    {
+      "name": "Honeypots",
+      "url": "https://github.com/paralax/awesome-honeypots",
+      "language": "Python",
+      "license_spdx": "Artistic-2.0",
+      "license_name": "Artistic License 2.0",
+      "stars": 10617,
+      "description": "an awesome list of honeypot resources",
+      "archived": false
+    },
+    {
+      "name": "Industrial Control System Security",
+      "url": "https://github.com/hslatman/awesome-industrial-control-system-security",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 2044,
+      "description": "A curated list of resources related to Industrial Control System (ICS) security.",
+      "archived": false
+    },
+    {
+      "name": "PayloadsAllTheThings",
+      "url": "https://github.com/swisskyrepo/PayloadsAllTheThings",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 82007,
+      "description": "A list of useful payloads and bypass for Web Application Security and Pentest/CTF",
+      "archived": false
+    },
+    {
+      "name": "Pentest Wiki",
+      "url": "https://github.com/nixawk/pentest-wiki",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 3780,
+      "description": "PENTEST-WIKI is a free online security knowledge library for pentesters / researchers. If you have a good idea, please share it with others.",
+      "archived": false
+    },
+    {
+      "name": "Security Cheatsheets",
+      "url": "https://github.com/OWASP/CheatSheetSeries",
+      "language": "JavaScript",
+      "license_spdx": "CC-BY-SA-4.0",
+      "license_name": "Creative Commons Attribution Share Alike 4.0 International",
+      "stars": 33720,
+      "description": "The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.",
+      "archived": false
+    },
+    {
+      "name": "ThreatHunter-Playbook",
+      "url": "https://github.com/OTRF/ThreatHunter-Playbook",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 4701,
+      "description": "A community-driven, open-source project to share detection logic, adversary tradecraft and resources to make detection development more efficient.",
+      "archived": false
+    },
+    {
+      "name": "Web Security",
+      "url": "https://github.com/qazbnm456/awesome-web-security",
+      "language": "Python",
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 13943,
+      "description": "\ud83d\udc36 A curated list of Web Security materials and resources.",
+      "archived": false
+    }
+  ],
+  "excluded": [
+    {
+      "name": "AI Security",
+      "url": "https://github.com/DeepSpaceHarbor/Awesome-AI-Security",
+      "language": null,
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 1685,
+      "description": ":file_folder: #AISecurity",
+      "archived": false
+    },
+    {
+      "name": "Android Security",
+      "url": "https://github.com/ashishb/android-security-awesome",
+      "language": "Makefile",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 9779,
+      "description": "A collection of android security related resources",
+      "archived": false
+    },
+    {
+      "name": "Annual Security Reports",
+      "url": "https://github.com/jacobdjwilson/awesome-annual-security-reports",
+      "language": null,
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 1217,
+      "description": "A curated list of annual cyber security reports",
+      "archived": false
+    },
+    {
+      "name": "API Security Checklist",
+      "url": "https://github.com/shieldfy/API-Security-Checklist",
+      "language": null,
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 23336,
+      "description": "Checklist of the most important security countermeasures when designing, testing, and releasing your API",
+      "archived": false
+    },
+    {
+      "name": "AppSec",
+      "url": "https://github.com/paragonie/awesome-appsec",
+      "language": "PHP",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 7122,
+      "description": "A curated list of resources for learning about application security",
+      "archived": false
+    },
+    {
+      "name": "APT Notes",
+      "url": "https://github.com/kbandla/APTnotes",
+      "language": null,
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 3675,
+      "description": "Various public documents, whitepapers and articles about APT campaigns",
+      "archived": false
+    },
+    {
+      "name": "Asset Discovery",
+      "url": "https://github.com/redhuntlabs/Awesome-Asset-Discovery",
+      "language": null,
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 2886,
+      "description": "List of Awesome Asset Discovery Resources",
+      "archived": false
+    },
+    {
+      "name": "Awesome Hacking",
+      "url": "https://github.com/Hack-with-Github/Awesome-Hacking",
+      "language": null,
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 123451,
+      "description": "A collection of various awesome lists for hackers, pentesters and security researchers",
+      "archived": false
+    },
+    {
+      "name": "Bug Bounty",
+      "url": "https://github.com/djadmin/awesome-bug-bounty",
+      "language": null,
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 5953,
+      "description": "A comprehensive curated list of available Bug Bounty & Disclosure Programs and Write-ups.",
+      "archived": false
+    },
+    {
+      "name": "Bug Bounty Reference",
+      "url": "https://github.com/ngalongc/bug-bounty-reference",
+      "language": null,
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 4280,
+      "description": "Inspired by https://github.com/djadmin/awesome-bug-bounty, a list of bug bounty write-up that is categorized by the bug nature",
+      "archived": false
+    },
+    {
+      "name": "Capsulecorp Pentest",
+      "url": "https://github.com/r3dy/capsulecorp-pentest",
+      "language": "Ruby",
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 1015,
+      "description": "Vagrant VirtualBox environment for conducting an internal network penetration test",
+      "archived": false
+    },
+    {
+      "name": "Cellular Hacking",
+      "url": "https://github.com/W00t3k/Awesome-Cellular-Hacking",
+      "language": null,
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 4082,
+      "description": "Awesome-Cellular-Hacking",
+      "archived": false
+    },
+    {
+      "name": "CI/CD Attacks",
+      "url": "https://github.com/TupleType/awesome-cicd-attacks",
+      "language": null,
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 636,
+      "description": "Practical resources for offensive CI/CD security research. Curated the best resources I've seen since 2021.",
+      "archived": false
+    },
+    {
+      "name": "Cryptography",
+      "url": "https://github.com/sobolevn/awesome-cryptography",
+      "language": null,
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 7177,
+      "description": "A curated list of cryptography resources and links.",
+      "archived": false
+    },
+    {
+      "name": "CVE PoC",
+      "url": "https://github.com/trickest/cve",
+      "language": "HTML",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 8154,
+      "description": "Gather and update all available and newest CVEs with their PoC.",
+      "archived": false
+    },
+    {
+      "name": "Cyber Security University",
+      "url": "https://github.com/brootware/awesome-cyber-security-university",
+      "language": null,
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 3693,
+      "description": "\ud83c\udf93 Because Education should be free. Contributions welcome! \ud83d\udd75\ufe0f ",
+      "archived": false
+    },
+    {
+      "name": "Cyber Skills",
+      "url": "https://github.com/joe-shenouda/awesome-cyber-skills",
+      "language": null,
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 4750,
+      "description": "A curated list of hacking environments where you can train your cyber skills legally and safely",
+      "archived": false
+    },
+    {
+      "name": "Cybersources",
+      "url": "https://github.com/bst04/CyberSources",
+      "language": null,
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 2464,
+      "description": "A curated list of cybersecurity tools and resources.",
+      "archived": false
+    },
+    {
+      "name": "Detection Engineering",
+      "url": "https://github.com/infosecB/awesome-detection-engineering",
+      "language": null,
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 1371,
+      "description": "Detection Engineering is a tactical function of a cybersecurity defense program that involves the design, implementation, and operation of detective controls with the goal of proactively identifying malicious or unauthorized activity before it negatively impacts an individual or an organization.",
+      "archived": false
+    },
+    {
+      "name": "Detection Lab",
+      "url": "https://github.com/clong/DetectionLab",
+      "language": "HTML",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 5051,
+      "description": "Automate the creation of a lab environment complete with security tooling and logging best practices",
+      "archived": false
+    },
+    {
+      "name": "DevSecOps",
+      "url": "https://github.com/devsecops/awesome-devsecops",
+      "language": null,
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 5500,
+      "description": "An authoritative list of awesome devsecops tools with the help from community experiments and contributions.",
+      "archived": false
+    },
+    {
+      "name": "Drone Hacking",
+      "url": "https://github.com/nicholasaleks/Awesome-Drone-Hacking",
+      "language": null,
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 198,
+      "description": "A list of awesome drone hacking tools & resources.",
+      "archived": false
+    },
+    {
+      "name": "Embedded and IoT Security",
+      "url": "https://github.com/fkie-cad/awesome-embedded-and-iot-security",
+      "language": null,
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 2488,
+      "description": "A curated list of awesome embedded and IoT security resources.",
+      "archived": false
+    },
+    {
+      "name": "Executable Packing",
+      "url": "https://github.com/packing-box/awesome-executable-packing",
+      "language": null,
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 1633,
+      "description": "A curated list of awesome resources related to executable packing",
+      "archived": false
+    },
+    {
+      "name": "Forensics",
+      "url": "https://github.com/Cugu/awesome-forensics",
+      "language": null,
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 5227,
+      "description": "\u2b50\ufe0f A curated list of awesome forensic analysis tools and resources",
+      "archived": false
+    },
+    {
+      "name": "Fuzzing",
+      "url": "https://github.com/secfigo/Awesome-Fuzzing",
+      "language": null,
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 5929,
+      "description": "A curated list of fuzzing resources ( Books, courses - free and paid, videos, tools, tutorials and vulnerable applications to practice on ) for learning Fuzzing and initial phases of Exploit Development like root cause analysis.",
+      "archived": false
+    },
+    {
+      "name": "Hacker101",
+      "url": "https://github.com/Hacker0x01/hacker101",
+      "language": "SCSS",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 14586,
+      "description": "Source code for Hacker101.com - a free online web and mobile security class.",
+      "archived": false
+    },
+    {
+      "name": "Hacking",
+      "url": "https://github.com/carpedm20/awesome-hacking",
+      "language": null,
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 17330,
+      "description": "A curated list of awesome Hacking tutorials, tools and resources",
+      "archived": false
+    },
+    {
+      "name": "Incident Response",
+      "url": "https://github.com/meirwah/awesome-incident-response",
+      "language": null,
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 9491,
+      "description": "A curated list of tools for incident response",
+      "archived": false
+    },
+    {
+      "name": "InfoSec",
+      "url": "https://github.com/onlurking/awesome-infosec",
+      "language": null,
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 5766,
+      "description": " A curated list of awesome infosec courses and training resources.",
+      "archived": false
+    },
+    {
+      "name": "Infosec Getting Started",
+      "url": "https://github.com/gradiuscypher/infosec_getting_started",
+      "language": "HTML",
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 619,
+      "description": "A collection of resources/documentation/links/etc to help people learn about Infosec and break into the field.",
+      "archived": false
+    },
+    {
+      "name": "Infosec Reference",
+      "url": "https://github.com/rmusser01/Infosec_Reference",
+      "language": "CSS",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 6008,
+      "description": "An Information Security Reference That Doesn't Suck; https://rmusser.net/git/admin-2/Infosec_Reference for non-MS Git hosted version.",
+      "archived": false
+    },
+    {
+      "name": "IOC",
+      "url": "https://github.com/sroberts/awesome-iocs",
+      "language": "Shell",
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 1020,
+      "description": "Curated sources of indicators of compromise, detection signatures and IOC tools.",
+      "archived": false
+    },
+    {
+      "name": "IoT and Hardware Security",
+      "url": "https://github.com/kayranfatih/awesome-iot-and-hardware-security",
+      "language": null,
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 67,
+      "description": "A collection of awesome tools, books, resources, software, documents and cool stuff about IoT and HW security.",
+      "archived": false
+    },
+    {
+      "name": "Linux Kernel Exploitation",
+      "url": "https://github.com/xairy/linux-kernel-exploitation",
+      "language": null,
+      "license_spdx": "CC-BY-4.0",
+      "license_name": "Creative Commons Attribution 4.0 International",
+      "stars": 6667,
+      "description": "A collection of links related to Linux kernel security and exploitation",
+      "archived": false
+    },
+    {
+      "name": "Machine Learning for Cyber Security",
+      "url": "https://github.com/jivoi/awesome-ml-for-cybersecurity",
+      "language": null,
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 9508,
+      "description": " :octocat: Machine Learning for Cyber Security",
+      "archived": false
+    },
+    {
+      "name": "Mainframe Hacking",
+      "url": "https://github.com/samanL33T/Awesome-Mainframe-Hacking",
+      "language": null,
+      "license_spdx": "CC-BY-SA-4.0",
+      "license_name": "Creative Commons Attribution Share Alike 4.0 International",
+      "stars": 498,
+      "description": null,
+      "archived": false
+    },
+    {
+      "name": "Malware Analysis",
+      "url": "https://github.com/rshipp/awesome-malware-analysis",
+      "language": null,
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 14320,
+      "description": "Defund the Police.",
+      "archived": false
+    },
+    {
+      "name": "Malware Persistence",
+      "url": "https://github.com/Karneades/awesome-malware-persistence",
+      "language": null,
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 316,
+      "description": "A curated list of awesome malware persistence tools and resources. ",
+      "archived": false
+    },
+    {
+      "name": "Node.js Security",
+      "url": "https://github.com/lirantal/awesome-nodejs-security",
+      "language": null,
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 3052,
+      "description": "Awesome Node.js Security resources",
+      "archived": false
+    },
+    {
+      "name": "OSINT",
+      "url": "https://github.com/jivoi/awesome-osint",
+      "language": null,
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 30433,
+      "description": ":scream: A curated list of amazingly awesome OSINT",
+      "archived": false
+    },
+    {
+      "name": "OSX and iOS Security",
+      "url": "https://github.com/ashishb/osx-and-ios-security-awesome",
+      "language": "Shell",
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 1761,
+      "description": "OSX and iOS related security tools",
+      "archived": false
+    },
+    {
+      "name": "Password Cracking",
+      "url": "https://github.com/n0kovo/awesome-password-cracking",
+      "language": null,
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 1123,
+      "description": "A curated list of awesome tools, research, papers and other projects related to password cracking and password security.",
+      "archived": false
+    },
+    {
+      "name": "Payloads",
+      "url": "https://github.com/foospidy/payloads",
+      "language": "Shell",
+      "license_spdx": "GPL-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "stars": 3998,
+      "description": "Git All the Payloads! A collection of web attack payloads.",
+      "archived": false
+    },
+    {
+      "name": "Pcaptools",
+      "url": "https://github.com/caesar0301/awesome-pcaptools",
+      "language": null,
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 3435,
+      "description": "A collection of tools developed by other researchers in the Computer Science area to process network traces. All the right reserved for the original authors.",
+      "archived": false
+    },
+    {
+      "name": "Pentest",
+      "url": "https://github.com/enaqx/awesome-pentest",
+      "language": null,
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 27527,
+      "description": "A collection of awesome penetration testing resources and tools",
+      "archived": false
+    },
+    {
+      "name": "PHP Security",
+      "url": "https://github.com/ziadoz/awesome-php#security",
+      "language": null,
+      "license_spdx": "WTFPL",
+      "license_name": "Do What The F*ck You Want To Public License",
+      "stars": 32760,
+      "description": "A curated list of amazingly awesome PHP libraries, resources and shiny things.",
+      "archived": false
+    },
+    {
+      "name": "Probable Wordlists",
+      "url": "https://github.com/berzerk0/Probable-Wordlists",
+      "language": null,
+      "license_spdx": "CC-BY-SA-4.0",
+      "license_name": "Creative Commons Attribution Share Alike 4.0 International",
+      "stars": 9379,
+      "description": "Version 2 is live! Wordlists sorted by probability originally created for password generation and testing - make sure your passwords aren't popular!",
+      "archived": false
+    },
+    {
+      "name": "Prompt Injection",
+      "url": "https://github.com/Joe-B-Security/awesome-prompt-injection",
+      "language": null,
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 697,
+      "description": "Learn about a type of vulnerability that specifically targets machine learning models",
+      "archived": false
+    },
+    {
+      "name": "Real-time Communications hacking & pentesting resources",
+      "url": "https://github.com/EnableSecurity/awesome-rtc-hacking",
+      "language": null,
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 557,
+      "description": "a list of awesome resources related to security and hacking of VoIP, WebRTC and VoLTE",
+      "archived": false
+    },
+    {
+      "name": "Red Team Physical Tools",
+      "url": "https://github.com/DavidProbinsky/RedTeam-Physical-Tools",
+      "language": null,
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 618,
+      "description": "Red Team Toolkit - A curated list of tools that are commonly used in the field for Physical Security, Red Teaming, and Tactical Covert Entry.",
+      "archived": false
+    },
+    {
+      "name": "Red Teaming Toolkit",
+      "url": "https://github.com/infosecn1nja/Red-Teaming-Toolkit",
+      "language": null,
+      "license_spdx": "GPL-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "stars": 10802,
+      "description": "This repository contains cutting-edge open-source security tools (OST) for a red teamer and threat hunter.",
+      "archived": false
+    },
+    {
+      "name": "Reinforcement Learning for Cyber Security",
+      "url": "https://github.com/Kim-Hammar/awesome-rl-for-cybersecurity",
+      "language": null,
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 1101,
+      "description": "A curated list of resources dedicated to reinforcement learning applied to cyber security. ",
+      "archived": false
+    },
+    {
+      "name": "Reverse Engineering",
+      "url": "https://github.com/onethawt/reverseengineering-reading-list",
+      "language": null,
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 2753,
+      "description": "A list of Reverse Engineering articles, books, and papers",
+      "archived": false
+    },
+    {
+      "name": "Reversing",
+      "url": "https://github.com/HACKE-RC/awesome-reversing",
+      "language": null,
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 1541,
+      "description": "A collection of resources to learn Reverse Engineering from start!",
+      "archived": false
+    },
+    {
+      "name": "RFSec-ToolKit",
+      "url": "https://github.com/cn0xroot/RFSec-ToolKit",
+      "language": null,
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 1739,
+      "description": "RFSec-ToolKit is a collection of Radio Frequency Communication Protocol Hacktools.\u65e0\u7ebf\u901a\u4fe1\u534f\u8bae\u76f8\u5173\u7684\u5de5\u5177\u96c6\uff0c\u53ef\u501f\u52a9SDR\u786c\u4ef6+\u76f8\u5173\u5de5\u5177\u5bf9\u65e0\u7ebf\u901a\u4fe1\u8fdb\u884c\u7814\u7a76\u3002Collect with \u2665 by HackSmith",
+      "archived": false
+    },
+    {
+      "name": "Sec Talks",
+      "url": "https://github.com/PaulSec/awesome-sec-talks",
+      "language": null,
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 4244,
+      "description": "A collected list of awesome security talks",
+      "archived": false
+    },
+    {
+      "name": "SecLists",
+      "url": "https://github.com/danielmiessler/SecLists",
+      "language": "PHP",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 74315,
+      "description": "SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.",
+      "archived": false
+    },
+    {
+      "name": "Security",
+      "url": "https://github.com/sbilly/awesome-security",
+      "language": null,
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 15028,
+      "description": "A collection of awesome software, libraries, documents, books, resources and cools stuffs about security.",
+      "archived": false
+    },
+    {
+      "name": "Shell",
+      "url": "https://github.com/alebcay/awesome-shell",
+      "language": null,
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 37830,
+      "description": "A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php.",
+      "archived": false
+    },
+    {
+      "name": "Social Engineering",
+      "url": "https://github.com/giuliacassara/awesome-social-engineering",
+      "language": null,
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 4304,
+      "description": "A curated list of awesome social engineering resources.",
+      "archived": false
+    },
+    {
+      "name": "Static Analysis",
+      "url": "https://github.com/analysis-tools-dev/static-analysis",
+      "language": "Rust",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 14848,
+      "description": "\u2699\ufe0f A curated list of static analysis (SAST) tools and linters for all programming languages, config files, build tools, and more. The focus is on tools which improve code quality.",
+      "archived": false
+    },
+    {
+      "name": "Suricata",
+      "url": "https://github.com/satta/awesome-suricata",
+      "language": null,
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 246,
+      "description": "A curated list of awesome things related to Suricata",
+      "archived": false
+    },
+    {
+      "name": "The Art of Hacking Series",
+      "url": "https://github.com/The-Art-of-Hacking/h4cker",
+      "language": "Jupyter Notebook",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 29889,
+      "description": "This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability research, exploit development, reverse engineering, and more. \ud83d\udd25 Also check: https://hackertraining.org",
+      "archived": false
+    },
+    {
+      "name": "Threat Intelligence",
+      "url": "https://github.com/hslatman/awesome-threat-intelligence",
+      "language": null,
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 10768,
+      "description": "A curated list of Awesome Threat Intelligence resources",
+      "archived": false
+    },
+    {
+      "name": "Tor",
+      "url": "https://github.com/polycarbohydrate/awesome-tor",
+      "language": null,
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 133,
+      "description": "An awesome list all about Tor (The Onion Router)",
+      "archived": false
+    },
+    {
+      "name": "Vehicle Security",
+      "url": "https://github.com/jaredthecoder/awesome-vehicle-security",
+      "language": null,
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 4720,
+      "description": "\ud83d\ude97  A curated list of resources for learning about vehicle security and car hacking.",
+      "archived": false
+    },
+    {
+      "name": "Vulhub",
+      "url": "https://github.com/vulhub/vulhub",
+      "language": "Dockerfile",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 21401,
+      "description": "Pre-Built Vulnerable Environments Based on Docker-Compose",
+      "archived": false
+    },
+    {
+      "name": "Web Hacking",
+      "url": "https://github.com/infoslack/awesome-web-hacking",
+      "language": null,
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 7328,
+      "description": "A list of web application security",
+      "archived": false
+    },
+    {
+      "name": "Web3 Security",
+      "url": "https://github.com/Anugrahsr/Awesome-web3-Security",
+      "language": null,
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 1628,
+      "description": "A curated list of web3Security materials and resources For Pentesters and Bug Hunters.",
+      "archived": false
+    },
+    {
+      "name": "YARA",
+      "url": "https://github.com/InQuest/awesome-yara",
+      "language": null,
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 4302,
+      "description": "A curated list of awesome YARA rules, tools, and people.",
+      "archived": false
+    }
+  ],
+  "errors": []
+}

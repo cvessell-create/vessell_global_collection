@@ -49,9 +49,55 @@
     let actions = [], selected = null;
     const el = id => document.getElementById(id);
     const statusClass = status => ({PENDING_APPROVAL:'pending', REVIEW_REQUIRED:'review', VERIFIED:'verified', BLOCKED_CONFIGURATION:'blocked', DISPATCH_FAILED:'failed'})[status] || 'other';
-    const text = value => String(value || '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
     async function request(path, options={}) { const response = await fetch(path, options); if (!response.ok) throw new Error((await response.text()) || response.statusText); return response.json(); }
-    function render() { const total = actions.length; el('count-all').textContent = total; el('count-pending').textContent = actions.filter(a=>a.status==='PENDING_APPROVAL').length; el('count-review').textContent = actions.filter(a=>a.status==='REVIEW_REQUIRED').length; el('count-verified').textContent = actions.filter(a=>a.status==='VERIFIED').length; el('queue').innerHTML = total ? actions.map(a => `<article class="action ${selected===a.action_id?'selected':''}"><span class="badge ${statusClass(a.status)}">${text(a.status.replaceAll('_',' '))}</span><div><div class="eyebrow">${text(a.asset_id)} · ${text(a.cve_id)}</div><h3>${text(a.action_id)}</h3><p>${text(a.updated_at)}${a.change_ticket ? ' · '+text(a.change_ticket) : ''}</p></div><button data-action="${text(a.action_id)}">Select</button></article>`).join('') : '<p class="timestamp">No actions recorded. Sync CISA KEV after scanner-confirmed inventory data is available.</p>'; document.querySelectorAll('[data-action]').forEach(button => button.onclick = () => { selected = button.dataset.action; const action = actions.find(a=>a.action_id===selected); el('selected-label').textContent = action ? action.cve_id : 'None selected'; el('approve-button').disabled = !action || action.status !== 'PENDING_APPROVAL'; el('verify-button').disabled = !action; render(); }); }
+    function selectAction(actionId) {
+      selected = actionId;
+      const action = actions.find(item => item.action_id === selected);
+      el('selected-label').textContent = action ? action.cve_id : 'None selected';
+      el('approve-button').disabled = !action || action.status !== 'PENDING_APPROVAL';
+      el('verify-button').disabled = !action;
+      render();
+    }
+    function render() {
+      const total = actions.length;
+      el('count-all').textContent = total;
+      el('count-pending').textContent = actions.filter(action => action.status === 'PENDING_APPROVAL').length;
+      el('count-review').textContent = actions.filter(action => action.status === 'REVIEW_REQUIRED').length;
+      el('count-verified').textContent = actions.filter(action => action.status === 'VERIFIED').length;
+      const queue = el('queue');
+      const content = document.createDocumentFragment();
+      if (!total) {
+        const empty = document.createElement('p');
+        empty.className = 'timestamp';
+        empty.textContent = 'No actions recorded. Sync CISA KEV after scanner-confirmed inventory data is available.';
+        content.appendChild(empty);
+      } else {
+        actions.forEach(action => {
+          const article = document.createElement('article');
+          article.className = 'action' + (selected === action.action_id ? ' selected' : '');
+          const badge = document.createElement('span');
+          badge.className = 'badge ' + statusClass(action.status);
+          badge.textContent = action.status.replaceAll('_', ' ');
+          const details = document.createElement('div');
+          const identifiers = document.createElement('div');
+          identifiers.className = 'eyebrow';
+          identifiers.textContent = action.asset_id + ' · ' + action.cve_id;
+          const heading = document.createElement('h3');
+          heading.textContent = action.action_id;
+          const updated = document.createElement('p');
+          updated.textContent = action.updated_at + (action.change_ticket ? ' · ' + action.change_ticket : '');
+          details.appendChild(identifiers); details.appendChild(heading); details.appendChild(updated);
+          const button = document.createElement('button');
+          button.type = 'button';
+          button.dataset.action = action.action_id;
+          button.textContent = 'Select';
+          button.addEventListener('click', () => selectAction(action.action_id));
+          article.appendChild(badge); article.appendChild(details); article.appendChild(button);
+          content.appendChild(article);
+        });
+      }
+      queue.replaceChildren(content);
+    }
     async function refresh() { try { const [health, queue] = await Promise.all([request('/health'), request('/actions')]); actions = queue; el('health-dot').className='dot ok'; el('health-text').textContent='Local service healthy'; el('updated').textContent='Updated '+new Date(health.time).toLocaleTimeString(); render(); } catch (error) { el('health-dot').className='dot'; el('health-text').textContent='Service unavailable'; el('notice').textContent=error.message; } }
     function report(error) { el('notice').textContent = error.message; }
     el('sync-form').onsubmit = async event => { event.preventDefault(); try { await request('/sync', {method:'POST', headers:{'X-Approval-Token':el('approval-token').value}}); el('notice').textContent='CISA KEV synchronization complete.'; await refresh(); } catch(error) { report(error); } };

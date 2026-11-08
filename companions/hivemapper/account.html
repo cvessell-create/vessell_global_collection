@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="companion-token" content="COMPANION_SESSION_TOKEN">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Account access | Hivemapper Companion</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="account.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Account API access</h1>
+    <p><a href="index.html">Mapping ledger</a></p>
+    <aside>
+      <strong>Original-HDC account eligibility is not verified.</strong>
+      <p>You reported an API-key option, no listed devices and no displayed key permissions.
+        The fleet API is a candidate, not demonstrated access to your HDC's rewards.</p>
+      <p>No keys are entered in this page. No requests run automatically.
+        No wallet actions, account enrollment, app extraction or device changes are supported.</p>
+    </aside>
+    <section>
+      <h2>Explicit checks</h2>
+      <div class="actions">
+        <button id="access" type="button">Check local adapter state</button>
+        <button id="devices" type="button">Query fleet device count</button>
+      </div>
+      <form id="account-rewards">
+        <label>Reward period (YYYY-MM-DD) <input id="period" type="date" required></label>
+        <button type="submit">Query reward record count</button>
+      </form>
+      <p id="account-message" role="status" aria-live="polite">Not checked. Live reads remain disabled unless separately authorized and configured on the Mac.</p>
+      <pre id="account-result"></pre>
+      <p>The adapter exposes counts only. It does not infer reward value, mark funds received,
+        or change your ledger. No devices means no fleet devices returned in that scope,
+        not proof that your original HDC has no rewards.</p>
+    </section>
+    <section>
+      <h2>Different interfaces, different purposes</h2>
+      <p>Bee Maps' developer imagery API is a separate, potentially billed map-consumption
+        service, not a contributor reward-history connection. Bee USDC rewards documentation
+        does not establish original-HDC eligibility or replace HONEY accounting.</p>
+      <p><a href="https://github.com/Hivemapper/bee-fleet-reward-manager" target="_blank" rel="noopener noreferrer">Upstream fleet API example</a> |
+        <a href="https://beemaps.com/settings/fleets/integrations" target="_blank" rel="noopener noreferrer">Official integrations page</a></p>
+    </section>
+  </main>
+</body>
+</html>

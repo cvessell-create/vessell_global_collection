@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Vetted link catalog",
+  "description": "Metadata-only index of GitHub links extracted from a curated awesome-list README: name, url, primary language, declared license and basic repo stats. Never contains cloned source or vendored code.",
+  "type": "object",
+  "required": [
+    "source_list",
+    "source_url",
+    "generated_utc",
+    "language_filter",
+    "total_links_found",
+    "included",
+    "excluded_other_language",
+    "lookup_errors",
+    "catalog",
+    "excluded",
+    "errors"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "source_list": {"type": "string", "minLength": 1},
+    "source_url": {"type": "string", "minLength": 1},
+    "generated_utc": {"type": "string", "minLength": 1},
+    "language_filter": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1}
+    },
+    "total_links_found": {"type": "integer", "minimum": 0},
+    "included": {"type": "integer", "minimum": 0},
+    "excluded_other_language": {"type": "integer", "minimum": 0},
+    "lookup_errors": {"type": "integer", "minimum": 0},
+    "catalog": {"type": "array", "items": {"$ref": "#/$defs/entry"}},
+    "excluded": {"type": "array", "items": {"$ref": "#/$defs/entry"}},
+    "errors": {"type": "array", "items": {"type": "string"}}
+  },
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "required": ["name", "url", "language", "license_spdx", "license_name", "stars", "description", "archived"],
+      "additionalProperties": false,
+      "properties": {
+        "name": {"type": "string", "minLength": 1},
+        "url": {"type": "string", "minLength": 1},
+        "language": {"type": ["string", "null"]},
+        "license_spdx": {"type": ["string", "null"]},
+        "license_name": {"type": ["string", "null"]},
+        "stars": {"type": ["integer", "null"], "minimum": 0},
+        "description": {"type": ["string", "null"]},
+        "archived": {"type": "boolean"}
+      }
+    }
+  }
+}

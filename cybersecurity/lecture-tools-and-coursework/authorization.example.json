@@ -1,0 +1,10 @@
+{
+  "authorized": false,
+  "authorizedBy": "REPLACE_WITH_AUTHORIZING_OWNER",
+  "expiresAt": "REPLACE_WITH_ISO_EXPIRY",
+  "targets": [],
+  "actions": ["inspect", "search"],
+  "maxRequests": 1000,
+  "maxBytes": 2000000,
+  "delayMs": 250
+}

@@ -9,10 +9,17 @@ __pycache__/
 frontend/node_modules/
 frontend/.next/
 frontend/*.tsbuildinfo
+cybersecurity/node_modules/
+cybersecurity/*/node_modules/
+cybersecurity/*/runs/
+cybersecurity/*/*/runs/
 .env.*
 *.sqlite
 *.sqlite-shm
 *.sqlite-wal
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
 !data/sql_reference.sqlite
 *.zip
 .vesselframework_target_root.txt
@@ -33,3 +40,4 @@ frontend/*.tsbuildinfo
 # Local Hugging Face model snapshots (kept out of Git; ~29 GB)
 models/
 data/myth_corpus/cache/
+.link-digest-staging/

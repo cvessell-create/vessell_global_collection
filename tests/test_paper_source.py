@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+# Public author-source integrity digest, not a credential.
 AUTHOR_SOURCE_SHA256 = "42b20766faa8192fb720f938980dc824b84f138ec34c60965d2aef3792305b75"
 
 

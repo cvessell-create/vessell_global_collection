@@ -1,0 +1,70 @@
+{
+  "localDate": "2026-10-21",
+  "command": "npm test",
+  "tests": { "total": 64, "passed": 64, "failed": 0, "skipped": 0 },
+  "passwordLabTests": 22,
+  "crackerTests": 23,
+  "extractionToolkitTests": 19,
+  "crackerChecks": {
+    "algorithms": ["md5", "sha1", "sha224", "sha256", "sha384", "sha512", "ntlm", "pbkdf2", "scrypt", "bcrypt", "argon2"],
+    "md4RfcVectors": "PASS",
+    "ntlmKnownVectors": "PASS",
+    "bcryptVerifyCrack": "PASS",
+    "argon2AsyncVerifyCrack": "PASS",
+    "attacks": ["wordlist", "wordlist+rules", "mask/brute-force", "hashcat-mask"],
+    "hashcatMaskKeyspaceReported": true,
+    "checkpointResumeRoundTrip": "PASS",
+    "resumeFingerprintGuard": "PASS",
+    "multiHashSinglePass": true,
+    "authorizationFlagRequired": true,
+    "systemCredentialStorePathsRefused": true,
+    "networkRequests": 0,
+    "nativeDependencies": "bcrypt and argon2 only (lazily loaded; all other algorithms work without them)",
+    "note": "Functional offline cracker over operator-supplied, self-created or authorized hashes; not an attack on third-party accounts and not GPU-grade."
+  },
+  "formulaChecks": {
+    "ownerCaseWorkedExample": "PASS",
+    "ownerCombinedCaseSymbolExample": "PASS",
+    "letterCases": 104,
+    "symbolSourceTargetPairs": 1024,
+    "booleanEqualityGateTruthTable": "PASS",
+    "preservationIdempotenceCollisionsAndCommutativity": "PASS",
+    "historicalExhaustiveOwnerRunsRepeated": false
+  },
+  "persistentDemo": {
+    "manifest": "password-lab/runs/develop-002/manifest.json",
+    "schemes": ["sha256-weak", "pbkdf2", "scrypt"],
+    "corpusCracked": 4,
+    "corpusTotal": 5,
+    "ruleBasedRecovery": ["capitalize+year+symbol", "leetspeak", "reverse+symbol", "owner-case-symbol-policy"],
+    "honestMiss": { "label": "strong-unrecovered", "outcome": "NOT_FOUND_IN_DICTIONARY" },
+    "networkRequests": 0,
+    "interpretation": "Known synthetic targets and declared rules; recovering weak synthetic passwords is not a claim of generic cracking superiority"
+  },
+  "crackerDemo": {
+    "folder": "cracker/runs/demo-002",
+    "selfCreatedTargets": true,
+    "cases": [
+      { "algo": "bcrypt", "password": "letmein", "attack": "wordlist", "outcome": "allCracked" },
+      { "algo": "argon2", "password": "summer", "attack": "wordlist (async verify)", "outcome": "allCracked" },
+      { "algo": "sha256", "password": "ab12", "attack": "hashcat-mask ?l?l?d?d", "keyspace": 67600, "outcome": "allCracked" }
+    ],
+    "networkRequests": 0,
+    "interpretation": "Weak self-chosen passwords recovered to show the tooling works; bcrypt/argon2 are intentionally slow per candidate and this is not a claim about hardened real-world credentials"
+  },
+  "consolidationChecks": {
+    "authorDocumentCopiesMatchOriginals": true,
+    "bothInstalledSkillSnapshotsMatch": true,
+    "installedSkillAbsoluteLinksExist": true,
+    "oldActiveSkillToolkitPathsRemoved": true,
+    "historicalPathsPreservedInHistoricalEvidence": true
+  },
+  "courseReplay": { "exactOriginalEventsMatch": true, "speechSegments": 246, "queries": 901, "networkRequests": 0 },
+  "notPerformed": [
+    "Real account or production-password testing",
+    "External network assessment",
+    "MFA vault implementation or cryptographic security validation",
+    "Professor assignment completion or grading",
+    "Publication"
+  ]
+}
