@@ -1,6 +1,6 @@
 {
   "package_version": "3.12.0",
-  "generated_utc": "2026-11-08T18:01:19.855512+00:00",
+  "generated_utc": "2026-11-08T18:09:49.295372+00:00",
   "runtime_state_claim": "UNVERIFIED/NOT APPLIED",
   "runtime_state_scope": "Historical private assistant-skill installation; distinct from verified local 3.12.0 software.",
   "files": [
@@ -2286,7 +2286,7 @@
     },
     {
       "path": "vessell/metadata_observatory.py",
-      "sha256": "6ef40b42e8351c32ae90189445e00a3d436efdb329dfad2951e224d87b621960"
+      "sha256": "e84af1df89c56535bdb959a2ebdf7c082ad9e7036129e45fccf6ef513db7ea2a"
     },
     {
       "path": "vessell/myth_corpus.py",
