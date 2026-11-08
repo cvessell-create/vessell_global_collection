@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "recorded_at": "2026-10-28",
+  "unit": "Chapter 4-5 study; week number NOT_VERIFIED",
+  "book": {
+    "title": "Fundamentals of Communications and Networking",
+    "edition": "Third Edition",
+    "publisher": "Jones & Bartlett Learning",
+    "authors": "NOT_VERIFIED",
+    "access": "Owner-shared authenticated reader, selected sections and contents",
+    "reader": "https://openpage-ebooks.jblearning.com/wr/viewer.html#book/455eaa58-7131-4b6b-843f-18e52d7d3516",
+    "requested_positions": "106-168",
+    "pagination": "NOT_RECONCILED: jump field, slider and embedded printed labels differ",
+    "full_range_reviewed": false,
+    "full_text_or_figures_saved_to_repository": false
+  },
+  "sources": [
+    {"id":"book-contents","locator":"Chapter 4 and Chapter 5 contents","access":"Headings and topic lists reviewed; individual specification tables not all opened"},
+    {"id":"book-ch4-physical","locator":"xhtml_14_chapter04_01","access":"Selected opening paragraphs, section headings and visible page labels reviewed"},
+    {"id":"book-ch4-frames","locator":"xhtml_14_chapter04_02","access":"Visible section reviewed; no figure copied"},
+    {"id":"book-ch4-summary","locator":"xhtml_14_chapter04_10","access":"Summary opening paragraphs reviewed; assessment not reproduced"},
+    {"id":"book-ch5-ip","locator":"xhtml_15_chapter05_02","access":"Selected paragraphs, visible section and service list reviewed"},
+    {"id":"book-ch5-addressing","locator":"xhtml_15_chapter05_03","access":"Section headings and selected visible material reviewed; not every table or paragraph"},
+    {"id":"book-ch5-communications","locator":"xhtml_15_chapter05_04","access":"Visible section reviewed"},
+    {"id":"book-ch5-transport","locator":"xhtml_15_chapter05_05","access":"Selected comparison and handshake material reviewed"},
+    {"id":"rfc9293","locator":"https://www.rfc-editor.org/rfc/rfc9293.html#section-2.2","access":"Purpose, introduction and reliable in-order byte-stream definition opened"},
+    {"id":"rfc8200","locator":"https://www.rfc-editor.org/rfc/rfc8200.html#section-3","access":"Terminology and IPv6 header field descriptions opened"},
+    {"id":"rfc1918","locator":"https://www.rfc-editor.org/rfc/rfc1918.html#section-3","access":"Introduction/private-public context and section 3 private address range list opened"},
+    {"id":"implementation","locator":"vessell/security_triage.py","access":"Assistant synthesis applied to the local offline engine; not textbook guidance"}
+  ],
+  "derivative_files": ["notes.md", "diagrams.md", "concepts.json"],
+  "attribution": "Original assistant-authored explanations, examples and diagrams; publisher material retains its own rights.",
+  "limits": [
+    "No entire-book reconstruction, audio transcription or systematic search-result harvesting.",
+    "No instructor rubric, official week numbering or answer key supplied.",
+    "Table-of-contents topics can motivate original explanations but do not establish exhaustive chapter coverage.",
+    "No model training performed; retrieval is not mastery or independently verified correctness.",
+    "No private reader query parameters or authentication credentials retained."
+  ]
+}

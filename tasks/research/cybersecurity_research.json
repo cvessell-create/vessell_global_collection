@@ -1,0 +1,8 @@
+{
+  "name": "Cybersecurity Research Connectivity Check",
+  "mode": "connectivity",
+  "question": "Can the research pipeline retrieve and cite one public documentation page?",
+  "urls": [
+    "https://www.python.org/"
+  ]
+}

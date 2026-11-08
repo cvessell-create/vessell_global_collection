@@ -22,6 +22,11 @@ promote SI levels or automate game controls.
 
 ## Preserved development interfaces
 
+The [Flipper sandbox](flipper-sandbox.md) adds human button input and bounded
+feedback around the existing native test slice in a separate local directory.
+It does not reinstate automation or chat in the browser campaign. Companion
+installation requires review and a separate owner decision.
+
 `vessell.game_bridge` remains available for existing local experiments and tests.
 It is not needed to play the campaign. It includes synthetic provenance
 sessions, paired simulation and a native C slice adapter; each requires its

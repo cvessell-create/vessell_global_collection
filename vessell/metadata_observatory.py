@@ -15,10 +15,13 @@ import sys
 import tempfile
 import time
 import uuid
-import xml.etree.ElementTree as ET
 from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any, TypedDict
+
+from defusedxml import ElementTree as ET
+
+from vessell.output_files import write_output_text
 
 SCHEMA_VERSION = 1
 
@@ -30,7 +33,7 @@ class TestRecord(TypedDict):
 
 
 def write_json(path: Path, value: Any) -> None:
-    path.write_text(json.dumps(value, indent=2, allow_nan=False) + "\n", encoding="utf-8")
+    write_output_text(path, json.dumps(value, indent=2, allow_nan=False) + "\n")
 
 
 # Repository-local Git settings that name executables must never be honored for a
@@ -109,8 +112,8 @@ def package_metadata() -> list[dict[str, str]]:
 
 
 def summarize_junit(path: Path) -> dict[str, Any]:
-    root = ET.parse(path).getroot()
-    if root.tag not in {"testsuites", "testsuite"}:
+    root = ET.parse(path, forbid_dtd=True).getroot()
+    if root is None or root.tag not in {"testsuites", "testsuite"}:
         raise ValueError("Expected a pytest JUnit testsuite(s) document.")
     records: list[TestRecord] = []
     for testcase in root.iter("testcase"):
@@ -312,7 +315,7 @@ def main(argv: list[str] | None = None) -> int:
                 f"[Held-out model metrics]({github_directory.as_posix()}/learning.json)", "",
             ])
         lines.extend(["## Limits", *preview["limits"]])
-        (directory / "review-preview.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+        write_output_text(directory / "review-preview.md", "\n".join(lines) + "\n")
         print(f"Saved Python observatory preview to: {directory}")
         return 1 if (metadata["tests"]["exit_code"] or
                      metadata["dependency_check"]["exit_code"]) else 0

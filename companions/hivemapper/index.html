@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Hivemapper Companion | VessellFramework</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="logic.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p>VessellFramework / local companion</p>
+      <h1>Mapping work, costs and rewards</h1>
+      <p>Original Hivemapper Dashcam + iPhone. Independent companion, not affiliated with Hivemapper.</p>
+    </header>
+    <aside>
+      <strong>Manual records only. No live device or wallet connection.</strong>
+      <p>No scraping, transactions or background collection. Records stay in this tab unless you explicitly save or export.
+        Do not enter wallet secrets, API keys, home addresses or precise routes.</p>
+    </aside>
+    <p>Optional <a href="account.html">local account API adapter</a> requires the Mac-side server.
+      Authenticated reads are disabled by default; original-HDC eligibility remains unverified.</p>
+    <p id="message" role="status" aria-live="polite"></p>
+    <section aria-labelledby="summary-title">
+      <h2 id="summary-title">Your recorded results</h2>
+      <dl id="summary"></dl>
+      <p>HONEY is not treated as USD. Balance is recorded realized sale proceeds minus recorded costs,
+        not total profit. Unsold tokens, taxes, omitted expenses and the value of your time are not included.</p>
+    </section>
+    <section aria-labelledby="session-title">
+      <h2 id="session-title">1. Record a mapping session</h2>
+      <form id="session-form">
+        <label>Session ID <input name="id" required maxlength="80" placeholder="trip-001"></label>
+        <label>Date <input name="date" type="date" required></label>
+        <label>Minutes <input name="minutes" type="number" min="0" max="1440" step="1" required></label>
+        <label>Miles <input name="miles" type="number" min="0" max="10000" step=".01" required></label>
+        <label>Fuel cost (USD) <input name="fuelUsd" type="number" min="0" max="1000000" step=".01" required></label>
+        <label>Data cost (USD) <input name="dataUsd" type="number" min="0" max="1000000" step=".01" required></label>
+        <label>Equipment/wear allocation (USD) <input name="wearUsd" type="number" min="0" max="1000000" step=".01" required></label>
+        <label>Other cost (USD) <input name="otherUsd" type="number" min="0" max="1000000" step=".01" required></label>
+        <label>Source label <input name="source" required maxlength="160" placeholder="My trip log, November 2"></label>
+        <button type="submit">Add session</button>
+      </form>
+    </section>
+    <section aria-labelledby="reward-title">
+      <h2 id="reward-title">2. Reconcile a reward</h2>
+      <p>Add a pending reward, then update the same reward ID when you observe its receipt.
+        Each source reference is recorded once. Source labels are your account, not independently verified evidence.</p>
+      <form id="reward-form">
+        <label>Reward ID <input name="id" required maxlength="80" placeholder="reward-001"></label>
+        <label>Session <select name="sessionId" id="session-select" required></select></label>
+        <label>Status <select name="status"><option value="pending">Pending / app-reported</option><option value="received">Received / personally observed</option></select></label>
+        <label>HONEY amount <input name="honey" type="number" min="0" max="1000000" step=".000001" required></label>
+        <label>Unique source/receipt reference <input name="reference" required maxlength="160" placeholder="Weekly reward statement or transaction reference"></label>
+        <label>Realized sale proceeds after fees (USD, optional)
+          <input name="proceedsUsd" type="number" min="0" max="1000000" step=".01">
+        </label>
+        <button type="submit">Add / update reward</button>
+      </form>
+    </section>
+    <section aria-labelledby="records-title">
+      <h2 id="records-title">Recorded sessions and rewards</h2>
+      <div class="table-scroll"><table>
+        <caption>Session source records</caption>
+        <thead><tr><th>ID</th><th>Date</th><th>Minutes</th><th>Miles</th><th>Source</th></tr></thead>
+        <tbody id="sessions"></tbody>
+      </table></div>
+      <div class="table-scroll"><table>
+        <caption>Reward reconciliation records</caption>
+        <thead><tr><th>ID</th><th>Session</th><th>Status</th><th>HONEY</th><th>Reference</th><th>Realized USD</th></tr></thead>
+        <tbody id="rewards"></tbody>
+      </table></div>
+    </section>
+    <section aria-labelledby="save-title">
+      <h2 id="save-title">Save and restore deliberately</h2>
+      <p>Exports and browser saves are unencrypted. Anyone with access to the file or browser profile may read them.
+        Import and load replace this tab's records after confirmation. They do not merge or verify receipts.</p>
+      <div class="actions">
+        <button id="export" type="button">Export JSON</button>
+        <label>Import JSON <input id="import" type="file" accept=".json,application/json"></label>
+        <button id="save" type="button">Save in this browser</button>
+        <button id="load" type="button">Load browser save</button>
+        <button id="forget" type="button">Delete browser save</button>
+        <button id="clear" type="button">Clear this tab</button>
+      </div>
+    </section>
+    <footer>
+      <p>Blockchain entry point: useful eligible contributions, followed by reward reconciliation.
+        Receiving rewards is separate from selling tokens or buying assets.</p>
+      <p><a href="https://docs.hivemapper.com/contribute/driving/" target="_blank" rel="noopener noreferrer">Supported mapping devices</a> |
+        <a href="https://hivemapper.com/tos" target="_blank" rel="noopener noreferrer">Hivemapper terms and reward warnings</a></p>
+    </footer>
+  </main>
+</body>
+</html>

@@ -62,6 +62,7 @@ from vessell.provenance import (
     SourceStatus,
     register_dependent,
 )
+from vessell.safe_http import safe_urlopen
 
 __all__ = [
     "CONFLICT_MULTIPLIER",
@@ -246,7 +247,7 @@ class LlamaWeighter:
             method="POST",
         )
         try:
-            with urllib.request.urlopen(request, timeout=self.timeout) as response:
+            with safe_urlopen(request, timeout=self.timeout, allow_loopback=True) as response:
                 body = json.loads(response.read().decode("utf-8"))
         except Exception as exc:  # unreachable endpoint, timeout, bad status...
             raise LlamaUnavailable(
@@ -277,7 +278,7 @@ class LlamaWeighter:
             method="GET",
         )
         try:
-            with urllib.request.urlopen(request, timeout=self.timeout):
+            with safe_urlopen(request, timeout=self.timeout, allow_loopback=True):
                 return True
         except (urllib.error.URLError, TimeoutError, OSError):
             return False

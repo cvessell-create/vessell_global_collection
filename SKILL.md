@@ -523,7 +523,10 @@ verify import licences against primary files and record attribution and any
 approved relicensing decision. Never import blocked material or invent
 inaccessible content. “Not found” means NOT FOUND IN SCOPE, not nonexistence.
 Report search caps and unchecked scope; derivative copies are not independent.
-Evidence Assurance and the Harm Gate remain authoritative.
+Evidence Assurance and the Harm Gate remain authoritative. The owner
+(Christopher Vessell) may clear a record as OWNER-VERIFIED by naming himself
+in `owner_verified_by`; no tool or agent may set that status itself, and an
+optional `reference_citation` may point to `docs/references.md`.
 
 `SEARCH RECORD: query / tool / scope / result count / limit hit / primary source opened (y/n) / status / what was NOT checked`
 

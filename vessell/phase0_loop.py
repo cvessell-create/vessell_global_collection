@@ -30,11 +30,13 @@ import urllib.error
 import urllib.request
 import uuid
 from collections import Counter
+from collections.abc import Callable
 from pathlib import Path
-from typing import Any, Callable
+from typing import Any
 
-from vessell.si_chat import MEMORY_PATH, OLLAMA_URL, ROOT
 from vessell.formula import evaluate
+from vessell.safe_http import safe_urlopen
+from vessell.si_chat import MEMORY_PATH, OLLAMA_URL, ROOT
 
 SCHEMA = "vessell-phase0/v1"
 STATUS = "RESEARCH OBSERVATIONS / PENDING_HUMAN_REVIEW"
@@ -80,7 +82,7 @@ def http_fetch(url: str, body: bytes | None = None, timeout: float = 12) -> tupl
         headers["Content-Type"] = "application/json"
     req = urllib.request.Request(url, data=body, headers=headers, method="POST" if body is not None else "GET")
     try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
+        with safe_urlopen(req, timeout=timeout) as resp:
             return resp.status, resp.read(600_000)
     except urllib.error.HTTPError as exc:
         return exc.code, b""
@@ -90,7 +92,7 @@ def http_fetch(url: str, body: bytes | None = None, timeout: float = 12) -> tupl
 
 def _title(raw: bytes) -> str:
     text = raw.decode("utf-8", "replace")
-    m = re.search(r"<title[^>]*>(.*?)</title>", text, re.I | re.S) or re.search(r"^#\s+(.+)$", text, re.M)
+    m = re.search(r"<title[^>]*>(.*?)</title>", text, re.IGNORECASE | re.DOTALL) or re.search(r"^#\s+(.+)$", text, re.MULTILINE)
     return re.sub(r"\s+", " ", m.group(1)).strip()[:120] if m else ""
 
 
@@ -207,7 +209,7 @@ def rereport(memory_path: Path = MEMORY_PATH, levels_path: Path = LEVELS_PATH,
     episodes = [r for r in mem if r.get("kind") == "episode"]
     outcomes = Counter(f"m{e.get('mission')}:{e.get('outcome')}" for e in episodes)
     streak = longest_streak(episodes)
-    themed = sum(bool(re.search(r"st\.? ?louis|municipal|stalker|mobile cit|odni", r.get("si_pitch", ""), re.I)) for r in ideas)
+    themed = sum(bool(re.search(r"st\.? ?louis|municipal|stalker|mobile cit|odni", r.get("si_pitch", ""), re.IGNORECASE)) for r in ideas)
     cited = sum(bool(r.get("evidence_refs")) for r in ideas)
     findings = [
         f"Five-level loop: {len(levels)} runs; " + "; ".join(f"{k} {dict(v)}" for k, v in sorted(lv.items())),
@@ -293,7 +295,7 @@ def ollama_generate(url: str = OLLAMA_URL, timeout: float = 240) -> Generate:
                 "options": {"temperature": 0.4, "num_predict": max_tokens}}
         req = urllib.request.Request(url.rstrip("/") + "/api/chat", data=json.dumps(body).encode(),
                                      headers={"Content-Type": "application/json"})
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
+        with safe_urlopen(req, timeout=timeout, allow_loopback=True) as resp:
             return str(json.loads(resp.read()).get("message", {}).get("content", "")).strip()
     return gen
 

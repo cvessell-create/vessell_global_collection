@@ -15,6 +15,7 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 from types import ModuleType
 from typing import Any
+from urllib.error import HTTPError
 
 import pytest
 
@@ -139,6 +140,125 @@ def test_agent_tool_with_non_object_arguments_returns_tool_failure() -> None:
     result = agent.execute_tool("search_web", "[1]")
     assert result["error"] == "Tool arguments must be a JSON object."
     assert "TOOL FAILURE" in result["source_status"]
+
+
+def test_agent_web_fetch_pins_public_address_and_does_not_follow_redirects(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    paths: list[str] = []
+
+    class Handler(BaseHTTPRequestHandler):
+        def do_GET(self) -> None:
+            paths.append(self.path)
+            if self.path == "/redirect":
+                self.send_response(302)
+                self.send_header("Location", f"http://127.0.0.1:{self.server.server_port}/internal")
+                self.end_headers()
+                return
+            self.send_response(200)
+            self.send_header("Content-Type", "text/plain")
+            self.end_headers()
+            self.wfile.write(b"public fixture")
+
+        def log_message(self, *args: Any) -> None:
+            return
+
+    server = HTTPServer(("127.0.0.1", 0), Handler)
+    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    resolved: list[tuple[str, int]] = []
+    real_create_connection = agent.socket.create_connection
+
+    def route_fixture(address: tuple[str, int], timeout: float | None = None, source_address: Any = None) -> Any:
+        resolved.append(address)
+        return real_create_connection(("127.0.0.1", address[1]), timeout, source_address)
+
+    monkeypatch.setattr(agent, "_resolve_public_ip", lambda hostname: "93.184.216.34")
+    monkeypatch.setattr(agent.socket, "create_connection", route_fixture)
+    try:
+        url = f"http://public.example:{server.server_port}"
+        assert agent.fetch_webpage(url)["text"] == "public fixture"
+        assert resolved == [("93.184.216.34", server.server_port)]
+        with pytest.raises(HTTPError, match="302"):
+            agent.fetch_webpage(f"{url}/redirect")
+        assert paths == ["/", "/redirect"]
+    finally:
+        server.shutdown()
+        server.server_close()
+        thread.join(timeout=2)
+
+
+def test_agent_web_url_rejects_private_dns_answers(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setattr(
+        agent.socket,
+        "getaddrinfo",
+        lambda *args, **kwargs: [(agent.socket.AF_INET, agent.socket.SOCK_STREAM, 6, "", ("127.0.0.1", 0))],
+    )
+    with pytest.raises(ValueError, match="globally routable"):
+        agent.validate_web_url("https://internal.example/resource")
+
+
+def test_agent_external_web_calls_require_approval_for_exact_destination(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    class FakeStdin:
+        def __init__(self, is_tty: bool) -> None:
+            self._is_tty = is_tty
+
+        def isatty(self) -> bool:
+            return self._is_tty
+
+    monkeypatch.setattr(agent.sys, "stdin", FakeStdin(False))
+    monkeypatch.setattr("builtins.input", lambda prompt="": "yes")
+    assert not agent.confirm_outbound_web_call("search_web", '{"query":"private case detail"}')
+    assert not agent.confirm_outbound_web_call("fetch_webpage", '{"url":"https://public.example/private-case-detail"}')
+
+    monkeypatch.setattr(agent.sys, "stdin", FakeStdin(True))
+    monkeypatch.setattr("builtins.input", lambda prompt="": "no")
+    assert not agent.confirm_outbound_web_call("search_web", '{"query":"private case detail"}')
+    monkeypatch.setattr("builtins.input", lambda prompt="": "yes")
+    assert agent.confirm_outbound_web_call("search_web", '{"query":"public source topic"}')
+    assert agent.confirm_outbound_web_call("fetch_webpage", '{"url":"https://public.example/article"}')
+    assert not agent.confirm_outbound_web_call("search_web", "[]")
+
+
+def test_agent_session_blocks_search_without_interactive_operator_approval(
+    monkeypatch: pytest.MonkeyPatch,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    class FakeStdin:
+        def isatty(self) -> bool:
+            return False
+
+    responses = iter([
+        {
+            "role": "assistant",
+            "tool_calls": [{
+                "id": "search-1",
+                "function": {
+                    "name": "search_web",
+                    "arguments": '{"query":"private case detail"}',
+                },
+            }],
+        },
+        {"role": "assistant", "content": "No search was performed."},
+    ])
+    model_messages: list[list[dict[str, Any]]] = []
+
+    def fake_model(messages: list[dict[str, Any]], *args: Any, **kwargs: Any) -> dict[str, Any]:
+        model_messages.append(messages.copy())
+        return next(responses)
+
+    monkeypatch.setattr(agent, "read_instructions", lambda: "system")
+    monkeypatch.setattr(agent, "call_model", fake_model)
+    monkeypatch.setattr(agent.sys, "stdin", FakeStdin())
+    monkeypatch.setattr(agent, "execute_tool", lambda *args, **kwargs: pytest.fail("search must not execute"))
+
+    assert agent.run_session("analyze", None, "model", "unused", "", False, False, 1) == 0
+    tool_result = model_messages[1][-1]
+    assert tool_result["role"] == "tool"
+    assert "OPERATOR APPROVAL REQUIRED" in tool_result["content"]
+    assert "private case detail" not in capsys.readouterr().out
 
 
 @pytest.fixture

@@ -1,0 +1,13 @@
+{
+  "name": "authorized-evidence-toolkit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "validate:course": "node scripts/validate-course.mjs",
+    "portfolio": "node scripts/build-portfolio.mjs",
+    "portfolio:lab": "node scripts/build-lab-portfolio.mjs"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "searchedAt": "2026-10-23",
+  "scope": "Primary sources for the ten supplied Week 1 questions; bounded research, not a systematic literature review.",
+  "sources": [
+    {
+      "id": "CLOUD",
+      "title": "The NIST Definition of Cloud Computing (SP 800-145)",
+      "author": "Peter Mell and Tim Grance, NIST",
+      "date": "2011-09",
+      "url": "https://csrc.nist.gov/pubs/sp/800/145/final",
+      "access": "OPENED_PRIMARY_LANDING_PAGE",
+      "supports": "The page supplies the cloud definition, including on-demand shared resources and rapid provisioning.",
+      "notChecked": "Full publication and empirical effects on businesses were not evaluated."
+    },
+    {
+      "id": "IOT",
+      "title": "Interagency Report on the Status of International Cybersecurity Standardization for the Internet of Things (NIST IR 8200)",
+      "author": "Interagency International Cybersecurity Standardization Working Group",
+      "date": "2018-11",
+      "url": "https://csrc.nist.gov/pubs/ir/8200/final",
+      "access": "OPENED_PRIMARY_METADATA_ONLY",
+      "supports": "The landing page identifies the report and its cybersecurity/IoT standardization scope. Further reading only.",
+      "notChecked": "The full report and any claimed economic effect were not checked."
+    },
+    {
+      "id": "SIP",
+      "title": "RFC 3261: SIP: Session Initiation Protocol",
+      "author": "J. Rosenberg et al., RFC Editor",
+      "date": "2002-06",
+      "url": "https://www.rfc-editor.org/rfc/rfc3261",
+      "access": "OPENED_PRIMARY_ABSTRACT",
+      "supports": "SIP creates, modifies and terminates sessions including calls and multimedia conferences.",
+      "notChecked": "The complete specification, updates, interoperability and UC productivity effects were not checked."
+    },
+    {
+      "id": "BPMN",
+      "title": "Business Process Model and Notation, Version 2.0.2",
+      "author": "Object Management Group",
+      "date": "2.0.2",
+      "url": "https://www.omg.org/spec/BPMN/2.0.2/About-BPMN",
+      "access": "OPENED_PRIMARY_SPECIFICATION_INDEX",
+      "supports": "The official specification index identifies BPMN and its normative documents. Further reading on modeling.",
+      "notChecked": "The normative PDF and causal claims about competitive advantage were not checked."
+    },
+    {
+      "id": "ECOMMERCE",
+      "title": "Quarterly Retail E-Commerce Sales",
+      "author": "U.S. Census Bureau",
+      "date": "Page accessed 2026-10-23",
+      "url": "https://www.census.gov/retail/ecommerce.html",
+      "access": "OPENED_PRIMARY_PAGE_WITH_REVISION_WARNING",
+      "supports": "Official market-statistics context; the page warns its estimates are no longer the most up to date.",
+      "notChecked": "No current market estimate or explanation of firms' transition challenges is inferred."
+    },
+    {
+      "id": "OUTAGE",
+      "title": "Cloudflare service outage June 12, 2025",
+      "author": "Cloudflare",
+      "date": "2025-06-12",
+      "url": "https://blog.cloudflare.com/cloudflare-service-outage-june-12-2025/",
+      "access": "OPENED_PRIMARY_POSTMORTEM_RELEVANT_SECTIONS",
+      "supports": "First-party description of Workers KV dependency failure, Access login failures, WARP disruption and Realtime impact. The report says it was not an attack.",
+      "notChecked": "Independent corroboration, revenue loss, complete incident timeline and the most recent industry outage were not checked."
+    }
+  ],
+  "searchRecords": [
+    {
+      "query": "Cloudflare June 12 2025 outage Workers KV third party storage outage Access WARP postmortem official blog",
+      "tool": "web_search followed by web_fetch and a bounded read of returned primary text",
+      "scope": "One known incident, first-party postmortem",
+      "result_count": 1,
+      "limit_hit": false,
+      "primary_source_opened": true,
+      "status": "SOURCE-ESTABLISHED",
+      "primary_source": "https://blog.cloudflare.com/cloudflare-service-outage-june-12-2025/",
+      "what_was_not_checked": "Search result total not measured; one relevant primary source selected. No independent impact or revenue assessment."
+    },
+    {
+      "query": "Direct primary lookups: NIST SP 800-145, NIST IR 8200, RFC 3261, OMG BPMN 2.0.2, Census e-commerce",
+      "tool": "web_fetch",
+      "scope": "Five exact primary pages",
+      "result_count": 5,
+      "limit_hit": true,
+      "primary_source_opened": true,
+      "status": "SOURCE-ESTABLISHED",
+      "what_was_not_checked": "RFC and OMG responses were truncated; only the opened abstract/index is used. Full reports/specifications and empirical efficacy were not checked."
+    }
+  ],
+  "unsuccessfulCandidates": [
+    {
+      "url": "https://www.transportation.gov/briefing-room/dot-penalizes-southwest-airlines-140-million-2022-holiday-meltdown",
+      "result": "HTTP 403; not cited as verified evidence"
+    },
+    {
+      "url": "https://www.infrastructure.gov.au/department/media/publications/review-optus-outage-8-november-2023-final-report",
+      "result": "Transport failure; not cited as verified evidence"
+    },
+    {
+      "url": "https://docs.fcc.gov/public/attachments/DOC-402122A1.pdf",
+      "result": "Guessed candidate returned HTML error content, not a PDF; discarded"
+    }
+  ]
+}

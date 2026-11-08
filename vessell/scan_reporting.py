@@ -8,6 +8,8 @@ from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any, TypedDict
 
+from vessell.output_files import write_output_text
+
 ALLOWED_STATUSES = {"Secure", "Vulnerable", "Unknown"}
 
 
@@ -159,9 +161,6 @@ def write_scan_report(
 ) -> Path:
     """Write a report and return its resolved output path."""
     destination = Path(output_path)
-    destination.parent.mkdir(parents=True, exist_ok=True)
     report = build_scan_report(scan_results, generated_at=generated_at, title=title)
-    temporary = destination.with_suffix(destination.suffix + ".tmp")
-    temporary.write_text(report, encoding="utf-8", newline="\n")
-    temporary.replace(destination)
+    write_output_text(destination, report)
     return destination
