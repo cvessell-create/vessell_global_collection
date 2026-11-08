@@ -1,0 +1,28 @@
+/* Copyright 2026 Christopher R. Vessell. Licensed under Apache-2.0. */
+:root { color-scheme: light; font-family: system-ui, sans-serif; background: #edf2f6; color: #172a3a; }
+body { margin: 0; }
+main { max-width: 1000px; margin: auto; padding: 24px; }
+h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); }
+h2 { font-size: 1.3rem; }
+section, aside { background: white; padding: 20px; border: 1px solid #c4cfd9; border-radius: 12px; margin: 20px 0; }
+aside { border-left: 6px solid #846000; }
+p { line-height: 1.6; }
+form { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+label { display: grid; gap: 7px; font-weight: 600; }
+input, select, button { font: inherit; padding: 10px; border: 1px solid #687c8d; border-radius: 6px; min-height: 44px; box-sizing: border-box; }
+input, select { width: 100%; min-width: 0; }
+button { cursor: pointer; background: #173f60; color: white; align-self: end; }
+button:hover { background: #0b2d48; }
+:focus-visible { outline: 3px solid #ad6900; outline-offset: 3px; }
+dl { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+dt { font-weight: 600; }
+dd { margin: 0; overflow-wrap: anywhere; }
+.table-scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; margin-bottom: 20px; }
+caption { text-align: left; font-weight: 600; padding: 12px 0; }
+th, td { padding: 10px; text-align: left; border-bottom: 1px solid #c4cfd9; overflow-wrap: anywhere; }
+.actions { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; }
+#message { min-height: 1.6em; font-weight: 600; overflow-wrap: anywhere; }
+#message[data-error="true"] { color: #8d1919; }
+a { color: #173f60; }
+@media (max-width: 500px) { main { padding: 12px; } section, aside { padding: 14px; } }

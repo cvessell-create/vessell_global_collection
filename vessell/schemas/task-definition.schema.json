@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reusable Vessell engineering task definition",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "taskId",
+    "project",
+    "objective",
+    "relationship",
+    "inputs",
+    "expectedOutputs",
+    "constraints",
+    "completion"
+  ],
+  "properties": {
+    "schemaVersion": {"const": 1},
+    "taskId": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,99}$"},
+    "project": {"type": "string", "minLength": 1},
+    "objective": {"type": "string", "minLength": 1},
+    "relationship": {
+      "enum": [
+        "A_TO_B",
+        "B_TO_A",
+        "A_B_BIDIRECTIONAL",
+        "A_EQUALS_B",
+        "A_NOT_EQUALS_B"
+      ]
+    },
+    "components": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["A", "B"],
+      "properties": {
+        "A": {"type": "string", "pattern": "\\S"},
+        "B": {"type": "string", "pattern": "\\S"}
+      }
+    },
+    "inputs": {
+      "type": "array",
+      "maxItems": 1000,
+      "items": {"type": "string", "minLength": 1}
+    },
+    "expectedOutputs": {
+      "type": "array",
+      "maxItems": 1000,
+      "uniqueItems": true,
+      "items": {"type": "string", "minLength": 1}
+    },
+    "evidence": {
+      "type": "array",
+      "maxItems": 1000,
+      "uniqueItems": true,
+      "items": {"type": "string", "minLength": 1}
+    },
+    "acceptanceChecks": {
+      "type": "array",
+      "maxItems": 100,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "commandId", "required"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z][a-z0-9._-]{0,63}$"},
+          "commandId": {"type": "string", "pattern": "^[a-z][a-z0-9._-]{0,63}$"},
+          "required": {"type": "boolean"}
+        }
+      }
+    },
+    "constraints": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "reuseExistingCode",
+        "preserveExistingBehavior",
+        "requireTests",
+        "requireEvidence"
+      ],
+      "properties": {
+        "reuseExistingCode": {"type": "boolean"},
+        "preserveExistingBehavior": {"type": "boolean"},
+        "requireTests": {"type": "boolean"},
+        "requireEvidence": {"type": "boolean"}
+      }
+    },
+    "completion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "implementationExists",
+        "testsPass",
+        "behaviorDemonstrated"
+      ],
+      "properties": {
+        "implementationExists": {"type": "boolean"},
+        "testsPass": {"type": "boolean"},
+        "behaviorDemonstrated": {"type": "boolean"}
+      }
+    }
+  }
+}

@@ -17,11 +17,13 @@ import re
 import time
 import urllib.error
 import urllib.request
+from collections.abc import Callable, Iterable
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-from typing import Any, Callable, Iterable
+from typing import Any
 
 from vessell import footprint
+from vessell.safe_http import safe_urlopen
 
 PRIVATE = footprint.ROOT / "private"
 SOURCES = PRIVATE / "sources"
@@ -54,12 +56,12 @@ def http_fetch(url: str, method: str = "GET", body: bytes | None = None,
                headers: dict[str, str] | None = None, timeout: float = 12) -> tuple[int, str]:
     req = urllib.request.Request(url, data=body, method=method, headers={"User-Agent": UA, **(headers or {})})
     try:
-        with urllib.request.urlopen(req, timeout=timeout) as r:
+        with safe_urlopen(req, timeout=timeout) as r:
             return r.status, r.read(400_000).decode("utf-8", "replace")
     except urllib.error.HTTPError as e:
         try:
             return e.code, e.read(200_000).decode("utf-8", "replace")
-        except Exception:
+        except (OSError, urllib.error.URLError):
             return e.code, ""
 
 
@@ -70,7 +72,7 @@ def check(site: dict[str, Any], user: str, fetch: Fetch) -> str:
     data = body.replace("{account}", user).encode() if body else None
     try:
         code, text = fetch(url, "POST" if data else "GET", data, site.get("headers") or {})
-    except Exception:
+    except (OSError, ValueError, urllib.error.URLError):
         return "unclear"
     if code == site.get("e_code") and site.get("e_string", "") in text:
         return "hit"

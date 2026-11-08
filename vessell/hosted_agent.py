@@ -361,7 +361,9 @@ def main(argv: Sequence[str] | None = None) -> int:
         if len(output.encode("utf-8")) > 1024 * 1024:
             raise ValueError("Preview exceeds 1 MiB")
         if args.output:
-            args.output.write_text(output, encoding="utf-8")
+            from vessell.output_files import write_output_text
+
+            write_output_text(args.output, output)
         else:
             sys.stdout.write(output)
     except ValidationError as error:

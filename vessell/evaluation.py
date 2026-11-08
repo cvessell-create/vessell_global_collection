@@ -196,11 +196,16 @@ def render_report(result: dict[str, Any]) -> str:
 
 
 def write_reports(result: dict[str, Any], output_dir: Path) -> tuple[Path, Path]:
-    output_dir.mkdir(parents=True, exist_ok=True)
+    from vessell.output_files import validate_output_path, write_output_text
+
     machine = output_dir / "evaluation.json"
     human = output_dir / "evaluation.md"
-    machine.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n", encoding="utf-8")
-    human.write_text(render_report(result), encoding="utf-8")
+    validate_output_path(machine)
+    validate_output_path(human)
+    machine_text = json.dumps(result, indent=2, sort_keys=True) + "\n"
+    human_text = render_report(result)
+    write_output_text(machine, machine_text)
+    write_output_text(human, human_text)
     verify_reports(machine, human)
     return machine, human
 

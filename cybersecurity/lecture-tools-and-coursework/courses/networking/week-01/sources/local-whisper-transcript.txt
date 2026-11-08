@@ -1,0 +1,301 @@
+Hello and welcome to week one. At the end of this week you're going to be able to
+explain how the evolution of communications and network technologies
+solve business challenges. You're going to be able to compare and contrast the
+characteristics of network topologies, types, and technologies. You're going to be able to
+examine the TCP/IP protocol family and how IP is used to support voice, video,
+data, and internet communications. You'll be able to describe how the web, the
+internet of things, and cloud computing have transformed business. You'll also be
+able to transform communication requirements into network
+requirements and you will be able to define an organization's networking
+requirements. So chapter one, we're going to cover the evolution of communication
+technologies. A learning objective for this chapter is explain how the
+evolution of communications and network technology solves business challenges.
+Key concepts for this chapter will be the hyper-connected world, the internet and IP
+connectivity, unified communications, snail mail, store and forward messaging,
+social media, real-time messaging. How the web, the internet of things, and cloud
+computing have transformed business. Alright let's jump right in. So obviously
+today's world is hyper-connected. Everything has an IP address, everything
+is on the network. Just a couple weeks ago I have a new coffee maker and
+it's been around for about six months and I guess it was time for cleaning. I
+tried to get a cup of coffee out of it, blinking, Googled it of course and tried
+to figure out what was going on. Obviously I needed cleaning. So I tried to
+fool it, unplugged it, plugged it back in and I received a text from my wife who
+was in Atlanta for our business meeting. She said what are you doing with the
+coffee maker? Just sent me a text. So all I wanted was a cup of coffee, had to
+clean it apparently before before I got that cup of coffee. But anyway maybe
+maybe it can be overwhelming how connected we are. Now networking has
+gone from analog to digital. Example of this is telephone, telegraph, to computers,
+smartphone, internet, broadband, wireless. Everybody seems to have gotten rid of
+their landline. My parents got rid of their landline last year and that was
+the transformation, the final transformation for analog, the digital
+for me. They got smartphones, they dropped their landline, it's
+happening all over. So unified communications, how people connect and
+businesses connect. Networking has transformed this as well. Streamline
+business processes, minimize the amount of information users receive, process
+flow, if it says process flow, required information and process automation and
+that promotes better decision-making right. So we're all connected, everybody's
+aware of what's going on. Key components of unified communication of course are
+telephony, presence and availability, instant messaging, video conferencing and
+collaboration. This is a slide that kind of shows everything interconnected. The
+benefits, that's a big thing, better support of remote and mobile users,
+increased ability to connect to teleconferences and video conferences, our work
+worker productivity and retention and reduce sales and cycle time. So one of
+the things that unified communication did was it made everybody more flexible. So
+you know when the pandemic hit, a lot of businesses were able to remove, to move
+to remote work because of unified communications. A couple other things that
+unified communications provide, you know, shorten project timelines because
+everybody's communicated, everybody knows what's going on. Better identification of
+communication passed to resolve questions and issues and increase
+customer satisfaction. It's all covered in the book. I do like this slide, it
+shows you know obviously snail mail, the days of slapping a stamp on a letter,
+sort of way passes and emails now antiquated, storm forward messaging. We
+moved to real-time communications, so instant messaging, face-to-face messaging
+and then of course social media, Facebook, Instagram and LinkedIn. So solving
+e-commerce business challenges, challenges that organizations face, how to
+expand business offers using the web. You know we have all this technology but
+businesses are forced with with how they use it to improve their business. Chapter
+goes goes pretty deep into it, the book goes pretty deep into it in chapter one.
+I can spend too much time on this slide either. I'm going to make these slides
+available so you can review them at your own time. But this is key, right? So
+cloud's impact on business, obviously cloud computing has changed how
+everybody does business. You know to stand up a server, you used to have to
+have a data center and you host it locally now, host it in the cloud,
+virtualization has helped and of course dynamic provisioning so you can have
+multiple servers on one piece of hardware. This is summary for chapter one.
+Obviously a hyper connected world, internet and IP connectivity. Learn about,
+you know learn about unified communications and then snail mail stored
+for messaging, social media and real-time messaging and how the web, the internet,
+things and cloud computing transform business. Let's go to chapter two right
+now. So that chapter two is how we can solve today's business communication
+challenges with networking. Very similar objective to chapter one, explain how the
+evolution of communications and networking technologies have solved the
+business challenges. Key concepts for this chapter are going to be business
+communication challenges, how the public sector and private industry solve
+business communication challenges, how to transform communication requirements and
+the network requirements. That's a key component of being a network analyst,
+network architect is you got to take those communication requirements and turn
+them into network requirements and how to define an organization's networking
+requirements. So some organizational communication challenges, challenge being
+off the air everybody needs to be connected. A lot of people don't like
+that, me personally I don't like it either but if you know I'm constantly
+checking my email, constantly sending reminders and updates and
+disconnected messaging. So these are challenges and fixes of course act fast,
+clarify deliverables, set or reset expectations and try different methods.
+So unified communications addresses most important business challenges by making
+communication more efficient, so that's the key. This shows what goes into unified
+communication, so write all these components email, instant messaging, faxing
+video, chat voice, SMS texting, all comes into unified controller, communication
+controller, could be a call center, this is just an example of unified
+communications. So enterprise challenges, communications are split among multiple
+devices right, so you get your computer, smartphone, whatever your business
+provides you for communications. IT departments need to maintain many
+devices, apps and keep them all secure. That's a big challenge for IT departments,
+balance work-life, balance, that's tough for everybody but it is
+threatened by being constantly connected. And then how to secure those
+environments too, that's also a very challenge, a big challenge for IT
+departments is how to secure everything. So solving enterprise business
+communication challenges, we identify a problem, formulate a business
+solution and develop technical solutions that meet those business
+requirements. This slide is pretty good, it shows a solution and then maps
+how that communication challenge is solved. I really like this slide here, so
+this is something defining your organization's networking requirements.
+So say you're presented with a problem and you need to upgrade your network,
+these are all questions you have to answer before you come up with a
+solution right. So the network needs to be highly available, what are the
+bandwidth requirements, what kind of physical infrastructure do we have, what
+do we start with and is it going to be able to support the solution that we come
+up with. Hosting infrastructure is going to be hosted locally, it's going to be hosted in
+the cloud, of course the physical and logical topology, are we going to have to
+redesign the network to support it. How many endpoints do we have and what type
+of endpoints do we have, access controls, how are we going to secure it, remote
+access, is it going to be VPN access and how is that going to be providing system
+application data connectivity, you know what are the requirements, is it a lot
+of streaming, do we need to provide a quality service and then of course how
+we're going to secure it, how we're going to maintain it, network operations, how we're
+going to monitor it and then how we're going to manage it and we're going to
+centralize our management of all the devices, you know how large is this
+network, so really like that slide, so that's chapter 2, of course we in chapter
+2 you're going to learn about business communication challenges, book goes really
+deep into that and there's some good examples of how different businesses
+solve communication challenges, how the public sector and private sector solve
+business communication challenges and how they differ and then how to transfer
+communication requirements and network requirements and then how to define an
+organization's networking requirements, so you'll learn that in chapter 2, chapter
+3, chapter 3 is where we start getting technical, so we're going to cover
+circuit switch, packet switch and IP based communications. Learning objective
+is examine TCP/IP protocol family and how IP is used to support voice, video,
+data, and internet communications. Key concepts for this chapter, the OSI and
+TCP/IP reference models and we're going to cover the TCP/IP suite, I'm going to cover
+our network topologies, circuit and packet switching and IP based
+communications and convergence. Alright so we'll start off with the TCP/IP
+reference model, of course this is on every net plus test, you need to know
+this backwards and forwards, represents the same functionality as the OSI model
+but it combines the layers right, so it maps well to TCP/IP protocol suite.
+You will cover the OSI model also in the book, I combined the two for this one
+slide so you can learn all at once right, so describes how the internet
+protocol suite operates, excuse me, excuse me again. So the comparison of the
+the suite, so the OSI reference model and the TCP/IP model, you're
+going to use a lot in troubleshooting right, that's where you're going to start,
+you're going to start at layer 1, work your way up the model, once again this slide
+compares the two models together, the TCP/IP model collapses layer 1 and layer
+2 of the OSI reference model, layer 3 is the same networking, layer 4 TCP/IP
+model calls it a host to host, where the OSI model actually they call it the
+transport model and I apologize, so the TCP/IP model, layer 2 is networking where
+layer 3 is the OSI model, layer 3 is always networking right, so if you have a
+problem in the network layer, it's layer 3, problem with routing, it's layer 3.
+Layer 4 is the application on the TCP/IP model, on the OSI reference model, layer 5,
+6 and 7 are the session presentation applications, so they break that up. This
+slide does a better example, is a good example of the actual protocol suite
+that maps to the reference models, so network access for TCP/IP and OSI
+reference model physical and data link maps to Ethernet right, Ethernet or PPP
+if it's a service provider, the internet reference model for TCP/IP and the
+network reference model for OSI maps to IP, ICMP, so ping, ARP and DHCP
+protocols and then transport for TCP and the OSI model, TCP/IP and the OSI
+reference model is TCP and UDP protocols and of course the application on the TCP/IP
+reference model and then the OSI session presentation application layers. The
+protocols that map to that are Telnet, SMTP, POP3, FTP, HTTP, of course, web and
+DNS. Once again, this slide will break out the OSI, the protocols and
+then show the devices that are that are mapped to these protocols right, so
+physical, that's gonna be your cable, your hub or repeater, of course wireless
+technologies. Data link is going to be your network card, so that'll be layer 2
+switch also and then bridge or modem and then your network device is going to be
+your router, your layer 3 switch. So as far as application goes, you're gonna
+have the gateway firewall, your your you'll have application firewall that
+that will map to the application layer and presentation, session and transport
+all use gateway firewalls and servers of course as devices that that map to
+those layers. So one more slide on TCP/IP reference model layers, so then
+the network access layers point at which the highest layer of protocols interface
+with the network transport media. The internet layer is going to handle the
+routing of the packets so that that makes sure the packets get there. The transport
+layer is going to be your checksum so that makes sure they get there and and
+the transport layer is going to validate that the data has not been corrupted and
+then the application layer interacts with the applications that need to gain
+access to the network services. Circuit switching versus packet switching. So
+circuit switching is the plain old telephone service, so that is your
+analog telephone service. It was one path through for that network connection
+and then packet switched is what we see today right where messages are broken up
+in smaller manageable chunks and put on the wire. This is an example of a circuit
+switch network and they are out there so where packet one, two, and three will
+follow the same path every time through. Message fragments come through and the
+message is reassembled. Packet switched, this is once again what we're used to, so
+the network transmission can take multiple paths through the network and
+then reassembled by your receiving computer. So IP based communications, you
+get this, this is going to cover TCP and IP so this is the root of networking
+right. So TCP guarantees the delivery of reliable screen between two computers.
+It's one of the most popular protocols that organized organizations use so it's
+it operates at layer four and then IP makes it possible to deliver the packets
+right so this handles the routing. Handles the routing decisions and
+operates at layer three. IP based communications, applications are designed
+and built knowing that TCP is the transport protocol of choice so people
+aren't building applications for any other protocol. That's not necessarily
+true but yeah the TCP IP is the the industry standard of course. IP address
+identifies a device or computer to a network as a unique node right and then
+private addresses, private IP addresses are routed locally on the local network.
+Applications that want to communicate over networks only need to reference the
+IP address of this destination node right so you just need to know where it's
+going. Network topology overview right so this is the layout of how devices are
+connected in the network. A map of the network shows how devices connect to one
+another and how they use a network use a connection medium to communicate. So the
+node can be a server computer smartphone can physically connect to the network
+and sign an IP address. We're going to go over the physical and the logical
+topology. Physical is the picture of how they actually connect up. Logical is how
+the network works and how you transfer data in a network right so it's more of
+more of a layer 3 logical connection. So simple network diagram this just shows
+multiple devices connect to a layer 2 switch and then the physical topology
+right so this is how they physically connect to that network. Then the logical
+so the logical you're going to you're going to group your servers in their own
+network. Your internal LAN will be kind of an untrusted LAN and you're going to
+want to run everything up into a firewall and then the DMZ. DMZ is where
+the web server sits right so that people connect directly to your
+web server from the internet. You're going to put it in the DMZ and and restrict it
+all data going in and out of that network. These are some common network
+topologies. These are good to know for tests. The one one thing you want you
+want to pay attention to is the full mesh right so this is where you are you
+have full redundancy so if you lose a link here you still connect multiple
+connections through that network. This is a good slide that that kind of explains
+how a hub works versus a switch right so you have a node here you have a node
+here you have a node here when this node wants to talk to this node in a switch
+it's an individual broadcast domain and a hub everybody hears it right so this
+one is going to hear and as well as this one this one's going to ignore it because
+it's going to say well this was meant for that node right there it's not meant
+for me I know that. Once again this is a mesh technology and a hybrid technology
+right so fully mesh versus partial mesh and these are all network connections.
+Sometimes you need to know for internet working right so you get client and
+server architecture users interact with enterprise applications via local
+servers software running on client devices that use a network to connect to
+your right and request services from one or more server so your client connects
+services client requests services from a server peer-to-peer internet working
+it's use of enterprise networks but goes into this I'm not going to go into it too
+deep it's it's good to know but most of your networks are going to be a client
+server. Internet or intranet versus extranet so intranet is an
+internal network you know large corporations are going to have an
+intranet and then anything any services they need outside of that extranet you
+you'll have corporations that have an intranet website right so it's can only
+be accessed locally. Let's skip that so this is good as far as Mac address
+forward tabling Mac address table is going to map a Mac address to a port
+right in a Mac address table the switch is going to the switch is going to learn
+where devices are on the network and when they receive a packet for that Mac
+address it's going to know where to send it to then internet networking with
+switches switch is essentially a bridge with more than two ports you're going to
+connect multiple devices to a switch that switch is going to keep track of the
+Mac addresses for all ports and and when it receives a packet for a device it's
+going to check its Mac address table and send that packet down the port. Layer two
+switches versus layer three switches layer two switches operated at data link
+level layer they examine the Mac address layer of ethernet frames layer three
+switches operate at both so if typically the the layer two switch it can be
+licensed to be a layer three switch I know Cisco's been doing a lot of that
+where they have a switch that can be both the layer three switches are nice
+because used to be you know the layer to switch in on a router and if you wanted
+to talk between networks you needed a router where now the layer three switch
+will be able to do that once again Robert router operates at a network layer it is
+strictly a layer three device let's see you can make tons of decisions on where
+to send a package right so instead of just read the Mac address and forwarding
+that it has a routing table where it keeps track of all the different
+networks and this is an example of the the router cache table right so the IP
+routing table and it will once again keep track of the routes and and networks
+different networks and where they physically connect to so in this example
+one seventy two thirty that one that zero slash twenty four that is one
+network one seventy two thirty two that zero slash twenty four is another
+network the one that zero network hangs off ethernet one the 2.0 hangs off the
+ethernet two it receives a packet this router is gonna know where to send it to
+right so routers examine packets only inform us I understand and network no
+must-use protocols that routers can understand that can cause challenges so
+non-routable protocols did not have a network layer address but I don't
+routable protocols have a network layer address that is routable I'm going to go
+into the B router book covers this it's a device that can be of a bridge or a
+router it's the same thing as a layer 3 switch I've only heard of layer 3
+switches very rarely have I have heard of the router or B router
+switch concepts this slide gives you physical versus logical network
+segmentation so in this layer 2 switch layer 2 switch keeps track of the
+billions right so each of these are virtual LAN and routers rely on IP
+addresses so they're gonna they're gonna have subnets that where they keep track
+of the different networks this slide is good and once again I'm gonna make these
+slides available and take a look at it the layer 2 versus layer 3 it's got a
+MAC address tables forward and filtering prevents broadcast storms caused by loops
+power ethernet we didn't really talk about that too much but that power
+overnight switch is gonna provide power to an access point or a phone that needs
+power so you don't have to worry about providing power separately this is real
+nice for access points so you don't have to run electricity to power that access
+point the wireless access point I was a VLANs layer 2 or layer 3 switch
+resiliency so 40 methods the book goes into this I'm not gonna go too deep into
+this one thing that's nice is yeah so so switches become more efficient and the
+cut-through is just a faster form of switching that's probably the only thing
+you take off that that slide there and then this is another slide that kind of
+goes into the same thing
+writing concepts these are important to know so dynamic route versus static
+route dynamic right of course it's a learned route static route is
+configured and network lane address of course so there are two versus layer 3
+resiliency the book just touches on this this is I mean layer 3 resiliency is a
+pretty much a course all in L on to its own there are two resiliency those to
+manage your protocol so you have two physical connections and one's blocked
+so that you don't have a loop network storage types virtual networking
+concepts so implementing some network devices as virtual machines or
+containers and then this is summer is what we learned we learned a lot there
+was a lot in this chapter really focused on chapter 3 there there really is a lot
+in that in that chapter summary though the the OSI model we learned about that
+and TCPI reference models TCP IP suite network topologies circuit and packet
+switching and IP based configuration communications and convergence so once
+again read chapter one through three do the assignments I am gonna have some
+office time Thursday let's try between six and seven you'll see it in the week
+in the announcement so thank you very much for your time I apologize for all
+the slides I will make the slide deck available though thank you

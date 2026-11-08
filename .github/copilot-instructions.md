@@ -95,6 +95,11 @@ Assurance, the provenance firewall and the Harm Gate.
 - Include SEARCH RECORDs in PR descriptions for external facts or imports:
   `query / tool / scope / result count / limit hit / primary source opened (y/n) / status / what was NOT checked`,
   plus primary citations and corrected names where applicable.
+- `OWNER-VERIFIED` is a separate status: only Christopher Vessell can produce it,
+  by naming himself in `owner_verified_by`; no tool or agent may set it. Cite a
+  work via `reference_citation` against `docs/references.md` where one fits,
+  using its staging section for citations he has not yet supplied — never invent
+  an entry there.
 
 ## SQL implementation and prompting
 
@@ -130,6 +135,31 @@ without review.
 Unverified external claims return
 `FRAMEWORK STATE: DEGRADED — UNVERIFIED EXTERNAL CLAIM`.
 The deterministic offline checker evaluates supplied records, not their truth.
+
+## Engineering task workflow
+
+For implementation work, inspect the existing modules, tests, dependencies,
+and applicable contracts before editing. Model the relevant components and
+their relationship when the task is an integration; use `NOT_SUPPLIED` rather
+than inventing component identities, permissions, API behavior, or evidence.
+Ground external technical claims in authoritative sources and distinguish
+those facts from repository decisions and assumptions.
+
+Use the reusable task schema at
+[`vessell/schemas/task-definition.schema.json`](../vessell/schemas/task-definition.schema.json)
+and the [`vessell` task command guide](../docs/vessell-task-command.md), and
+use the `scan`, `plan`, `verify`, and `report` commands when they fit the task.
+A plan is not implementation evidence. Verification must report actual
+commands and results; never infer a passing test, successful behavior,
+authorization, or completion from task-file declarations. Preserve the
+existing positional record-validation command and project-specific contracts.
+
+Implement a small complete vertical slice, including deterministic success,
+failure, invalid-data, and authorization-boundary tests where those boundaries
+apply. Preserve existing behavior, use explicit error states, and avoid
+placeholder pages or documentation-only substitutes for requested code.
+Report changed paths, commands actually run, measured results, and unresolved
+dependencies or checks.
 
 # Token budget
 

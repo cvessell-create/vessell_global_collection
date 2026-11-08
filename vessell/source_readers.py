@@ -123,7 +123,8 @@ def audit_opm(path: Path, expected_period: str) -> dict[str, Any]:
         import duckdb
     except ImportError as error:
         raise RuntimeError(
-            "Parquet decoding requires the optional [evaluation] dependencies."
+            "Parquet decoding requires an optional DuckDB install; it is not included "
+            "in repository extras pending security review."
         ) from error
     local = path.resolve(strict=True)
     if not local.is_file():

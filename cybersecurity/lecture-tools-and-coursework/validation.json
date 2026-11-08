@@ -1,0 +1,50 @@
+{
+  "validationDate": "2026-10-21",
+  "timezone": "America/Los_Angeles",
+  "tests": {
+    "command": "npm test",
+    "passed": 19,
+    "failed": 0,
+    "skipped": 0,
+    "coverage": [
+      "Distinct-word expansion and source-event deduplication",
+      "Panopto and generic declarative search adapters",
+      "Authorization expiry, origins, paths, actions and request budgets",
+      "Redirect rejection and response-byte limits",
+      "Loopback-only HTTP inspection and search end-to-end",
+      "Offline replay and explicit failure manifests",
+      "Local import hashes and overwrite refusal",
+      "Truncated-audio duration regression",
+      "Local media playlist cannot fetch an HTTP dependency"
+    ]
+  },
+  "historicalLectureReplay": {
+    "networkRequests": 0,
+    "queries": 901,
+    "events": 345,
+    "speechEvents": 246,
+    "exactOriginalEventMatch": true,
+    "allRecoveredSpeechWordsSearched": true,
+    "queryLimitHit": false
+  },
+  "realLocalTranscriptionSmoke": {
+    "sourceSeconds": 12,
+    "extractedSeconds": 12,
+    "completed": true,
+    "outputsCheckedNonempty": ["TXT", "SRT", "VTT", "JSON"],
+    "accuracyHumanVerified": false
+  },
+  "skills": {
+    "count": 2,
+    "folderNamesAndQuotedDescriptionsChecked": true,
+    "linkedFilesExist": true,
+    "freshSessionDiscovery": "NOT_TESTED"
+  },
+  "notPerformed": [
+    "Live external penetration testing",
+    "Exploitation or port scanning",
+    "Universal platform compatibility testing",
+    "Human word-for-word transcript verification",
+    "Instructor answer-key verification"
+  ]
+}

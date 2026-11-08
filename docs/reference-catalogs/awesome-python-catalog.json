@@ -1,0 +1,5119 @@
+{
+  "source_list": "awesome-python",
+  "source_url": "https://github.com/cvessell-create/awesome-python",
+  "generated_utc": "2026-10-23T22:04:00.357765+00:00",
+  "language_filter": [
+    "JavaScript",
+    "Python",
+    "TypeScript"
+  ],
+  "total_links_found": 510,
+  "included": 451,
+  "excluded_other_language": 59,
+  "lookup_errors": 0,
+  "catalog": [
+    {
+      "name": "aiohttp",
+      "url": "https://github.com/aio-libs/aiohttp",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 16588,
+      "description": "Asynchronous HTTP client/server framework for asyncio and Python",
+      "archived": false
+    },
+    {
+      "name": "aiosmtplib",
+      "url": "https://github.com/cole/aiosmtplib",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 435,
+      "description": "asyncio smtplib implementation",
+      "archived": false
+    },
+    {
+      "name": "akshare",
+      "url": "https://github.com/akfamily/akshare",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 23047,
+      "description": "AKShare is an elegant and simple financial data interface library for Python, built for human beings! \u5f00\u6e90\u8d22\u7ecf\u6570\u636e\u63a5\u53e3\u5e93",
+      "archived": false
+    },
+    {
+      "name": "algorithms",
+      "url": "https://github.com/keon/algorithms",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 25575,
+      "description": "Minimal examples of data structures and algorithms in Python",
+      "archived": false
+    },
+    {
+      "name": "alive-progress",
+      "url": "https://github.com/rsalmei/alive-progress",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 6320,
+      "description": "A new kind of Progress Bar, with real-time throughput, ETA, and very cool animations!",
+      "archived": false
+    },
+    {
+      "name": "altair",
+      "url": "https://github.com/vega/altair",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 10502,
+      "description": "Declarative visualization library for Python",
+      "archived": false
+    },
+    {
+      "name": "ansible",
+      "url": "https://github.com/ansible/ansible",
+      "language": "Python",
+      "license_spdx": "GPL-3.0",
+      "license_name": "GNU General Public License v3.0",
+      "stars": 71077,
+      "description": "Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate everything from code deployment to network configuration to cloud management, in a language that approaches plain English, using SSH, with no agents to install on remote systems. https://docs.ansible.com.",
+      "archived": false
+    },
+    {
+      "name": "anyio",
+      "url": "https://github.com/agronholm/anyio",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 2560,
+      "description": "High level asynchronous concurrency and networking framework that works on top of either Trio or asyncio",
+      "archived": false
+    },
+    {
+      "name": "apache-airflow",
+      "url": "https://github.com/apache/airflow",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 47269,
+      "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
+      "archived": false
+    },
+    {
+      "name": "apiflask",
+      "url": "https://github.com/apiflask/apiflask",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 1139,
+      "description": "A lightweight Python web API framework.",
+      "archived": false
+    },
+    {
+      "name": "apscheduler",
+      "url": "https://github.com/agronholm/apscheduler",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 7668,
+      "description": "Task scheduling library for Python",
+      "archived": false
+    },
+    {
+      "name": "arcade",
+      "url": "https://github.com/pythonarcade/arcade",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 2092,
+      "description": "Easy to use Python library for creating 2D arcade games.",
+      "archived": false
+    },
+    {
+      "name": "asciimatics",
+      "url": "https://github.com/peterbrittain/asciimatics",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 4310,
+      "description": "A cross platform package to do curses-like operations, plus higher level APIs and widgets to create text UIs and ASCII art animations",
+      "archived": false
+    },
+    {
+      "name": "AstrBot",
+      "url": "https://github.com/AstrBotDevs/AstrBot",
+      "language": "Python",
+      "license_spdx": "AGPL-3.0",
+      "license_name": "GNU Affero General Public License v3.0",
+      "stars": 42996,
+      "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. \u2728",
+      "archived": false
+    },
+    {
+      "name": "astropy",
+      "url": "https://github.com/astropy/astropy",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 5356,
+      "description": "Astronomy and astrophysics core library",
+      "archived": false
+    },
+    {
+      "name": "asyncpg",
+      "url": "https://github.com/MagicStack/asyncpg",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 8112,
+      "description": "A fast PostgreSQL Database Client Library for Python/asyncio.",
+      "archived": false
+    },
+    {
+      "name": "attrs",
+      "url": "https://github.com/python-attrs/attrs",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 5860,
+      "description": "Python Classes Without Boilerplate",
+      "archived": false
+    },
+    {
+      "name": "authlib",
+      "url": "https://github.com/authlib/authlib",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 5442,
+      "description": "The ultimate Python library in building OAuth, OpenID Connect clients and servers. JWS, JWE, JWK, JWA, JWT included.",
+      "archived": false
+    },
+    {
+      "name": "autobahn-python",
+      "url": "https://github.com/crossbario/autobahn-python",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 2539,
+      "description": "WebSocket and WAMP in Python for Twisted and asyncio",
+      "archived": false
+    },
+    {
+      "name": "av",
+      "url": "https://github.com/PyAV-Org/PyAV",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 3313,
+      "description": "\ufeff\ufeffPythonic bindings for FFmpeg's libraries.",
+      "archived": false
+    },
+    {
+      "name": "awesome-django",
+      "url": "https://github.com/wsvincent/awesome-django",
+      "language": "Python",
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 11286,
+      "description": "A curated list of awesome things related to Django",
+      "archived": false
+    },
+    {
+      "name": "awesome-machine-learning",
+      "url": "https://github.com/josephmisiti/awesome-machine-learning#python",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 74649,
+      "description": "A curated list of awesome Machine Learning frameworks, libraries and software.",
+      "archived": false
+    },
+    {
+      "name": "awesome-mysql",
+      "url": "https://github.com/shlomi-noach/awesome-mysql",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 2617,
+      "description": "A curated list of awesome MySQL software, libraries, tools and resources",
+      "archived": false
+    },
+    {
+      "name": "awesome-sqlalchemy",
+      "url": "https://github.com/dahlia/awesome-sqlalchemy",
+      "language": "Python",
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 3070,
+      "description": "A curated list of awesome tools for SQLAlchemy",
+      "archived": false
+    },
+    {
+      "name": "awscli",
+      "url": "https://github.com/aws/aws-cli",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 17317,
+      "description": "Universal Command Line Interface for Amazon Web Services",
+      "archived": false
+    },
+    {
+      "name": "awswrangler",
+      "url": "https://github.com/aws/aws-sdk-pandas",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 4124,
+      "description": "pandas on AWS - Easy integration with Athena, Glue, Redshift, Timestream, Neptune, OpenSearch, QuickSight, Chime, CloudWatchLogs, DynamoDB, EMR, SecretManager, PostgreSQL, MySQL, SQLServer and S3 (Parquet, CSV, JSON and EXCEL).",
+      "archived": false
+    },
+    {
+      "name": "axolotl",
+      "url": "https://github.com/axolotl-ai-cloud/axolotl",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 12627,
+      "description": "Go ahead and axolotl questions",
+      "archived": false
+    },
+    {
+      "name": "azure-sdk-for-python",
+      "url": "https://github.com/Azure/azure-sdk-for-python",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 5622,
+      "description": "This repository is for active development of the Azure SDK for Python. For consumers of the SDK we recommend visiting our public developer docs at https://learn.microsoft.com/python/azure/ or our versioned developer docs at https://azure.github.io/azure-sdk-for-python. ",
+      "archived": false
+    },
+    {
+      "name": "babel",
+      "url": "https://github.com/python-babel/babel",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 1472,
+      "description": "The official repository for Babel, the Python Internationalization Library",
+      "archived": false
+    },
+    {
+      "name": "bandersnatch",
+      "url": "https://github.com/pypa/bandersnatch",
+      "language": "Python",
+      "license_spdx": "AFL-3.0",
+      "license_name": "Academic Free License v3.0",
+      "stars": 557,
+      "description": "A PyPI mirror client according to PEP 381 + PEP 503 + PEP 691",
+      "archived": false
+    },
+    {
+      "name": "bandit",
+      "url": "https://github.com/PyCQA/bandit",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 8338,
+      "description": "Bandit is a tool designed to find common security issues in Python code.",
+      "archived": false
+    },
+    {
+      "name": "beanie",
+      "url": "https://github.com/BeanieODM/beanie",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 2707,
+      "description": "Asynchronous Python ODM for MongoDB",
+      "archived": false
+    },
+    {
+      "name": "beets",
+      "url": "https://github.com/beetbox/beets",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 15832,
+      "description": "music library manager and MusicBrainz tagger",
+      "archived": false
+    },
+    {
+      "name": "bidict",
+      "url": "https://github.com/jab/bidict",
+      "language": "Python",
+      "license_spdx": "MPL-2.0",
+      "license_name": "Mozilla Public License 2.0",
+      "stars": 1588,
+      "description": "The bidirectional mapping library for Python.",
+      "archived": false
+    },
+    {
+      "name": "biopython",
+      "url": "https://github.com/biopython/biopython",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 5242,
+      "description": "Official git repository for Biopython (originally converted from CVS)",
+      "archived": false
+    },
+    {
+      "name": "black",
+      "url": "https://github.com/psf/black",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 41995,
+      "description": "The uncompromising Python code formatter",
+      "archived": false
+    },
+    {
+      "name": "bleak",
+      "url": "https://github.com/hbldh/bleak",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 2554,
+      "description": "A cross platform Bluetooth Low Energy Client for Python using asyncio",
+      "archived": false
+    },
+    {
+      "name": "blinker",
+      "url": "https://github.com/pallets-eco/blinker",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 2106,
+      "description": "A fast Python in-process signal/event dispatching system.",
+      "archived": false
+    },
+    {
+      "name": "bokeh",
+      "url": "https://github.com/bokeh/bokeh",
+      "language": "TypeScript",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 20460,
+      "description": "Interactive Data Visualization in the browser, from  Python",
+      "archived": false
+    },
+    {
+      "name": "boltons",
+      "url": "https://github.com/mahmoud/boltons",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 6940,
+      "description": "\ud83d\udd29 Like builtins, but boltons. 250+ constructs, recipes, and snippets which extend (and rely on nothing but) the Python standard library.  Nothing like Michael Bolton.",
+      "archived": false
+    },
+    {
+      "name": "borgbackup",
+      "url": "https://github.com/borgbackup/borg",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 13876,
+      "description": "Deduplicating archiver with compression and authenticated encryption.",
+      "archived": false
+    },
+    {
+      "name": "boto3",
+      "url": "https://github.com/boto/boto3",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 9920,
+      "description": "AWS SDK for Python (Boto3)",
+      "archived": false
+    },
+    {
+      "name": "bottle",
+      "url": "https://github.com/bottlepy/bottle",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 8798,
+      "description": "bottle.py is a fast and simple micro-framework for python web-applications.",
+      "archived": false
+    },
+    {
+      "name": "browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 118981,
+      "description": "Open-source Python library for AI browser agents, plus Browser Use Cloud: stealth browsers and a hosted agent API.",
+      "archived": false
+    },
+    {
+      "name": "cachetools",
+      "url": "https://github.com/tkem/cachetools",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 2790,
+      "description": "Extensible memoizing collections and decorators",
+      "archived": false
+    },
+    {
+      "name": "cartopy",
+      "url": "https://github.com/SciTools/cartopy",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 1622,
+      "description": "Cartopy - a cartographic python library with matplotlib support",
+      "archived": false
+    },
+    {
+      "name": "cassandra-driver",
+      "url": "https://github.com/apache/cassandra-python-driver",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 1430,
+      "description": "Python Driver for Apache Cassandra\u00ae",
+      "archived": false
+    },
+    {
+      "name": "celery",
+      "url": "https://github.com/celery/celery",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 29046,
+      "description": "Distributed Task Queue (development branch)",
+      "archived": false
+    },
+    {
+      "name": "chalice",
+      "url": "https://github.com/aws/chalice",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 11058,
+      "description": "Python Serverless Microframework for AWS",
+      "archived": false
+    },
+    {
+      "name": "channels",
+      "url": "https://github.com/django/channels",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 6364,
+      "description": "Developer-friendly asynchrony for Django",
+      "archived": false
+    },
+    {
+      "name": "chardet",
+      "url": "https://github.com/chardet/chardet",
+      "language": "Python",
+      "license_spdx": "0BSD",
+      "license_name": "BSD Zero Clause License",
+      "stars": 2680,
+      "description": "Python character encoding detector",
+      "archived": false
+    },
+    {
+      "name": "charset-normalizer",
+      "url": "https://github.com/jawah/charset_normalizer",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 805,
+      "description": "Truly universal encoding detector in pure Python.",
+      "archived": false
+    },
+    {
+      "name": "chdb",
+      "url": "https://github.com/chdb-io/chdb",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 2920,
+      "description": "chDB is an in-process OLAP SQL Engine \ud83d\ude80 powered by ClickHouse ",
+      "archived": false
+    },
+    {
+      "name": "cirq",
+      "url": "https://github.com/quantumlib/Cirq",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 5090,
+      "description": "Python framework for creating, editing, and running Noisy Intermediate-Scale Quantum (NISQ) circuits.",
+      "archived": false
+    },
+    {
+      "name": "claude-agent-sdk",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 8339,
+      "description": null,
+      "archived": false
+    },
+    {
+      "name": "click",
+      "url": "https://github.com/pallets/click",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 17800,
+      "description": "Python composable command line interface toolkit",
+      "archived": false
+    },
+    {
+      "name": "clickhouse-connect",
+      "url": "https://github.com/ClickHouse/clickhouse-connect",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 532,
+      "description": "Python driver/sqlalchemy/superset connectors",
+      "archived": false
+    },
+    {
+      "name": "clickhouse-driver",
+      "url": "https://github.com/mymarilyn/clickhouse-driver",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 1308,
+      "description": "ClickHouse Python Driver with native interface support",
+      "archived": false
+    },
+    {
+      "name": "cloud-init",
+      "url": "https://github.com/canonical/cloud-init",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 3842,
+      "description": "Official upstream for the cloud-init: cloud instance initialization",
+      "archived": false
+    },
+    {
+      "name": "colorama",
+      "url": "https://github.com/tartley/colorama",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 3796,
+      "description": "Simple cross-platform colored terminal text in Python",
+      "archived": false
+    },
+    {
+      "name": "colour-science",
+      "url": "https://github.com/colour-science/colour",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 2674,
+      "description": "Colour Science for Python",
+      "archived": false
+    },
+    {
+      "name": "conda",
+      "url": "https://github.com/conda/conda",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 7538,
+      "description": "A system-level, binary package and environment manager running on all major operating systems and platforms.",
+      "archived": false
+    },
+    {
+      "name": "confluent-kafka",
+      "url": "https://github.com/confluentinc/confluent-kafka-python",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 523,
+      "description": "Confluent's Kafka Python Client",
+      "archived": false
+    },
+    {
+      "name": "connexion",
+      "url": "https://github.com/spec-first/connexion",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 4613,
+      "description": "Connexion is a modern Python web framework that makes spec-first and api-first development easy.",
+      "archived": false
+    },
+    {
+      "name": "cookiecutter",
+      "url": "https://github.com/cookiecutter/cookiecutter",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 25165,
+      "description": "A cross-platform command-line utility that creates projects from cookiecutters (project templates), e.g. Python package projects, C projects.",
+      "archived": false
+    },
+    {
+      "name": "copier",
+      "url": "https://github.com/copier-org/copier",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 3653,
+      "description": "Library and command-line utility for rendering projects templates.",
+      "archived": false
+    },
+    {
+      "name": "coverage",
+      "url": "https://github.com/coveragepy/coveragepy",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 3424,
+      "description": "The code coverage tool for Python",
+      "archived": false
+    },
+    {
+      "name": "cpython",
+      "url": "https://github.com/python/cpython",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 77749,
+      "description": "The Python programming language",
+      "archived": false
+    },
+    {
+      "name": "crawl4ai",
+      "url": "https://github.com/unclecode/crawl4ai",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 86117,
+      "description": "Open-source web crawler and scraper for LLMs and AI agents: any website into clean, LLM-ready Markdown. Run it yourself, or use Crawl4AI Cloud with one key. Join our Discord https://discord.gg/VuxzM8mtf",
+      "archived": false
+    },
+    {
+      "name": "crewai",
+      "url": "https://github.com/crewAIInc/crewAI",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 60040,
+      "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
+      "archived": false
+    },
+    {
+      "name": "cryptography",
+      "url": "https://github.com/pyca/cryptography",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 7819,
+      "description": "cryptography is a package designed to expose cryptographic primitives and recipes to Python developers.",
+      "archived": false
+    },
+    {
+      "name": "customtkinter",
+      "url": "https://github.com/tomschimansky/customtkinter",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 13585,
+      "description": "A modern and customizable python UI-library based on Tkinter",
+      "archived": false
+    },
+    {
+      "name": "cx-Freeze",
+      "url": "https://github.com/marcelotduarte/cx_Freeze",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 1564,
+      "description": "Creates standalone executables from Python scripts with the same performance as the original script. It is cross-platform and should work on any platform that Python runs on.",
+      "archived": false
+    },
+    {
+      "name": "cyclopts",
+      "url": "https://github.com/BrianPugh/cyclopts",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 1284,
+      "description": "Intuitive, easy CLIs based on python type hints.",
+      "archived": false
+    },
+    {
+      "name": "cytoolz",
+      "url": "https://github.com/pytoolz/cytoolz",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 1115,
+      "description": "Cython implementation of Toolz: High performance functional utilities",
+      "archived": false
+    },
+    {
+      "name": "dagster",
+      "url": "https://github.com/dagster-io/dagster",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 16321,
+      "description": "An orchestration platform for the development, production, and observation of data assets.",
+      "archived": false
+    },
+    {
+      "name": "dash",
+      "url": "https://github.com/plotly/dash",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 24468,
+      "description": "Data Apps & Dashboards for Python. No JavaScript Required.",
+      "archived": false
+    },
+    {
+      "name": "dask",
+      "url": "https://github.com/dask/dask",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 13937,
+      "description": "Parallel computing with task scheduling",
+      "archived": false
+    },
+    {
+      "name": "dateparser",
+      "url": "https://github.com/scrapinghub/dateparser",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 2860,
+      "description": "python parser for human readable dates",
+      "archived": false
+    },
+    {
+      "name": "devpi",
+      "url": "https://github.com/devpi/devpi",
+      "language": "Python",
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 1244,
+      "description": "Python PyPi staging server and packaging, testing, release tool",
+      "archived": false
+    },
+    {
+      "name": "diagrams",
+      "url": "https://github.com/mingrammer/diagrams",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 42758,
+      "description": ":art: Diagram as Code for prototyping cloud system architectures",
+      "archived": false
+    },
+    {
+      "name": "diffusers",
+      "url": "https://github.com/huggingface/diffusers",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 34785,
+      "description": "\ud83e\udd17 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch.",
+      "archived": false
+    },
+    {
+      "name": "diskcache",
+      "url": "https://github.com/grantjenks/python-diskcache",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 2915,
+      "description": "Python disk-backed cache (Django-compatible). Faster than Redis and Memcached. Pure-Python.",
+      "archived": false
+    },
+    {
+      "name": "django",
+      "url": "https://github.com/django/django",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 91574,
+      "description": "The Web framework for perfectionists with deadlines.",
+      "archived": false
+    },
+    {
+      "name": "django-ai-plugins",
+      "url": "https://github.com/vintasoftware/django-ai-plugins",
+      "language": "Python",
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 162,
+      "description": "A collection of AI Skills specialized in Django Backend development",
+      "archived": false
+    },
+    {
+      "name": "django-allauth",
+      "url": "https://github.com/pennersr/django-allauth",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 10380,
+      "description": "Integrated set of Django applications addressing authentication, registration, account management as well as 3rd party (social) account authentication. \ud83d\udd01 Mirror of https://codeberg.org/allauth/django-allauth/",
+      "archived": false
+    },
+    {
+      "name": "django-anymail",
+      "url": "https://github.com/anymail/django-anymail",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 1913,
+      "description": "Django email backends and webhooks for Amazon SES, Brevo, MailerSend, Mailgun, Mailjet, Mailtrap, Postmark, Postal, Resend, Scaleway TEM, SendGrid, SparkPost, Unisender Go and more",
+      "archived": false
+    },
+    {
+      "name": "django-cacheops",
+      "url": "https://github.com/Suor/django-cacheops",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 2270,
+      "description": "A slick ORM cache with automatic granular event-driven invalidation.",
+      "archived": false
+    },
+    {
+      "name": "django-cms",
+      "url": "https://github.com/django-cms/django-cms",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 10679,
+      "description": "The easy-to-use and developer-friendly enterprise CMS powered by Django ",
+      "archived": false
+    },
+    {
+      "name": "django-compressor",
+      "url": "https://github.com/django-compressor/django-compressor",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 2869,
+      "description": "Compresses linked and inline javascript or CSS into a single cached file.",
+      "archived": false
+    },
+    {
+      "name": "django-debug-toolbar",
+      "url": "https://github.com/django-commons/django-debug-toolbar",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 8379,
+      "description": "A configurable set of panels that display various debug information about the current request/response.",
+      "archived": false
+    },
+    {
+      "name": "django-guardian",
+      "url": "https://github.com/django-guardian/django-guardian",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 3922,
+      "description": "Per object permissions for Django",
+      "archived": false
+    },
+    {
+      "name": "django-haystack",
+      "url": "https://github.com/django-haystack/django-haystack",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 3723,
+      "description": "Modular search for Django",
+      "archived": false
+    },
+    {
+      "name": "django-modern-rest",
+      "url": "https://github.com/wemake-services/django-modern-rest",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 1515,
+      "description": "Modern REST framework for Django with types and async support!",
+      "archived": false
+    },
+    {
+      "name": "django-mongodb-backend",
+      "url": "https://github.com/mongodb/django-mongodb-backend",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 229,
+      "description": "Django MongoDB Backend",
+      "archived": false
+    },
+    {
+      "name": "django-ninja",
+      "url": "https://github.com/vitalik/django-ninja",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 9218,
+      "description": "\ud83d\udca8  Fast, Async-ready, Openapi, type hints based framework for building APIs",
+      "archived": false
+    },
+    {
+      "name": "django-oauth-toolkit",
+      "url": "https://github.com/django-oauth/django-oauth-toolkit",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 3343,
+      "description": "OAuth2 goodies for the Djangonauts!",
+      "archived": false
+    },
+    {
+      "name": "django-rest-framework",
+      "url": "https://github.com/encode/django-rest-framework",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 30213,
+      "description": "Web APIs for Django. \ud83c\udfb8",
+      "archived": false
+    },
+    {
+      "name": "django-rules",
+      "url": "https://github.com/dfunckt/django-rules",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 1977,
+      "description": "Awesome Django authorization, without the database",
+      "archived": false
+    },
+    {
+      "name": "django-storages",
+      "url": "https://github.com/jschneier/django-storages",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 2961,
+      "description": "https://django-storages.readthedocs.io/",
+      "archived": false
+    },
+    {
+      "name": "django-unfold",
+      "url": "https://github.com/unfoldadmin/django-unfold",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 3729,
+      "description": "Modern Django Admin",
+      "archived": false
+    },
+    {
+      "name": "dlt",
+      "url": "https://github.com/dlt-hub/dlt",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 6004,
+      "description": "data load tool (dlt) is an open source Python library that makes data loading easy \ud83d\udee0\ufe0f ",
+      "archived": false
+    },
+    {
+      "name": "docling",
+      "url": "https://github.com/docling-project/docling",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 69460,
+      "description": "Get your documents ready for gen AI",
+      "archived": false
+    },
+    {
+      "name": "dogpile.cache",
+      "url": "https://github.com/sqlalchemy/dogpile.cache",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 299,
+      "description": "dogpile.cache is a Python caching API which provides a generic interface to caching backends of any variety",
+      "archived": false
+    },
+    {
+      "name": "doit",
+      "url": "https://github.com/pydoit/doit",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 2095,
+      "description": "CLI task management & automation tool",
+      "archived": false
+    },
+    {
+      "name": "dramatiq",
+      "url": "https://github.com/Bogdanp/dramatiq",
+      "language": "Python",
+      "license_spdx": "LGPL-3.0",
+      "license_name": "GNU Lesser General Public License v3.0",
+      "stars": 5330,
+      "description": "A fast and reliable background task processing library for Python 3.",
+      "archived": false
+    },
+    {
+      "name": "dspy",
+      "url": "https://github.com/stanfordnlp/dspy",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 38756,
+      "description": "DSPy: The framework for programming\u2014not prompting\u2014language models",
+      "archived": false
+    },
+    {
+      "name": "dynaconf",
+      "url": "https://github.com/dynaconf/dynaconf",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 4334,
+      "description": "Configuration Management for Python \u2699",
+      "archived": false
+    },
+    {
+      "name": "easyocr",
+      "url": "https://github.com/JaidedAI/EasyOCR",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 30097,
+      "description": "Ready-to-use OCR with 80+ supported languages and all popular writing scripts including Latin, Chinese, Arabic, Devanagari, Cyrillic and etc.",
+      "archived": false
+    },
+    {
+      "name": "edgartools",
+      "url": "https://github.com/dgunning/edgartools",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 2810,
+      "description": "Read and analyze SEC EDGAR filings in Python. 10-K, 8-K, XBRL financials, Form 3/4/5, 13F, ADV \u2014 clean API, well-typed, MIT-licensed.",
+      "archived": false
+    },
+    {
+      "name": "elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch-py",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 4392,
+      "description": "Official Python client for Elasticsearch",
+      "archived": false
+    },
+    {
+      "name": "fabric",
+      "url": "https://github.com/fabric/fabric",
+      "language": "Python",
+      "license_spdx": "BSD-2-Clause",
+      "license_name": "BSD 2-Clause \"Simplified\" License",
+      "stars": 15521,
+      "description": "Simple, Pythonic remote execution and deployment.",
+      "archived": false
+    },
+    {
+      "name": "factory-boy",
+      "url": "https://github.com/FactoryBoy/factory_boy",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 3811,
+      "description": "A test fixtures replacement for Python",
+      "archived": false
+    },
+    {
+      "name": "faker",
+      "url": "https://github.com/joke2k/faker",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 19458,
+      "description": "Faker is a Python package that generates fake data for you.",
+      "archived": false
+    },
+    {
+      "name": "fastapi",
+      "url": "https://github.com/fastapi/fastapi",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 104064,
+      "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
+      "archived": false
+    },
+    {
+      "name": "faster-whisper",
+      "url": "https://github.com/SYSTRAN/faster-whisper",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 26083,
+      "description": "Faster Whisper transcription with CTranslate2",
+      "archived": false
+    },
+    {
+      "name": "fastmcp",
+      "url": "https://github.com/PrefectHQ/fastmcp",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 28186,
+      "description": "\ud83d\ude80 The fast, Pythonic way to build MCP servers and clients.",
+      "archived": false
+    },
+    {
+      "name": "faststream",
+      "url": "https://github.com/ag2ai/faststream",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 5385,
+      "description": "Asynchronous Python framework for event-driven services. A thin client for Kafka, RabbitMQ, NATS, Redis and MQTT with full access to native broker features, plus AsyncAPI docs, in-memory tests and observability out of the box.",
+      "archived": false
+    },
+    {
+      "name": "feature-engine",
+      "url": "https://github.com/feature-engine/feature_engine",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 2292,
+      "description": "Feature engineering and selection open-source Python library compatible with sklearn.",
+      "archived": false
+    },
+    {
+      "name": "feedparser",
+      "url": "https://github.com/kurtmckee/feedparser",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 2448,
+      "description": "Parse feeds in Python",
+      "archived": false
+    },
+    {
+      "name": "fiftyone",
+      "url": "https://github.com/voxel51/fiftyone",
+      "language": "TypeScript",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 11222,
+      "description": "Refine high-quality datasets and visual AI models",
+      "archived": false
+    },
+    {
+      "name": "flake8",
+      "url": "https://github.com/PyCQA/flake8",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 3829,
+      "description": "flake8 is a python tool that glues together pycodestyle, pyflakes, mccabe, and third-party plugins to check the style and quality of some python code.",
+      "archived": false
+    },
+    {
+      "name": "flask",
+      "url": "https://github.com/pallets/flask",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 75029,
+      "description": "The Python micro framework for building web applications.",
+      "archived": false
+    },
+    {
+      "name": "flask-admin",
+      "url": "https://github.com/pallets-eco/flask-admin",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 6070,
+      "description": "Simple and extensible administrative interface framework for Flask",
+      "archived": false
+    },
+    {
+      "name": "flask-debugtoolbar",
+      "url": "https://github.com/pallets-eco/flask-debugtoolbar",
+      "language": "JavaScript",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 978,
+      "description": "A toolbar overlay for debugging Flask applications",
+      "archived": false
+    },
+    {
+      "name": "flask-restx",
+      "url": "https://github.com/python-restx/flask-restx",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 2231,
+      "description": "Fork of Flask-RESTPlus: Fully featured framework for fast, easy and documented API development with Flask",
+      "archived": false
+    },
+    {
+      "name": "flask-smorest",
+      "url": "https://github.com/marshmallow-code/flask-smorest",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 717,
+      "description": "DB agnostic framework to build auto-documented REST APIs with Flask and marshmallow",
+      "archived": false
+    },
+    {
+      "name": "flask-socketio",
+      "url": "https://github.com/miguelgrinberg/Flask-SocketIO",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 5506,
+      "description": "Socket.IO integration for Flask applications.",
+      "archived": false
+    },
+    {
+      "name": "flet",
+      "url": "https://github.com/flet-dev/flet",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 17419,
+      "description": "Build realtime web, mobile and desktop apps in Python only. No frontend experience required.",
+      "archived": false
+    },
+    {
+      "name": "flower",
+      "url": "https://github.com/mher/flower",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 7239,
+      "description": "Real-time monitor and web admin for Celery distributed task queue",
+      "archived": false
+    },
+    {
+      "name": "ftfy",
+      "url": "https://github.com/rspeer/python-ftfy",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 4067,
+      "description": "Fixes mojibake and other glitches in Unicode text, after the fact.",
+      "archived": false
+    },
+    {
+      "name": "funasr",
+      "url": "https://github.com/modelscope/FunASR",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 20800,
+      "description": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving.",
+      "archived": false
+    },
+    {
+      "name": "funcy",
+      "url": "https://github.com/Suor/funcy",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 3506,
+      "description": "A fancy and practical functional tools lib",
+      "archived": false
+    },
+    {
+      "name": "gensim",
+      "url": "https://github.com/piskvorky/gensim",
+      "language": "Python",
+      "license_spdx": "LGPL-2.1",
+      "license_name": "GNU Lesser General Public License v2.1",
+      "stars": 16504,
+      "description": "Topic Modelling for Humans",
+      "archived": false
+    },
+    {
+      "name": "geojson",
+      "url": "https://github.com/jazzband/geojson",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 1001,
+      "description": "Python bindings and utilities for GeoJSON",
+      "archived": false
+    },
+    {
+      "name": "geopandas",
+      "url": "https://github.com/geopandas/geopandas",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 5284,
+      "description": "Python tools for geographic data",
+      "archived": false
+    },
+    {
+      "name": "geopy",
+      "url": "https://github.com/geopy/geopy",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 4870,
+      "description": "Geocoding library for Python.",
+      "archived": false
+    },
+    {
+      "name": "gevent",
+      "url": "https://github.com/gevent/gevent",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 6444,
+      "description": "Coroutine-based concurrency library for Python",
+      "archived": false
+    },
+    {
+      "name": "google-adk",
+      "url": "https://github.com/google/adk-python",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 21983,
+      "description": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
+      "archived": false
+    },
+    {
+      "name": "google-cloud-python",
+      "url": "https://github.com/googleapis/google-cloud-python",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 5412,
+      "description": "Google Cloud Client Libraries for Python",
+      "archived": false
+    },
+    {
+      "name": "gradio",
+      "url": "https://github.com/gradio-app/gradio",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 43857,
+      "description": "Build and share delightful machine learning apps, all in Python. \ud83c\udf1f Star to support our work!",
+      "archived": false
+    },
+    {
+      "name": "graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 133861,
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "archived": false
+    },
+    {
+      "name": "graphviz",
+      "url": "https://github.com/xflr6/graphviz",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 1816,
+      "description": "Simple Python interface for Graphviz",
+      "archived": false
+    },
+    {
+      "name": "great-expectations",
+      "url": "https://github.com/fivetran/great_expectations",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 11897,
+      "description": "Always know what to expect from your data.",
+      "archived": false
+    },
+    {
+      "name": "gTTS",
+      "url": "https://github.com/pndurette/gTTS",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 2638,
+      "description": "Python library and CLI tool to interface with Google Translate's text-to-speech API",
+      "archived": false
+    },
+    {
+      "name": "gunicorn",
+      "url": "https://github.com/benoitc/gunicorn",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 10708,
+      "description": "gunicorn 'Green Unicorn' is a WSGI HTTP Server for UNIX, fast clients and sleepy applications.",
+      "archived": false
+    },
+    {
+      "name": "gym",
+      "url": "https://github.com/openai/gym",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 37236,
+      "description": "A toolkit for developing and comparing reinforcement learning algorithms.",
+      "archived": true
+    },
+    {
+      "name": "gymnasium",
+      "url": "https://github.com/Farama-Foundation/Gymnasium",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 12717,
+      "description": "A standard API for single-agent reinforcement learning environments, with popular reference environments and related utilities (formerly Gym)",
+      "archived": false
+    },
+    {
+      "name": "hatch",
+      "url": "https://github.com/pypa/hatch",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 7244,
+      "description": "Modern, extensible Python project management",
+      "archived": false
+    },
+    {
+      "name": "hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 256519,
+      "description": "The agent that grows with you",
+      "archived": false
+    },
+    {
+      "name": "hishel",
+      "url": "https://github.com/karpetrosyan/hishel",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 416,
+      "description": " Elegant HTTP Caching for Python",
+      "archived": false
+    },
+    {
+      "name": "httpie",
+      "url": "https://github.com/httpie/cli",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 38670,
+      "description": "\ud83e\udd67 HTTPie CLI  \u2014 modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins & more.",
+      "archived": false
+    },
+    {
+      "name": "httpx",
+      "url": "https://github.com/encode/httpx",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 15734,
+      "description": "A next generation HTTP client for Python. \ud83e\udd8b",
+      "archived": false
+    },
+    {
+      "name": "httpx2",
+      "url": "https://github.com/pydantic/httpx2",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 1578,
+      "description": "A next generation HTTP client for Python. \ud83e\udd8b",
+      "archived": false
+    },
+    {
+      "name": "huey",
+      "url": "https://github.com/coleifer/huey",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 6055,
+      "description": "a little task queue for python",
+      "archived": false
+    },
+    {
+      "name": "hydra-core",
+      "url": "https://github.com/hydra-ecosystem/hydra",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 10715,
+      "description": "Hydra is a framework for elegantly configuring complex applications",
+      "archived": false
+    },
+    {
+      "name": "hypercorn",
+      "url": "https://github.com/pgjones/hypercorn",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 1620,
+      "description": "Hypercorn is an ASGI and WSGI Server based on Hyper libraries and inspired by Gunicorn.",
+      "archived": false
+    },
+    {
+      "name": "hypothesis",
+      "url": "https://github.com/HypothesisWorks/hypothesis",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 9108,
+      "description": "The property-based testing library for Python",
+      "archived": false
+    },
+    {
+      "name": "ibis-framework",
+      "url": "https://github.com/ibis-project/ibis",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 6679,
+      "description": "the portable Python dataframe library",
+      "archived": false
+    },
+    {
+      "name": "icecream",
+      "url": "https://github.com/gruns/icecream",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 10110,
+      "description": "\ud83c\udf66 Never use print() to debug again.",
+      "archived": false
+    },
+    {
+      "name": "impacket",
+      "url": "https://github.com/fortra/impacket",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 16194,
+      "description": "Impacket is a collection of Python classes for working with network protocols.",
+      "archived": false
+    },
+    {
+      "name": "implicit",
+      "url": "https://github.com/benfred/implicit",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 3831,
+      "description": "Fast Python Collaborative Filtering for Implicit Feedback Datasets",
+      "archived": false
+    },
+    {
+      "name": "import-linter",
+      "url": "https://github.com/seddonym/import-linter",
+      "language": "Python",
+      "license_spdx": "BSD-2-Clause",
+      "license_name": "BSD 2-Clause \"Simplified\" License",
+      "stars": 1233,
+      "description": "Lint your Python architecture.",
+      "archived": false
+    },
+    {
+      "name": "instructor",
+      "url": "https://github.com/567-labs/instructor",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 14056,
+      "description": "structured outputs for llms ",
+      "archived": false
+    },
+    {
+      "name": "invoke",
+      "url": "https://github.com/pyinvoke/invoke",
+      "language": "Python",
+      "license_spdx": "BSD-2-Clause",
+      "license_name": "BSD 2-Clause \"Simplified\" License",
+      "stars": 4780,
+      "description": "Pythonic task management & command execution.",
+      "archived": false
+    },
+    {
+      "name": "ipdb",
+      "url": "https://github.com/gotcha/ipdb",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 1976,
+      "description": "Integration of IPython pdb",
+      "archived": false
+    },
+    {
+      "name": "ipython",
+      "url": "https://github.com/ipython/ipython",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 16795,
+      "description": "Official repository for IPython itself. Other repos in the IPython organization contain things like the website, documentation builds, etc.",
+      "archived": false
+    },
+    {
+      "name": "iredis",
+      "url": "https://github.com/laixintao/iredis",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 2763,
+      "description": "Interactive Redis: A Terminal Client for Redis with AutoCompletion and Syntax Highlighting.",
+      "archived": false
+    },
+    {
+      "name": "isort",
+      "url": "https://github.com/PyCQA/isort",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 6963,
+      "description": "A Python utility / library to sort imports.",
+      "archived": false
+    },
+    {
+      "name": "itsdangerous",
+      "url": "https://github.com/pallets/itsdangerous",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 3141,
+      "description": "Safely pass trusted data to untrusted environments and back.",
+      "archived": false
+    },
+    {
+      "name": "jax",
+      "url": "https://github.com/jax-ml/jax",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 36489,
+      "description": "Composable transformations of Python+NumPy programs: differentiate, vectorize, JIT to GPU/TPU, and more",
+      "archived": false
+    },
+    {
+      "name": "jev-ultrafast",
+      "url": "https://github.com/browser-use/jev-ultrafast",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 23532,
+      "description": "Fastest and cheapest web agent",
+      "archived": false
+    },
+    {
+      "name": "jieba",
+      "url": "https://github.com/fxsjy/jieba",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 35213,
+      "description": "\u7ed3\u5df4\u4e2d\u6587\u5206\u8bcd",
+      "archived": false
+    },
+    {
+      "name": "jinja",
+      "url": "https://github.com/pallets/jinja",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 11804,
+      "description": "A very fast and expressive template engine.",
+      "archived": false
+    },
+    {
+      "name": "joblib",
+      "url": "https://github.com/joblib/joblib",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 4414,
+      "description": "Computing with Python functions.",
+      "archived": false
+    },
+    {
+      "name": "jsonschema",
+      "url": "https://github.com/python-jsonschema/jsonschema",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 4993,
+      "description": "An implementation of the JSON Schema specification for Python",
+      "archived": false
+    },
+    {
+      "name": "jumpstarter",
+      "url": "https://github.com/jumpstarter-dev/jumpstarter",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 228,
+      "description": "Hardware testing for the software world. Real or virtual, local or remote, human, automated or agentic.",
+      "archived": false
+    },
+    {
+      "name": "justhtml",
+      "url": "https://github.com/EmilStenstrom/justhtml",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 1160,
+      "description": "A pure Python HTML5 parser that just works. No C extensions to compile. No system dependencies to install. No complex API to learn.",
+      "archived": false
+    },
+    {
+      "name": "keras",
+      "url": "https://github.com/keras-team/keras",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 64379,
+      "description": "Deep Learning for humans",
+      "archived": false
+    },
+    {
+      "name": "Kivy",
+      "url": "https://github.com/kivy/kivy",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 19030,
+      "description": "Open source UI framework written in Python, running on Windows, Linux, macOS, Android and iOS",
+      "archived": false
+    },
+    {
+      "name": "kornia",
+      "url": "https://github.com/kornia/kornia",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 11443,
+      "description": "\ud83d\udc0d Geometric Computer Vision Library for Spatial AI",
+      "archived": false
+    },
+    {
+      "name": "langchain",
+      "url": "https://github.com/langchain-ai/langchain",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 148330,
+      "description": "The agent engineering platform.",
+      "archived": false
+    },
+    {
+      "name": "langgraph",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 43793,
+      "description": "Build resilient agents.",
+      "archived": false
+    },
+    {
+      "name": "librosa",
+      "url": "https://github.com/librosa/librosa",
+      "language": "Python",
+      "license_spdx": "ISC",
+      "license_name": "ISC License",
+      "stars": 8704,
+      "description": "Python library for audio and music analysis",
+      "archived": false
+    },
+    {
+      "name": "litecli",
+      "url": "https://github.com/dbcli/litecli",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 3317,
+      "description": "CLI for SQLite Databases with auto-completion and syntax highlighting",
+      "archived": false
+    },
+    {
+      "name": "litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 61917,
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "archived": false
+    },
+    {
+      "name": "litestar",
+      "url": "https://github.com/litestar-org/litestar",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 8527,
+      "description": "Light, flexible and extensible ASGI framework | Built to scale",
+      "archived": false
+    },
+    {
+      "name": "llama-index",
+      "url": "https://github.com/run-llama/llama_index",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 52640,
+      "description": "LlamaIndex is the document processing platform for AI",
+      "archived": false
+    },
+    {
+      "name": "locust",
+      "url": "https://github.com/locustio/locust",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 28235,
+      "description": "Write scalable load tests in plain Python \ud83d\ude97\ud83d\udca8",
+      "archived": false
+    },
+    {
+      "name": "logfire",
+      "url": "https://github.com/pydantic/logfire",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 4521,
+      "description": "AI observability platform for production LLM and agent systems.",
+      "archived": false
+    },
+    {
+      "name": "loguru",
+      "url": "https://github.com/Delgan/loguru",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 24153,
+      "description": "Python logging made (stupidly) simple",
+      "archived": false
+    },
+    {
+      "name": "lxml",
+      "url": "https://github.com/lxml/lxml",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 3067,
+      "description": "The lxml XML toolkit for Python",
+      "archived": false
+    },
+    {
+      "name": "mako",
+      "url": "https://github.com/sqlalchemy/mako",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 460,
+      "description": "Mako Templates for Python",
+      "archived": false
+    },
+    {
+      "name": "manim",
+      "url": "https://github.com/ManimCommunity/manim",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 41804,
+      "description": "A community-maintained Python framework for creating mathematical animations. ",
+      "archived": false
+    },
+    {
+      "name": "marimo",
+      "url": "https://github.com/marimo-team/marimo",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 23308,
+      "description": "A reactive notebook for Python \u2014 run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor.",
+      "archived": false
+    },
+    {
+      "name": "markdown",
+      "url": "https://github.com/Python-Markdown/markdown",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 4254,
+      "description": "A Python implementation of John Gruber\u2019s Markdown with Extension support.",
+      "archived": false
+    },
+    {
+      "name": "markdown-it-py",
+      "url": "https://github.com/executablebooks/markdown-it-py",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 1382,
+      "description": "Markdown parser, done right. 100% CommonMark support, extensions, syntax plugins & high speed. Now in Python!",
+      "archived": false
+    },
+    {
+      "name": "markdownify",
+      "url": "https://github.com/matthewwithanm/python-markdownify",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 2256,
+      "description": "Convert HTML to Markdown",
+      "archived": false
+    },
+    {
+      "name": "markitdown",
+      "url": "https://github.com/microsoft/markitdown",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 191819,
+      "description": "Python tool for converting files and office documents to Markdown.",
+      "archived": false
+    },
+    {
+      "name": "markupsafe",
+      "url": "https://github.com/pallets/markupsafe",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 699,
+      "description": "Safely add untrusted strings to HTML/XML markup.",
+      "archived": false
+    },
+    {
+      "name": "marshmallow",
+      "url": "https://github.com/marshmallow-code/marshmallow",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 7246,
+      "description": "A lightweight library for converting complex objects to and from simple Python datatypes.",
+      "archived": false
+    },
+    {
+      "name": "matplotlib",
+      "url": "https://github.com/matplotlib/matplotlib",
+      "language": "Python",
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 23385,
+      "description": "matplotlib: plotting with Python",
+      "archived": false
+    },
+    {
+      "name": "mcp",
+      "url": "https://github.com/modelcontextprotocol/python-sdk",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 24656,
+      "description": "The official Python SDK for Model Context Protocol servers and clients",
+      "archived": false
+    },
+    {
+      "name": "meilisearch",
+      "url": "https://github.com/meilisearch/meilisearch-python",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 606,
+      "description": "Python client for Meilisearch",
+      "archived": false
+    },
+    {
+      "name": "mem0",
+      "url": "https://github.com/mem0ai/mem0",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 67712,
+      "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
+      "archived": false
+    },
+    {
+      "name": "memray",
+      "url": "https://github.com/bloomberg/memray",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 15395,
+      "description": "Memray is a memory profiler for Python",
+      "archived": false
+    },
+    {
+      "name": "mesa",
+      "url": "https://github.com/mesa/mesa",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 3912,
+      "description": "Mesa is an open-source Python library for agent-based modeling, ideal for simulating complex systems and exploring emergent behaviors.",
+      "archived": false
+    },
+    {
+      "name": "mimesis",
+      "url": "https://github.com/lk-geimfari/mimesis",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 4852,
+      "description": "Mimesis is a Python library for generating fake but realistic data in multiple languages and locales.",
+      "archived": false
+    },
+    {
+      "name": "mistune",
+      "url": "https://github.com/lepture/mistune",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 3078,
+      "description": "A fast yet powerful Python Markdown parser with renderers and plugins, fully CommonMark compliant.",
+      "archived": false
+    },
+    {
+      "name": "mitmproxy",
+      "url": "https://github.com/mitmproxy/mitmproxy",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 46250,
+      "description": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
+      "archived": false
+    },
+    {
+      "name": "mkdocs-material",
+      "url": "https://github.com/squidfunk/mkdocs-material",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 27588,
+      "description": "Documentation that simply works",
+      "archived": false
+    },
+    {
+      "name": "mlx-lm",
+      "url": "https://github.com/ml-explore/mlx-lm",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 7454,
+      "description": "Run LLMs with MLX",
+      "archived": false
+    },
+    {
+      "name": "mongoengine",
+      "url": "https://github.com/MongoEngine/mongoengine",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 4348,
+      "description": "A Python Object-Document-Mapper for working with MongoDB",
+      "archived": false
+    },
+    {
+      "name": "more-itertools",
+      "url": "https://github.com/more-itertools/more-itertools",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 4104,
+      "description": "More routines for operating on iterables, beyond itertools",
+      "archived": false
+    },
+    {
+      "name": "moviepy",
+      "url": "https://github.com/Zulko/moviepy",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 15019,
+      "description": "Video editing with Python",
+      "archived": false
+    },
+    {
+      "name": "mpi4py",
+      "url": "https://github.com/mpi4py/mpi4py",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 931,
+      "description": "Python bindings for MPI",
+      "archived": false
+    },
+    {
+      "name": "msgpack",
+      "url": "https://github.com/msgpack/msgpack-python",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 2108,
+      "description": "MessagePack serializer implementation for Python msgpack.org[Python]",
+      "archived": false
+    },
+    {
+      "name": "msgspec",
+      "url": "https://github.com/msgspec/msgspec",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 4183,
+      "description": "A fast serialization and validation library, with builtin support for JSON, MessagePack, YAML, and TOML",
+      "archived": false
+    },
+    {
+      "name": "mssql-python",
+      "url": "https://github.com/microsoft/mssql-python",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 481,
+      "description": "Microsoft Python Driver for SQL Server",
+      "archived": false
+    },
+    {
+      "name": "mutagen",
+      "url": "https://github.com/quodlibet/mutagen",
+      "language": "Python",
+      "license_spdx": "GPL-2.0",
+      "license_name": "GNU General Public License v2.0",
+      "stars": 1977,
+      "description": "Python module for handling audio metadata",
+      "archived": false
+    },
+    {
+      "name": "mycli",
+      "url": "https://github.com/dbcli/mycli",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 11984,
+      "description": "Rich MySQL Terminal Client with AutoCompletion, Syntax Highlighting, and Dataframes",
+      "archived": false
+    },
+    {
+      "name": "mypy",
+      "url": "https://github.com/python/mypy",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 20701,
+      "description": "Optional static typing for Python",
+      "archived": false
+    },
+    {
+      "name": "mysqlclient",
+      "url": "https://github.com/PyMySQL/mysqlclient",
+      "language": "Python",
+      "license_spdx": "GPL-2.0",
+      "license_name": "GNU General Public License v2.0",
+      "stars": 2538,
+      "description": "MySQL/MariaDB connector for Python",
+      "archived": false
+    },
+    {
+      "name": "MySQLdb1",
+      "url": "https://github.com/farcepest/MySQLdb1",
+      "language": "Python",
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 664,
+      "description": "MySQL database connector for Python (legacy version)",
+      "archived": false
+    },
+    {
+      "name": "napalm",
+      "url": "https://github.com/napalm-automation/napalm",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 2517,
+      "description": "Network Automation and Programmability Abstraction Layer with Multivendor support",
+      "archived": false
+    },
+    {
+      "name": "netmiko",
+      "url": "https://github.com/ktbyers/netmiko",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 4312,
+      "description": "Multi-vendor library to simplify Paramiko SSH connections to network devices",
+      "archived": false
+    },
+    {
+      "name": "networkx",
+      "url": "https://github.com/networkx/networkx",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 17358,
+      "description": "Network Analysis in Python",
+      "archived": false
+    },
+    {
+      "name": "nicegui",
+      "url": "https://github.com/zauberzeug/nicegui",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 16310,
+      "description": "Create web-based user interfaces with Python. The nice way.",
+      "archived": false
+    },
+    {
+      "name": "nikola",
+      "url": "https://github.com/getnikola/nikola",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 2750,
+      "description": "A static website and blog generator",
+      "archived": false
+    },
+    {
+      "name": "nltk",
+      "url": "https://github.com/nltk/nltk",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 14757,
+      "description": "NLTK Source",
+      "archived": false
+    },
+    {
+      "name": "nox",
+      "url": "https://github.com/wntrblm/nox",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 1560,
+      "description": "Flexible test automation for Python",
+      "archived": false
+    },
+    {
+      "name": "Nuitka",
+      "url": "https://github.com/Nuitka/Nuitka",
+      "language": "Python",
+      "license_spdx": "AGPL-3.0",
+      "license_name": "GNU Affero General Public License v3.0",
+      "stars": 15202,
+      "description": "Nuitka is a Python compiler written in Python.  It's fully compatible with Python 2.6, 2.7, 3.4-3.14. You feed it your Python app, it does a lot of clever things, and spits out an executable or extension module. ",
+      "archived": false
+    },
+    {
+      "name": "numba",
+      "url": "https://github.com/numba/numba",
+      "language": "Python",
+      "license_spdx": "BSD-2-Clause",
+      "license_name": "BSD 2-Clause \"Simplified\" License",
+      "stars": 11185,
+      "description": "NumPy aware dynamic Python compiler using LLVM",
+      "archived": false
+    },
+    {
+      "name": "numpy",
+      "url": "https://github.com/numpy/numpy",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 33110,
+      "description": "The fundamental package for scientific computing with Python.",
+      "archived": false
+    },
+    {
+      "name": "oauthlib",
+      "url": "https://github.com/oauthlib/oauthlib",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 2988,
+      "description": "A generic, spec-compliant, thorough implementation of the OAuth request-signing logic",
+      "archived": false
+    },
+    {
+      "name": "obspy",
+      "url": "https://github.com/obspy/obspy",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 1340,
+      "description": "ObsPy: A Python Toolbox for seismology/seismological observatories.",
+      "archived": false
+    },
+    {
+      "name": "odoo",
+      "url": "https://github.com/odoo/odoo",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 55287,
+      "description": "Odoo. Open Source Apps To Grow Your Business.",
+      "archived": false
+    },
+    {
+      "name": "openai-agents",
+      "url": "https://github.com/openai/openai-agents-python",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 30246,
+      "description": "A lightweight, powerful framework for multi-agent workflows",
+      "archived": false
+    },
+    {
+      "name": "openai-whisper",
+      "url": "https://github.com/openai/whisper",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 111142,
+      "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "archived": false
+    },
+    {
+      "name": "openbb",
+      "url": "https://github.com/openbq-org/OpenBB",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 74595,
+      "description": "Open Data Platform for analysts, quants and AI agents.",
+      "archived": false
+    },
+    {
+      "name": "opencv-python",
+      "url": "https://github.com/opencv/opencv-python",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 5431,
+      "description": "Automated CI toolchain to produce precompiled opencv-python, opencv-python-headless, opencv-contrib-python and opencv-contrib-python-headless packages.",
+      "archived": false
+    },
+    {
+      "name": "opensearch-py",
+      "url": "https://github.com/opensearch-project/opensearch-py",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 473,
+      "description": "Python Client for OpenSearch",
+      "archived": false
+    },
+    {
+      "name": "openviking",
+      "url": "https://github.com/volcengine/OpenViking",
+      "language": "Python",
+      "license_spdx": "AGPL-3.0",
+      "license_name": "GNU Affero General Public License v3.0",
+      "stars": 40685,
+      "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
+      "archived": false
+    },
+    {
+      "name": "oracledb",
+      "url": "https://github.com/oracle/python-oracledb",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 455,
+      "description": "Python driver for Oracle Database conforming to the Python DB API 2.0 specification with many advanced features. Fast, small, portable. Enterprise ready.",
+      "archived": false
+    },
+    {
+      "name": "orjson",
+      "url": "https://github.com/ijl/orjson",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 8276,
+      "description": "Fast, correct Python JSON library supporting dataclasses, datetimes, and numpy",
+      "archived": false
+    },
+    {
+      "name": "paddleocr",
+      "url": "https://github.com/PaddlePaddle/PaddleOCR",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 91577,
+      "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
+      "archived": false
+    },
+    {
+      "name": "paho-mqtt",
+      "url": "https://github.com/eclipse-paho/paho.mqtt.python",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 2430,
+      "description": "paho.mqtt.python",
+      "archived": false
+    },
+    {
+      "name": "pandas",
+      "url": "https://github.com/pandas-dev/pandas",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 50257,
+      "description": "Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more",
+      "archived": false
+    },
+    {
+      "name": "pandera",
+      "url": "https://github.com/unionai-oss/pandera",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 4492,
+      "description": "A light-weight, flexible, and expressive statistical data testing library",
+      "archived": false
+    },
+    {
+      "name": "pangu.py",
+      "url": "https://github.com/vinta/pangu.py",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 281,
+      "description": "Opinionated paranoid text spacing in Python",
+      "archived": false
+    },
+    {
+      "name": "paramiko",
+      "url": "https://github.com/paramiko/paramiko",
+      "language": "Python",
+      "license_spdx": "LGPL-2.1",
+      "license_name": "GNU Lesser General Public License v2.1",
+      "stars": 9882,
+      "description": "The leading native Python SSHv2 protocol library.",
+      "archived": false
+    },
+    {
+      "name": "parsy",
+      "url": "https://github.com/python-parsy/parsy",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 454,
+      "description": "Easy and elegant parser combinators for Python. With awesome docs.",
+      "archived": false
+    },
+    {
+      "name": "pdfminer.six",
+      "url": "https://github.com/pdfminer/pdfminer.six",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 7045,
+      "description": "Community maintained fork of pdfminer - we fathom PDF",
+      "archived": false
+    },
+    {
+      "name": "pdoc",
+      "url": "https://github.com/mitmproxy/pdoc",
+      "language": "Python",
+      "license_spdx": "MIT-0",
+      "license_name": "MIT No Attribution",
+      "stars": 2519,
+      "description": "API Documentation for Python Projects",
+      "archived": false
+    },
+    {
+      "name": "peewee",
+      "url": "https://github.com/coleifer/peewee",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 11996,
+      "description": "a small, expressive orm -- supports postgresql, mysql, sqlite, now with asyncio",
+      "archived": false
+    },
+    {
+      "name": "peft",
+      "url": "https://github.com/huggingface/peft",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 21844,
+      "description": "\ud83e\udd17 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning.",
+      "archived": false
+    },
+    {
+      "name": "pelican",
+      "url": "https://github.com/getpelican/pelican",
+      "language": "Python",
+      "license_spdx": "AGPL-3.0",
+      "license_name": "GNU Affero General Public License v3.0",
+      "stars": 13361,
+      "description": "Static site generator that supports Markdown and reST syntax. Powered by Python.",
+      "archived": false
+    },
+    {
+      "name": "pendulum",
+      "url": "https://github.com/python-pendulum/pendulum",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 6677,
+      "description": "Python datetimes made easy",
+      "archived": false
+    },
+    {
+      "name": "pennylane",
+      "url": "https://github.com/PennyLaneAI/pennylane",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 3508,
+      "description": "PennyLane is an open-source quantum software platform for quantum computing, quantum machine learning, and quantum chemistry. Create meaningful quantum algorithms, from inspiration to implementation.",
+      "archived": false
+    },
+    {
+      "name": "pex",
+      "url": "https://github.com/pex-tool/pex",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 4230,
+      "description": "A tool for generating .pex (Python EXecutable) files, lock files and venvs.",
+      "archived": false
+    },
+    {
+      "name": "pgcli",
+      "url": "https://github.com/dbcli/pgcli",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 13422,
+      "description": "Postgres CLI with autocompletion and syntax highlighting",
+      "archived": false
+    },
+    {
+      "name": "pgmpy",
+      "url": "https://github.com/pgmpy/pgmpy",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 3363,
+      "description": "Python Toolkit for Causal and Probabilistic Reasoning",
+      "archived": false
+    },
+    {
+      "name": "phonenumbers",
+      "url": "https://github.com/daviddrysdale/python-phonenumbers",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 3774,
+      "description": "Python port of Google's libphonenumber",
+      "archived": false
+    },
+    {
+      "name": "pika",
+      "url": "https://github.com/pika/pika",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 3888,
+      "description": "Pure Python RabbitMQ/AMQP 0-9-1 client library",
+      "archived": false
+    },
+    {
+      "name": "pillow",
+      "url": "https://github.com/python-pillow/Pillow",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 13919,
+      "description": "Python Imaging Library (fork)",
+      "archived": false
+    },
+    {
+      "name": "pint",
+      "url": "https://github.com/hgrecco/pint",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 2816,
+      "description": "Operate and manipulate physical quantities in Python",
+      "archived": false
+    },
+    {
+      "name": "pip",
+      "url": "https://github.com/pypa/pip",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 10298,
+      "description": "The Python package installer",
+      "archived": false
+    },
+    {
+      "name": "pip-audit",
+      "url": "https://github.com/pypa/pip-audit",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 1381,
+      "description": "Audits Python environments, requirements files and dependency trees for known security vulnerabilities, and can automatically fix them",
+      "archived": false
+    },
+    {
+      "name": "pipx",
+      "url": "https://github.com/pypa/pipx",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 12983,
+      "description": "Install and Run Python Applications in Isolated Environments",
+      "archived": false
+    },
+    {
+      "name": "playwright-python",
+      "url": "https://github.com/microsoft/playwright-python",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 15061,
+      "description": "Python version of the Playwright testing and automation library.",
+      "archived": false
+    },
+    {
+      "name": "plotly",
+      "url": "https://github.com/plotly/plotly.py",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 18854,
+      "description": "The interactive graphing library for Python :sparkles:",
+      "archived": false
+    },
+    {
+      "name": "poethepoet",
+      "url": "https://github.com/nat-n/poethepoet",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 2093,
+      "description": "A task runner that works well with poetry or uv.",
+      "archived": false
+    },
+    {
+      "name": "poetry",
+      "url": "https://github.com/python-poetry/poetry",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 34314,
+      "description": "Python packaging and dependency management made easy",
+      "archived": false
+    },
+    {
+      "name": "poetry-core",
+      "url": "https://github.com/python-poetry/poetry-core",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 481,
+      "description": "Poetry PEP 517 Build Backend & Core Utilities",
+      "archived": false
+    },
+    {
+      "name": "polyfactory",
+      "url": "https://github.com/litestar-org/polyfactory",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 1517,
+      "description": "Simple and powerful factories for mock data generation",
+      "archived": false
+    },
+    {
+      "name": "pre-commit",
+      "url": "https://github.com/pre-commit/pre-commit",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 15655,
+      "description": "A framework for managing and maintaining multi-language pre-commit hooks.",
+      "archived": false
+    },
+    {
+      "name": "prefect",
+      "url": "https://github.com/PrefectHQ/prefect",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 24068,
+      "description": "Prefect is a workflow orchestration framework for building resilient data pipelines in Python.",
+      "archived": false
+    },
+    {
+      "name": "prophet",
+      "url": "https://github.com/facebook/prophet",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 20452,
+      "description": "Tool for producing high quality forecasts for time series data that has multiple seasonality with linear or non-linear growth.",
+      "archived": false
+    },
+    {
+      "name": "prospector",
+      "url": "https://github.com/prospector-dev/prospector",
+      "language": "Python",
+      "license_spdx": "GPL-2.0",
+      "license_name": "GNU General Public License v2.0",
+      "stars": 2083,
+      "description": "Inspects Python source files and provides information about type and location of classes, methods etc",
+      "archived": false
+    },
+    {
+      "name": "psutil",
+      "url": "https://github.com/giampaolo/psutil",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 11309,
+      "description": "Cross-platform lib for process and system monitoring in Python",
+      "archived": false
+    },
+    {
+      "name": "psycopg",
+      "url": "https://github.com/psycopg/psycopg",
+      "language": "Python",
+      "license_spdx": "LGPL-3.0",
+      "license_name": "GNU Lesser General Public License v3.0",
+      "stars": 2511,
+      "description": "New generation PostgreSQL database adapter for the Python programming language ",
+      "archived": false
+    },
+    {
+      "name": "ptpython",
+      "url": "https://github.com/prompt-toolkit/ptpython",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 5456,
+      "description": "A better Python REPL",
+      "archived": false
+    },
+    {
+      "name": "pudb",
+      "url": "https://github.com/inducer/pudb",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 3249,
+      "description": "Full-screen console debugger for Python",
+      "archived": false
+    },
+    {
+      "name": "pwntools",
+      "url": "https://github.com/Gallopsled/pwntools",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 13789,
+      "description": "CTF framework and exploit development library",
+      "archived": false
+    },
+    {
+      "name": "pyarmor",
+      "url": "https://github.com/dashingsoft/pyarmor",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 5216,
+      "description": "A tool used to obfuscate python scripts, bind obfuscated scripts to fixed machine or expire obfuscated scripts.",
+      "archived": false
+    },
+    {
+      "name": "pydantic",
+      "url": "https://github.com/pydantic/pydantic",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 29160,
+      "description": "Data validation using Python type hints",
+      "archived": false
+    },
+    {
+      "name": "pydantic-ai",
+      "url": "https://github.com/pydantic/pydantic-ai",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 20823,
+      "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
+      "archived": false
+    },
+    {
+      "name": "pydantic-settings",
+      "url": "https://github.com/pydantic/pydantic-settings",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 1488,
+      "description": "Settings management using pydantic",
+      "archived": false
+    },
+    {
+      "name": "pydub",
+      "url": "https://github.com/jiaaro/pydub",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 9802,
+      "description": "Manipulate audio with a simple and easy high level interface",
+      "archived": false
+    },
+    {
+      "name": "pyelftools",
+      "url": "https://github.com/eliben/pyelftools",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 2289,
+      "description": "Parsing ELF and DWARF in Python",
+      "archived": false
+    },
+    {
+      "name": "pyfiglet",
+      "url": "https://github.com/pwaller/pyfiglet",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 1594,
+      "description": "An implementation of figlet written in Python",
+      "archived": false
+    },
+    {
+      "name": "pyglet",
+      "url": "https://github.com/pyglet/pyglet",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 2224,
+      "description": "pyglet is a cross-platform windowing and multimedia library for Python, for developing games and other visually rich applications.",
+      "archived": false
+    },
+    {
+      "name": "pygments",
+      "url": "https://github.com/pygments/pygments",
+      "language": "Python",
+      "license_spdx": "BSD-2-Clause",
+      "license_name": "BSD 2-Clause \"Simplified\" License",
+      "stars": 2216,
+      "description": "Pygments is a generic syntax highlighter written in Python",
+      "archived": false
+    },
+    {
+      "name": "PyGObject",
+      "url": "https://github.com/GNOME/pygobject",
+      "language": "Python",
+      "license_spdx": "LGPL-2.1",
+      "license_name": "GNU Lesser General Public License v2.1",
+      "stars": 160,
+      "description": "Read-only mirror of https://gitlab.gnome.org/GNOME/pygobject",
+      "archived": false
+    },
+    {
+      "name": "pyinfra",
+      "url": "https://github.com/pyinfra-dev/pyinfra",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 6046,
+      "description": "\ud83d\udd27 pyinfra turns Python code into shell commands and runs them on your servers. Execute ad-hoc commands and write declarative operations. Target SSH servers, local machine and Docker containers. Fast and scales from one server to thousands.",
+      "archived": false
+    },
+    {
+      "name": "pyinstaller",
+      "url": "https://github.com/pyinstaller/pyinstaller",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 13130,
+      "description": "Freeze (package) Python programs into stand-alone executables",
+      "archived": false
+    },
+    {
+      "name": "pyinstrument",
+      "url": "https://github.com/joerick/pyinstrument",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 8022,
+      "description": "\ud83d\udeb4\u00a0Call stack profiler for Python. Shows you why your code is slow!",
+      "archived": false
+    },
+    {
+      "name": "pyjwt",
+      "url": "https://github.com/jpadilla/pyjwt",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 5719,
+      "description": "JSON Web Token implementation in Python",
+      "archived": false
+    },
+    {
+      "name": "pylint",
+      "url": "https://github.com/pylint-dev/pylint",
+      "language": "Python",
+      "license_spdx": "GPL-2.0",
+      "license_name": "GNU General Public License v2.0",
+      "stars": 5740,
+      "description": "It's not just a linter that annoys you!",
+      "archived": false
+    },
+    {
+      "name": "pymc",
+      "url": "https://github.com/pymc-devs/pymc",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 9823,
+      "description": "Bayesian Modeling and Probabilistic Programming in Python",
+      "archived": false
+    },
+    {
+      "name": "pymongo",
+      "url": "https://github.com/mongodb/mongo-python-driver",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 4361,
+      "description": "PyMongo - the Official MongoDB Python driver",
+      "archived": false
+    },
+    {
+      "name": "pymupdf",
+      "url": "https://github.com/pymupdf/PyMuPDF",
+      "language": "Python",
+      "license_spdx": "AGPL-3.0",
+      "license_name": "GNU Affero General Public License v3.0",
+      "stars": 10977,
+      "description": "PyMuPDF is a high performance Python library for data extraction, analysis, conversion & manipulation of PDF (and other) documents.",
+      "archived": false
+    },
+    {
+      "name": "pymysql",
+      "url": "https://github.com/PyMySQL/PyMySQL",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 7856,
+      "description": "MySQL client library for Python",
+      "archived": false
+    },
+    {
+      "name": "pynamodb",
+      "url": "https://github.com/pynamodb/PynamoDB",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 2647,
+      "description": "A pythonic interface to Amazon's DynamoDB",
+      "archived": false
+    },
+    {
+      "name": "pynput",
+      "url": "https://github.com/moses-palmer/pynput",
+      "language": "Python",
+      "license_spdx": "LGPL-3.0",
+      "license_name": "GNU Lesser General Public License v3.0",
+      "stars": 2177,
+      "description": "Sends virtual input commands",
+      "archived": false
+    },
+    {
+      "name": "pyodide",
+      "url": "https://github.com/pyodide/pyodide",
+      "language": "Python",
+      "license_spdx": "MPL-2.0",
+      "license_name": "Mozilla Public License 2.0",
+      "stars": 14903,
+      "description": "Pyodide is a Python distribution for the browser and Node.js based on WebAssembly",
+      "archived": false
+    },
+    {
+      "name": "pyparsing",
+      "url": "https://github.com/pyparsing/pyparsing",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 2497,
+      "description": "Python library for creating PEG parsers",
+      "archived": false
+    },
+    {
+      "name": "pypdf",
+      "url": "https://github.com/py-pdf/pypdf",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 10269,
+      "description": "A pure-python PDF library capable of splitting, merging, cropping, and transforming the pages of PDF files",
+      "archived": false
+    },
+    {
+      "name": "pypinyin",
+      "url": "https://github.com/mozillazg/python-pinyin",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 5379,
+      "description": "\u6c49\u5b57\u8f6c\u62fc\u97f3(pypinyin)",
+      "archived": false
+    },
+    {
+      "name": "pypiserver",
+      "url": "https://github.com/pypiserver/pypiserver",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 2072,
+      "description": "Minimal PyPI server for uploading & downloading packages with pip/easy_install",
+      "archived": false
+    },
+    {
+      "name": "pypy",
+      "url": "https://github.com/pypy/pypy",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 1817,
+      "description": "PyPy is a very fast and compliant implementation of the Python language.",
+      "archived": false
+    },
+    {
+      "name": "pyramid",
+      "url": "https://github.com/Pylons/pyramid",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 4103,
+      "description": "Pyramid - A Python web framework",
+      "archived": false
+    },
+    {
+      "name": "pyright",
+      "url": "https://github.com/microsoft/pyright",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 15700,
+      "description": "Static Type Checker for Python",
+      "archived": false
+    },
+    {
+      "name": "pyserial",
+      "url": "https://github.com/pyserial/pyserial",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 3588,
+      "description": "Python serial port access library",
+      "archived": false
+    },
+    {
+      "name": "pytesseract",
+      "url": "https://github.com/madmaze/pytesseract",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 6395,
+      "description": "A Python wrapper for Google Tesseract",
+      "archived": false
+    },
+    {
+      "name": "pytest",
+      "url": "https://github.com/pytest-dev/pytest",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 14637,
+      "description": "The pytest framework makes it easy to write small tests, yet scales to support complex functional testing",
+      "archived": false
+    },
+    {
+      "name": "python-barcode",
+      "url": "https://github.com/WhyNotHugo/python-barcode",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 658,
+      "description": "\u3299\ufe0f Create standard barcodes with Python. No external dependencies. 100% Organic Python.",
+      "archived": false
+    },
+    {
+      "name": "python-box",
+      "url": "https://github.com/cdgriffith/Box",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 2840,
+      "description": "Python dictionaries with advanced dot notation access",
+      "archived": false
+    },
+    {
+      "name": "python-dateutil",
+      "url": "https://github.com/dateutil/dateutil",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 2641,
+      "description": "Useful extensions to the standard Python datetime features",
+      "archived": false
+    },
+    {
+      "name": "python-docx",
+      "url": "https://github.com/python-openxml/python-docx",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 5750,
+      "description": "Create and modify Word documents with Python",
+      "archived": false
+    },
+    {
+      "name": "python-dotenv",
+      "url": "https://github.com/theskumar/python-dotenv",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 8900,
+      "description": "Reads key-value pairs from a .env file and can set them as environment variables. It helps in developing applications following the 12-factor principles.",
+      "archived": false
+    },
+    {
+      "name": "python-magic",
+      "url": "https://github.com/ahupp/python-magic",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 2923,
+      "description": "A python wrapper for libmagic",
+      "archived": false
+    },
+    {
+      "name": "python-patterns",
+      "url": "https://github.com/faif/python-patterns",
+      "language": "Python",
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 43064,
+      "description": "A collection of design patterns/idioms in Python",
+      "archived": false
+    },
+    {
+      "name": "python-pptx",
+      "url": "https://github.com/scanny/python-pptx",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 3563,
+      "description": "Create Open XML PowerPoint documents in Python",
+      "archived": false
+    },
+    {
+      "name": "python-prompt-toolkit",
+      "url": "https://github.com/prompt-toolkit/python-prompt-toolkit",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 10601,
+      "description": "Library for building powerful interactive command line applications in Python",
+      "archived": false
+    },
+    {
+      "name": "python-slugify",
+      "url": "https://github.com/un33k/python-slugify",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 1627,
+      "description": "Returns unicode slugs",
+      "archived": false
+    },
+    {
+      "name": "python-statemachine",
+      "url": "https://github.com/fgmacedo/python-statemachine",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 1327,
+      "description": "Expressive statecharts and FSMs for modern Python.",
+      "archived": false
+    },
+    {
+      "name": "pytorch",
+      "url": "https://github.com/pytorch/pytorch",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 105015,
+      "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+      "archived": false
+    },
+    {
+      "name": "pytorch-lightning",
+      "url": "https://github.com/Lightning-AI/pytorch-lightning",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 31426,
+      "description": "Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code changes.",
+      "archived": false
+    },
+    {
+      "name": "pyvips",
+      "url": "https://github.com/libvips/pyvips",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 815,
+      "description": "python binding for libvips using cffi",
+      "archived": false
+    },
+    {
+      "name": "pywebview",
+      "url": "https://github.com/r0x0r/pywebview",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 6125,
+      "description": "Build GUI for your Python program with JavaScript, HTML, and CSS",
+      "archived": false
+    },
+    {
+      "name": "pyyaml",
+      "url": "https://github.com/yaml/pyyaml",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 2958,
+      "description": "Canonical source repository for PyYAML",
+      "archived": false
+    },
+    {
+      "name": "qiskit",
+      "url": "https://github.com/Qiskit/qiskit",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 7922,
+      "description": "Qiskit is an open-source SDK for working with quantum computers at the level of extended quantum circuits, operators, and primitives.",
+      "archived": false
+    },
+    {
+      "name": "qrcode",
+      "url": "https://github.com/lincolnloop/python-qrcode",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 4952,
+      "description": "Python QR Code image generator",
+      "archived": false
+    },
+    {
+      "name": "qutip",
+      "url": "https://github.com/qutip/qutip",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 2090,
+      "description": "QuTiP: Quantum Toolbox in Python",
+      "archived": false
+    },
+    {
+      "name": "rapidfuzz",
+      "url": "https://github.com/rapidfuzz/RapidFuzz",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 4176,
+      "description": "Rapid fuzzy string matching in Python using various string metrics",
+      "archived": false
+    },
+    {
+      "name": "ray",
+      "url": "https://github.com/ray-project/ray",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 44110,
+      "description": "Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads.",
+      "archived": false
+    },
+    {
+      "name": "redis",
+      "url": "https://github.com/redis/redis-py",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 13652,
+      "description": "Redis Python client",
+      "archived": false
+    },
+    {
+      "name": "reflex",
+      "url": "https://github.com/reflex-dev/reflex",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 28974,
+      "description": "\ud83d\udd78\ufe0f Web apps in pure Python \ud83d\udc0d",
+      "archived": false
+    },
+    {
+      "name": "rembg",
+      "url": "https://github.com/danielgatis/rembg",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 25168,
+      "description": "Rembg is a tool to remove images background",
+      "archived": false
+    },
+    {
+      "name": "requests",
+      "url": "https://github.com/psf/requests",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 54631,
+      "description": "A simple, yet elegant, HTTP library.",
+      "archived": false
+    },
+    {
+      "name": "responses",
+      "url": "https://github.com/getsentry/responses",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 4342,
+      "description": "A utility for mocking out the Python Requests library.",
+      "archived": false
+    },
+    {
+      "name": "respx",
+      "url": "https://github.com/lundberg/respx",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 841,
+      "description": "Mock HTTPX with awesome request patterns and response side effects \ud83e\udd8b",
+      "archived": false
+    },
+    {
+      "name": "returns",
+      "url": "https://github.com/dry-python/returns",
+      "language": "Python",
+      "license_spdx": "BSD-2-Clause",
+      "license_name": "BSD 2-Clause \"Simplified\" License",
+      "stars": 4382,
+      "description": "Make your functions return something meaningful, typed, and safe!",
+      "archived": false
+    },
+    {
+      "name": "rich",
+      "url": "https://github.com/Textualize/rich",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 57617,
+      "description": "Rich is a Python library for rich text and beautiful formatting in the terminal.",
+      "archived": false
+    },
+    {
+      "name": "robotframework",
+      "url": "https://github.com/robotframework/robotframework",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 11960,
+      "description": "Generic automation framework for acceptance testing and RPA",
+      "archived": false
+    },
+    {
+      "name": "rope",
+      "url": "https://github.com/python-rope/rope",
+      "language": "Python",
+      "license_spdx": "LGPL-3.0",
+      "license_name": "GNU Lesser General Public License v3.0",
+      "stars": 2245,
+      "description": "a python refactoring library",
+      "archived": false
+    },
+    {
+      "name": "rq",
+      "url": "https://github.com/rq/rq",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 10698,
+      "description": "Simple job queues for Python",
+      "archived": false
+    },
+    {
+      "name": "salt",
+      "url": "https://github.com/saltstack/salt",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 15722,
+      "description": "Software to automate the management and configuration of infrastructure and applications at scale.",
+      "archived": false
+    },
+    {
+      "name": "scalene",
+      "url": "https://github.com/plasma-umass/scalene",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 13532,
+      "description": "Scalene: a high-performance, high-precision CPU, GPU, and memory profiler for Python with AI-powered optimization proposals",
+      "archived": false
+    },
+    {
+      "name": "scapy",
+      "url": "https://github.com/secdev/scapy",
+      "language": "Python",
+      "license_spdx": "GPL-2.0",
+      "license_name": "GNU General Public License v2.0",
+      "stars": 12649,
+      "description": "Scapy: the Python-based interactive packet manipulation program & library.",
+      "archived": false
+    },
+    {
+      "name": "schedule",
+      "url": "https://github.com/dbader/schedule",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 12268,
+      "description": "Python job scheduling for humans.",
+      "archived": false
+    },
+    {
+      "name": "schemathesis",
+      "url": "https://github.com/schemathesis/schemathesis",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 3695,
+      "description": "Catch API bugs before your users do",
+      "archived": false
+    },
+    {
+      "name": "scientific-agent-skills",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 54192,
+      "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
+      "archived": false
+    },
+    {
+      "name": "scikit-image",
+      "url": "https://github.com/scikit-image/scikit-image",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 6626,
+      "description": "Image processing in Python",
+      "archived": false
+    },
+    {
+      "name": "scikit-learn",
+      "url": "https://github.com/scikit-learn/scikit-learn",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 67883,
+      "description": "scikit-learn: machine learning in Python",
+      "archived": false
+    },
+    {
+      "name": "scikit-surprise",
+      "url": "https://github.com/NicolasHug/Surprise",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 6821,
+      "description": "A Python scikit for building and analyzing recommender systems",
+      "archived": false
+    },
+    {
+      "name": "scipy",
+      "url": "https://github.com/scipy/scipy",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 15145,
+      "description": "SciPy library main repository",
+      "archived": false
+    },
+    {
+      "name": "scons",
+      "url": "https://github.com/SCons/scons",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 2436,
+      "description": "SCons - a software construction tool",
+      "archived": false
+    },
+    {
+      "name": "scrapy",
+      "url": "https://github.com/scrapy/scrapy",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 64980,
+      "description": "Scrapy, a fast high-level web crawling & scraping framework for Python.",
+      "archived": false
+    },
+    {
+      "name": "seaborn",
+      "url": "https://github.com/mwaskom/seaborn",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 14085,
+      "description": "Statistical data visualization in Python",
+      "archived": false
+    },
+    {
+      "name": "secure",
+      "url": "https://github.com/TypeError/secure",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 1073,
+      "description": "Modern Python library for HTTP security headers with safe defaults, configurable presets, and first-class ASGI/WSGI middleware (FastAPI, Django, Flask, Shiny, and more).",
+      "archived": false
+    },
+    {
+      "name": "seleniumbase",
+      "url": "https://github.com/seleniumbase/SeleniumBase",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 13132,
+      "description": "\ud83d\udcca Python APIs for Web Automation, E2E Testing, and Data Scraping. CDP Mode bypasses bot-detection and handles CAPTCHAs. Includes a Stealth mode for Playwright.",
+      "archived": false
+    },
+    {
+      "name": "semantica",
+      "url": "https://github.com/semantica-agi/semantica",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 14206,
+      "description": "Graph-Native Infrastructure for Context and Accountable AI Systems",
+      "archived": false
+    },
+    {
+      "name": "sentence-transformers",
+      "url": "https://github.com/huggingface/sentence-transformers",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 19214,
+      "description": "State-of-the-Art Embeddings, Retrieval, and Reranking",
+      "archived": false
+    },
+    {
+      "name": "sentry-sdk",
+      "url": "https://github.com/getsentry/sentry-python",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 2217,
+      "description": "The official Python SDK for Sentry.io",
+      "archived": false
+    },
+    {
+      "name": "sentry-skills",
+      "url": "https://github.com/getsentry/skills",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 1084,
+      "description": "Agent Skills used by the Sentry team for development.",
+      "archived": false
+    },
+    {
+      "name": "setuptools",
+      "url": "https://github.com/pypa/setuptools",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 2870,
+      "description": "Official project repository for the Setuptools build system",
+      "archived": false
+    },
+    {
+      "name": "sglang",
+      "url": "https://github.com/sgl-project/sglang",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 37674,
+      "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
+      "archived": false
+    },
+    {
+      "name": "sh",
+      "url": "https://github.com/amoffat/sh",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 7245,
+      "description": "Python process launching",
+      "archived": false
+    },
+    {
+      "name": "shapely",
+      "url": "https://github.com/shapely/shapely",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 4533,
+      "description": "Manipulation and analysis of geometric objects",
+      "archived": false
+    },
+    {
+      "name": "sherlock-project",
+      "url": "https://github.com/sherlock-project/sherlock",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 94795,
+      "description": "Hunt down social media accounts by username across social networks",
+      "archived": false
+    },
+    {
+      "name": "shortuuid",
+      "url": "https://github.com/skorokithakis/shortuuid",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 2198,
+      "description": "A generator library for concise, unambiguous and URL-safe UUIDs.",
+      "archived": false
+    },
+    {
+      "name": "sktime",
+      "url": "https://github.com/sktime/sktime",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 10074,
+      "description": "A unified framework for machine learning with time series",
+      "archived": false
+    },
+    {
+      "name": "sortedcontainers",
+      "url": "https://github.com/grantjenks/python-sortedcontainers",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 3984,
+      "description": "Python Sorted Container Types: Sorted List, Sorted Dict, and Sorted Set",
+      "archived": false
+    },
+    {
+      "name": "soundfile",
+      "url": "https://github.com/bastibe/python-soundfile",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 868,
+      "description": "SoundFile is an audio library based on libsndfile, CFFI, and NumPy",
+      "archived": false
+    },
+    {
+      "name": "spacy",
+      "url": "https://github.com/explosion/spaCy",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 33987,
+      "description": "\ud83d\udcab Industrial-strength Natural Language Processing (NLP) in Python",
+      "archived": false
+    },
+    {
+      "name": "sphinx",
+      "url": "https://github.com/sphinx-doc/sphinx",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 8077,
+      "description": "The Sphinx documentation generator",
+      "archived": false
+    },
+    {
+      "name": "sqladmin",
+      "url": "https://github.com/smithyhq/sqladmin",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 2846,
+      "description": "SQLAlchemy Admin for FastAPI and Starlette",
+      "archived": false
+    },
+    {
+      "name": "sqlalchemy",
+      "url": "https://github.com/sqlalchemy/sqlalchemy",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 12262,
+      "description": "The Database Toolkit for Python",
+      "archived": false
+    },
+    {
+      "name": "sqlite-utils",
+      "url": "https://github.com/simonw/sqlite-utils",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 2180,
+      "description": "Python CLI utility and library for manipulating SQLite databases",
+      "archived": false
+    },
+    {
+      "name": "sqlmap",
+      "url": "https://github.com/sqlmapproject/sqlmap",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 38772,
+      "description": "Automatic SQL injection and database takeover tool",
+      "archived": false
+    },
+    {
+      "name": "sqlmodel",
+      "url": "https://github.com/fastapi/sqlmodel",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 18462,
+      "description": "SQL databases in Python, designed for simplicity, compatibility, and robustness.",
+      "archived": false
+    },
+    {
+      "name": "sqlparse",
+      "url": "https://github.com/andialbrecht/sqlparse",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 4023,
+      "description": "A non-validating SQL parser module for Python",
+      "archived": false
+    },
+    {
+      "name": "stable-baselines3",
+      "url": "https://github.com/DLR-RM/stable-baselines3",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 13925,
+      "description": "PyTorch version of Stable Baselines, reliable implementations of reinforcement learning algorithms. ",
+      "archived": false
+    },
+    {
+      "name": "stagehand",
+      "url": "https://github.com/browserbase/stagehand",
+      "language": "TypeScript",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 25792,
+      "description": "The SDK to extract data and interact with any site on the web. Get started with Claude Code, Codex, Eve, Mastra, and more.",
+      "archived": false
+    },
+    {
+      "name": "stanza",
+      "url": "https://github.com/stanfordnlp/stanza",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 7905,
+      "description": "Stanford NLP Python library for tokenization, sentence segmentation, NER, and parsing of many human languages",
+      "archived": false
+    },
+    {
+      "name": "starlette",
+      "url": "https://github.com/Kludex/starlette",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 12683,
+      "description": "The little ASGI framework that shines. \ud83c\udf1f",
+      "archived": false
+    },
+    {
+      "name": "statsforecast",
+      "url": "https://github.com/Nixtla/statsforecast",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 4943,
+      "description": "Lightning \u26a1\ufe0f fast forecasting with statistical and econometric models.",
+      "archived": false
+    },
+    {
+      "name": "statsmodels",
+      "url": "https://github.com/statsmodels/statsmodels",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 11708,
+      "description": "Statsmodels: statistical modeling and econometrics in Python",
+      "archived": false
+    },
+    {
+      "name": "strawberry",
+      "url": "https://github.com/strawberry-graphql/strawberry",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 4726,
+      "description": "A GraphQL library for Python that leverages type annotations \ud83c\udf53",
+      "archived": false
+    },
+    {
+      "name": "strawberry-django",
+      "url": "https://github.com/strawberry-graphql/strawberry-django",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 504,
+      "description": "Strawberry GraphQL Django extension",
+      "archived": false
+    },
+    {
+      "name": "streamlit",
+      "url": "https://github.com/streamlit/streamlit",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 46085,
+      "description": "Streamlit \u2014 A faster way to build and share data apps.",
+      "archived": false
+    },
+    {
+      "name": "structlog",
+      "url": "https://github.com/hynek/structlog",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 4981,
+      "description": "Simple, powerful, and fast logging for Python.",
+      "archived": false
+    },
+    {
+      "name": "supervisor",
+      "url": "https://github.com/Supervisor/supervisor",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 9149,
+      "description": "Supervisor process control system for Unix (supervisord)",
+      "archived": false
+    },
+    {
+      "name": "sympy",
+      "url": "https://github.com/sympy/sympy",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 15034,
+      "description": "A computer algebra system written in pure Python",
+      "archived": false
+    },
+    {
+      "name": "tablib",
+      "url": "https://github.com/jazzband/tablib",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 4761,
+      "description": "Python Module for Tabular Datasets in XLS, CSV, JSON, YAML, &c.",
+      "archived": false
+    },
+    {
+      "name": "taskiq",
+      "url": "https://github.com/taskiq-python/taskiq",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 2363,
+      "description": "Distributed task queue with full async support",
+      "archived": false
+    },
+    {
+      "name": "temporalio",
+      "url": "https://github.com/temporalio/sdk-python",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 1233,
+      "description": "Temporal Python SDK",
+      "archived": false
+    },
+    {
+      "name": "textual",
+      "url": "https://github.com/Textualize/textual",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 37508,
+      "description": "The lean application framework for Python.  Build sophisticated user interfaces with a simple Python API. Run your apps in the terminal and a web browser.",
+      "archived": false
+    },
+    {
+      "name": "thealgorithms",
+      "url": "https://github.com/TheAlgorithms/Python",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 225486,
+      "description": "All Algorithms implemented in Python",
+      "archived": false
+    },
+    {
+      "name": "thumbor",
+      "url": "https://github.com/thumbor/thumbor",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 10526,
+      "description": "thumbor is an open-source photo thumbnail service by globo.com",
+      "archived": false
+    },
+    {
+      "name": "time-machine",
+      "url": "https://github.com/adamchainz/time-machine",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 1017,
+      "description": "Travel through time in your tests.",
+      "archived": false
+    },
+    {
+      "name": "timesfm",
+      "url": "https://github.com/google-research/timesfm",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 34748,
+      "description": "TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.",
+      "archived": false
+    },
+    {
+      "name": "tinydb",
+      "url": "https://github.com/msiemens/tinydb",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 7574,
+      "description": "TinyDB is a lightweight document oriented database optimized for your happiness :)",
+      "archived": false
+    },
+    {
+      "name": "tinytag",
+      "url": "https://github.com/tinytag/tinytag",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 841,
+      "description": "Python library for reading audio file metadata",
+      "archived": false
+    },
+    {
+      "name": "tmuxp",
+      "url": "https://github.com/tmux-python/tmuxp",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 4590,
+      "description": "\ud83d\udda5\ufe0f Session manager for tmux, built on libtmux.",
+      "archived": false
+    },
+    {
+      "name": "toga",
+      "url": "https://github.com/beeware/toga",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 5424,
+      "description": "A Python native, OS native GUI toolkit.",
+      "archived": false
+    },
+    {
+      "name": "toolz",
+      "url": "https://github.com/pytoolz/toolz",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 5161,
+      "description": "A functional standard library for Python.",
+      "archived": false
+    },
+    {
+      "name": "tornado",
+      "url": "https://github.com/tornadoweb/tornado",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 22167,
+      "description": "Tornado is a Python web framework and asynchronous networking library, originally developed at FriendFeed.",
+      "archived": false
+    },
+    {
+      "name": "tox",
+      "url": "https://github.com/tox-dev/tox",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 3976,
+      "description": "Command line driven CI frontend and development task automation tool.",
+      "archived": false
+    },
+    {
+      "name": "tqdm",
+      "url": "https://github.com/tqdm/tqdm",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 31362,
+      "description": ":zap: A Fast, Extensible Progress Bar for Python and CLI",
+      "archived": false
+    },
+    {
+      "name": "trafilatura",
+      "url": "https://github.com/adbar/trafilatura",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 7012,
+      "description": "Python & Command-line tool to gather text and metadata on the Web: Crawling, scraping, extraction, output as CSV, JSON, HTML, MD, TXT, XML",
+      "archived": false
+    },
+    {
+      "name": "trailofbits-skills",
+      "url": "https://github.com/trailofbits/skills",
+      "language": "Python",
+      "license_spdx": "CC-BY-SA-4.0",
+      "license_name": "Creative Commons Attribution Share Alike 4.0 International",
+      "stars": 7758,
+      "description": "Trail of Bits skills for security research, vulnerability detection, and audit workflows",
+      "archived": false
+    },
+    {
+      "name": "transformers",
+      "url": "https://github.com/huggingface/transformers",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 168045,
+      "description": "\ud83e\udd17 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
+      "archived": false
+    },
+    {
+      "name": "trio",
+      "url": "https://github.com/python-trio/trio",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 7351,
+      "description": "Trio \u2013 a friendly Python library for async concurrency and I/O",
+      "archived": false
+    },
+    {
+      "name": "trl",
+      "url": "https://github.com/huggingface/trl",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 19591,
+      "description": "Train transformer language models with reinforcement learning.",
+      "archived": false
+    },
+    {
+      "name": "Twisted",
+      "url": "https://github.com/twisted/twisted",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 5995,
+      "description": "Event-driven networking engine written in Python.",
+      "archived": false
+    },
+    {
+      "name": "ty",
+      "url": "https://github.com/astral-sh/ty",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 19921,
+      "description": "An extremely fast Python type checker and language server, written in Rust.",
+      "archived": false
+    },
+    {
+      "name": "typer",
+      "url": "https://github.com/fastapi/typer",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 20181,
+      "description": "Typer, build great CLIs. Easy to code. Based on Python type hints.",
+      "archived": false
+    },
+    {
+      "name": "ultralytics",
+      "url": "https://github.com/ultralytics/ultralytics",
+      "language": "Python",
+      "license_spdx": "AGPL-3.0",
+      "license_name": "GNU Affero General Public License v3.0",
+      "stars": 62784,
+      "description": "Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 \u2014 object detection, instance segmentation, semantic segmentation, image classification, pose estimation, object tracking",
+      "archived": false
+    },
+    {
+      "name": "unidecode",
+      "url": "https://github.com/avian2/unidecode",
+      "language": "Python",
+      "license_spdx": "GPL-2.0",
+      "license_name": "GNU General Public License v2.0",
+      "stars": 611,
+      "description": "ASCII transliterations of Unicode text - GitHub mirror",
+      "archived": false
+    },
+    {
+      "name": "unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 78483,
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "archived": false
+    },
+    {
+      "name": "urllib3",
+      "url": "https://github.com/urllib3/urllib3",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 4079,
+      "description": "urllib3 is a user-friendly HTTP client library for Python",
+      "archived": false
+    },
+    {
+      "name": "urwid",
+      "url": "https://github.com/urwid/urwid",
+      "language": "Python",
+      "license_spdx": "LGPL-2.1",
+      "license_name": "GNU Lesser General Public License v2.1",
+      "stars": 3025,
+      "description": "Console user interface library for Python (official repo)",
+      "archived": false
+    },
+    {
+      "name": "uuid-utils",
+      "url": "https://github.com/aminalaee/uuid-utils",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 375,
+      "description": "Fast, drop-in replacement for Python's uuid module, powered by Rust.",
+      "archived": false
+    },
+    {
+      "name": "uvicorn",
+      "url": "https://github.com/Kludex/uvicorn",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 11034,
+      "description": "An ASGI web server, for Python. \ud83e\udd84",
+      "archived": false
+    },
+    {
+      "name": "vcrpy",
+      "url": "https://github.com/kevin1024/vcrpy",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 3021,
+      "description": "Automatically mock your HTTP interactions to simplify and speed up testing",
+      "archived": false
+    },
+    {
+      "name": "virtualenv",
+      "url": "https://github.com/pypa/virtualenv",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 5055,
+      "description": "Virtual Python Environment builder",
+      "archived": false
+    },
+    {
+      "name": "viztracer",
+      "url": "https://github.com/gaogaotiantian/viztracer",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 7761,
+      "description": "A debugging and profiling tool that can trace and visualize python code execution",
+      "archived": false
+    },
+    {
+      "name": "vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 95245,
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "archived": false
+    },
+    {
+      "name": "vulture",
+      "url": "https://github.com/jendrikseipp/vulture",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 4859,
+      "description": "Find dead Python code",
+      "archived": false
+    },
+    {
+      "name": "wagtail",
+      "url": "https://github.com/wagtail/wagtail",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 20585,
+      "description": "A Django content management system focused on flexibility and user experience",
+      "archived": false
+    },
+    {
+      "name": "waitress",
+      "url": "https://github.com/Pylons/waitress",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 1603,
+      "description": "Waitress - A WSGI server for Python 3",
+      "archived": false
+    },
+    {
+      "name": "wand",
+      "url": "https://github.com/emcconville/wand",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 1482,
+      "description": "The ctypes-based simple ImageMagick binding for Python",
+      "archived": false
+    },
+    {
+      "name": "watchdog",
+      "url": "https://github.com/gorakhargosh/watchdog",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 7427,
+      "description": "Python library and shell utilities to monitor filesystem events.",
+      "archived": false
+    },
+    {
+      "name": "watchfiles",
+      "url": "https://github.com/samuelcolvin/watchfiles",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 2551,
+      "description": "Simple, modern and fast file watching and code reload for Python, written in Rust",
+      "archived": false
+    },
+    {
+      "name": "weasyprint",
+      "url": "https://github.com/Kozea/WeasyPrint",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 9729,
+      "description": "The awesome document factory",
+      "archived": false
+    },
+    {
+      "name": "websockets",
+      "url": "https://github.com/python-websockets/websockets",
+      "language": "Python",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 5736,
+      "description": "Library for building WebSocket servers and clients in Python",
+      "archived": false
+    },
+    {
+      "name": "whenever",
+      "url": "https://github.com/ariebovenberg/whenever",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 2412,
+      "description": "\u23f0 Type-safe datetimes for Python that get DST right. Rust or pure Python, your choice.",
+      "archived": false
+    },
+    {
+      "name": "whitenoise",
+      "url": "https://github.com/evansd/whitenoise",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 2765,
+      "description": "Radically simplified static file serving for Python web apps",
+      "archived": false
+    },
+    {
+      "name": "winpython",
+      "url": "https://github.com/winpython/winpython",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 2290,
+      "description": "A free Python-distribution for Windows platform, including prebuilt packages for Scientific Python.",
+      "archived": false
+    },
+    {
+      "name": "wshobson-agents",
+      "url": "https://github.com/wshobson/agents",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 41613,
+      "description": "Multi-harness agentic plugin marketplace for Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Google Antigravity, and Pi",
+      "archived": false
+    },
+    {
+      "name": "wxPython",
+      "url": "https://github.com/wxWidgets/Phoenix",
+      "language": "Python",
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 2631,
+      "description": "wxPython's Project Phoenix.  A new implementation of wxPython, better, stronger, faster than he was before.",
+      "archived": false
+    },
+    {
+      "name": "xlsxwriter",
+      "url": "https://github.com/jmcnamara/XlsxWriter",
+      "language": "Python",
+      "license_spdx": "BSD-2-Clause",
+      "license_name": "BSD 2-Clause \"Simplified\" License",
+      "stars": 3985,
+      "description": "A Python module for creating Excel XLSX files.",
+      "archived": false
+    },
+    {
+      "name": "xmltodict",
+      "url": "https://github.com/martinblech/xmltodict",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 5760,
+      "description": "Python module that makes working with XML feel like you are working with JSON",
+      "archived": false
+    },
+    {
+      "name": "xonsh",
+      "url": "https://github.com/xonsh/xonsh",
+      "language": "Python",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 9686,
+      "description": "\ud83d\udc1a Python-powered shell. Full-featured, cross-platform and AI-friendly.",
+      "archived": false
+    },
+    {
+      "name": "yagmail",
+      "url": "https://github.com/kootenpv/yagmail",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 2739,
+      "description": "Send email in Python conveniently for gmail using yagmail",
+      "archived": false
+    },
+    {
+      "name": "yarl",
+      "url": "https://github.com/aio-libs/yarl",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 1501,
+      "description": "Yet another URL library",
+      "archived": false
+    },
+    {
+      "name": "yfinance",
+      "url": "https://github.com/ranaroussi/yfinance",
+      "language": "Python",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 25595,
+      "description": "Download market data from Yahoo! Finance's API",
+      "archived": false
+    },
+    {
+      "name": "yt-dlp",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "language": "Python",
+      "license_spdx": "Unlicense",
+      "license_name": "The Unlicense",
+      "stars": 200936,
+      "description": "A feature-rich command-line audio/video downloader",
+      "archived": false
+    }
+  ],
+  "excluded": [
+    {
+      "name": "annoy",
+      "url": "https://github.com/spotify/annoy",
+      "language": "C++",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 14322,
+      "description": "Approximate Nearest Neighbors in C++/Python optimized for memory usage and loading/saving to disk",
+      "archived": false
+    },
+    {
+      "name": "awesome-algorithms",
+      "url": "https://github.com/tayllan/awesome-algorithms",
+      "language": null,
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 25633,
+      "description": "A curated list of awesome places to learn and/or practice algorithms.",
+      "archived": false
+    },
+    {
+      "name": "awesome-asyncio",
+      "url": "https://github.com/timofurrer/awesome-asyncio",
+      "language": null,
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 5137,
+      "description": "A curated list of awesome Python asyncio frameworks, libraries, software and resources",
+      "archived": false
+    },
+    {
+      "name": "awesome-deep-learning",
+      "url": "https://github.com/ChristosChristofidis/awesome-deep-learning",
+      "language": null,
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 29086,
+      "description": "A curated list of awesome Deep Learning tutorials, projects and communities.",
+      "archived": false
+    },
+    {
+      "name": "awesome-flake8-extensions",
+      "url": "https://github.com/DmytroLitvinov/awesome-flake8-extensions",
+      "language": null,
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 1283,
+      "description": ":octocat: A curated awesome list of flake8 extensions. Feel free to contribute! :mortar_board:",
+      "archived": false
+    },
+    {
+      "name": "awesome-flask",
+      "url": "https://github.com/humiaozuzu/awesome-flask",
+      "language": null,
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 12790,
+      "description": "A curated list of awesome Flask resources and plugins",
+      "archived": false
+    },
+    {
+      "name": "awesome-javascript",
+      "url": "https://github.com/sorrycc/awesome-javascript#data-visualization",
+      "language": null,
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 35038,
+      "description": "\ud83d\udc22 A collection of awesome browser-side  JavaScript libraries, resources and shiny things.",
+      "archived": false
+    },
+    {
+      "name": "awesome-jupyter",
+      "url": "https://github.com/markusschanta/awesome-jupyter",
+      "language": null,
+      "license_spdx": "CC-BY-SA-4.0",
+      "license_name": "Creative Commons Attribution Share Alike 4.0 International",
+      "stars": 4682,
+      "description": "A curated list of awesome Jupyter projects, libraries and resources",
+      "archived": false
+    },
+    {
+      "name": "awesome-postgres",
+      "url": "https://github.com/dhamaniasad/awesome-postgres",
+      "language": null,
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 12123,
+      "description": "A curated list of awesome PostgreSQL software, libraries, tools and resources, inspired by awesome-mysql",
+      "archived": false
+    },
+    {
+      "name": "awesome-pytest",
+      "url": "https://github.com/augustogoulart/awesome-pytest",
+      "language": null,
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 578,
+      "description": "A curated list of awesome pytest resources",
+      "archived": false
+    },
+    {
+      "name": "awesome-python-testing",
+      "url": "https://github.com/cleder/awesome-python-testing",
+      "language": null,
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 318,
+      "description": "Collection of awesome \ud83d\ude0e\ufe0f Python resources for testing ",
+      "archived": false
+    },
+    {
+      "name": "awesome-python-typing",
+      "url": "https://github.com/typeddjango/awesome-python-typing",
+      "language": null,
+      "license_spdx": "CC-BY-SA-4.0",
+      "license_name": "Creative Commons Attribution Share Alike 4.0 International",
+      "stars": 1988,
+      "description": "Collection of awesome Python types, stubs, plugins, and tools to work with them.",
+      "archived": false
+    },
+    {
+      "name": "awesome-sphinxdoc",
+      "url": "https://github.com/ygzgxyz/awesome-sphinxdoc",
+      "language": "HTML",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 979,
+      "description": "Awesome Sphinxdoc is a curated collection of valuable resources for Sphinx",
+      "archived": false
+    },
+    {
+      "name": "awesome-sqlite",
+      "url": "https://github.com/planetopendata/awesome-sqlite",
+      "language": null,
+      "license_spdx": "CC0-1.0",
+      "license_name": "Creative Commons Zero v1.0 Universal",
+      "stars": 408,
+      "description": "A collection of awesome sqlite tools, scripts, books, etc",
+      "archived": false
+    },
+    {
+      "name": "awesome-static-analysis",
+      "url": "https://github.com/analysis-tools-dev/static-analysis",
+      "language": "Rust",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 14848,
+      "description": "\u2699\ufe0f A curated list of static analysis (SAST) tools and linters for all programming languages, config files, build tools, and more. The focus is on tools which improve code quality.",
+      "archived": false
+    },
+    {
+      "name": "catboost",
+      "url": "https://github.com/catboost/catboost",
+      "language": "C++",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 9164,
+      "description": "A fast, scalable, high performance Gradient Boosting on Decision Trees library, used for ranking, classification, regression and other machine learning tasks for Python, R, Java, C++. Supports computation on CPU and GPU.",
+      "archived": false
+    },
+    {
+      "name": "chromadb",
+      "url": "https://github.com/chroma-core/chroma",
+      "language": "Rust",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 29570,
+      "description": "Search infrastructure for AI",
+      "archived": false
+    },
+    {
+      "name": "complexipy",
+      "url": "https://github.com/rohaquinlop/complexipy",
+      "language": "Rust",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 895,
+      "description": "Blazingly fast cognitive complexity analysis for Python, written in Rust.",
+      "archived": false
+    },
+    {
+      "name": "Cython",
+      "url": "https://github.com/cython/cython",
+      "language": "Cython",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 10878,
+      "description": "The most widely used Python to C compiler",
+      "archived": false
+    },
+    {
+      "name": "dearpygui",
+      "url": "https://github.com/hoffstadt/DearPyGui",
+      "language": "C++",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 15654,
+      "description": "Dear PyGui: A fast and powerful Graphical User Interface Toolkit for Python with minimal dependencies",
+      "archived": false
+    },
+    {
+      "name": "django-grappelli",
+      "url": "https://github.com/sehmaschine/django-grappelli",
+      "language": "HTML",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 3946,
+      "description": "A jazzy skin for the Django Admin-Interface (official repository).",
+      "archived": false
+    },
+    {
+      "name": "duckdb",
+      "url": "https://github.com/duckdb/duckdb",
+      "language": "C++",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 42463,
+      "description": "DuckDB is a high-performance analytical database system",
+      "archived": false
+    },
+    {
+      "name": "fasthtml",
+      "url": "https://github.com/AnswerDotAI/fasthtml",
+      "language": "Jupyter Notebook",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 7064,
+      "description": "The fastest way to create an HTML app",
+      "archived": false
+    },
+    {
+      "name": "granian",
+      "url": "https://github.com/emmett-framework/granian",
+      "language": "Rust",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 5738,
+      "description": "A Rust HTTP server for Python applications",
+      "archived": false
+    },
+    {
+      "name": "greenlet",
+      "url": "https://github.com/python-greenlet/greenlet",
+      "language": "C++",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 1852,
+      "description": "Lightweight in-process concurrent programming",
+      "archived": false
+    },
+    {
+      "name": "grpcio",
+      "url": "https://github.com/grpc/grpc",
+      "language": "C++",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 45400,
+      "description": "C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)",
+      "archived": false
+    },
+    {
+      "name": "lancedb",
+      "url": "https://github.com/lancedb/lancedb",
+      "language": "Rust",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 11754,
+      "description": "Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less.",
+      "archived": false
+    },
+    {
+      "name": "lightgbm",
+      "url": "https://github.com/lightgbm-org/LightGBM",
+      "language": "C++",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 18909,
+      "description": "A fast, distributed, high performance gradient boosting (GBT, GBDT, GBRT, GBM or MART) framework based on decision tree algorithms, used for ranking, classification and many other machine learning tasks.",
+      "archived": false
+    },
+    {
+      "name": "micropython",
+      "url": "https://github.com/micropython/micropython",
+      "language": "C",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 22150,
+      "description": "MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems",
+      "archived": false
+    },
+    {
+      "name": "nh3",
+      "url": "https://github.com/messense/nh3",
+      "language": "Rust",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 402,
+      "description": "Python binding to Ammonia HTML sanitizer Rust crate",
+      "archived": false
+    },
+    {
+      "name": "notebook",
+      "url": "https://github.com/jupyter/notebook",
+      "language": "Jupyter Notebook",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 13457,
+      "description": "Jupyter Interactive Notebook",
+      "archived": false
+    },
+    {
+      "name": "panda3d",
+      "url": "https://github.com/panda3d/panda3d",
+      "language": "C++",
+      "license_spdx": "NOASSERTION",
+      "license_name": "Other",
+      "stars": 5259,
+      "description": "Powerful, mature open-source cross-platform game engine for Python and C++, developed by Disney and CMU",
+      "archived": false
+    },
+    {
+      "name": "polars",
+      "url": "https://github.com/pola-rs/polars",
+      "language": "Rust",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 40173,
+      "description": "Extremely fast Query Engine for DataFrames, written in Rust",
+      "archived": false
+    },
+    {
+      "name": "py-spy",
+      "url": "https://github.com/benfred/py-spy",
+      "language": "Rust",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 15599,
+      "description": "Sampling profiler for Python programs",
+      "archived": false
+    },
+    {
+      "name": "pyenv",
+      "url": "https://github.com/pyenv/pyenv",
+      "language": "Shell",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 45164,
+      "description": "Simple Python version management",
+      "archived": false
+    },
+    {
+      "name": "pyenv-win",
+      "url": "https://github.com/pyenv-win/pyenv-win",
+      "language": "VBScript",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 7414,
+      "description": "pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versions of Python. It's simple, unobtrusive, and follows the UNIX tradition of single-purpose tools that do one thing well.",
+      "archived": false
+    },
+    {
+      "name": "pygame",
+      "url": "https://github.com/pygame/pygame",
+      "language": "C",
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 8987,
+      "description": "\ud83d\udc0d\ud83c\udfae pygame (the library) is a Free and Open Source python programming language library for making multimedia applications like games built on top of the excellent SDL library. C, Python, Native, OpenGL.",
+      "archived": false
+    },
+    {
+      "name": "pygame-ce",
+      "url": "https://github.com/pygame-community/pygame-ce",
+      "language": "C",
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 1696,
+      "description": "\ud83d\udc0d\ud83c\udfae pygame - Community Edition is a FOSS Python library for multimedia applications (like games). Built on top of the excellent SDL library.",
+      "archived": false
+    },
+    {
+      "name": "pynacl",
+      "url": "https://github.com/pyca/pynacl",
+      "language": "C",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 1211,
+      "description": "Python binding to the Networking and Cryptography (NaCl) library",
+      "archived": false
+    },
+    {
+      "name": "pyodbc",
+      "url": "https://github.com/mkleehammer/pyodbc",
+      "language": "C++",
+      "license_spdx": "MIT-0",
+      "license_name": "MIT No Attribution",
+      "stars": 3089,
+      "description": "Python ODBC bridge",
+      "archived": false
+    },
+    {
+      "name": "pyrefly",
+      "url": "https://github.com/facebook/pyrefly",
+      "language": "Rust",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 7129,
+      "description": "A fast type checker and language server for Python",
+      "archived": false
+    },
+    {
+      "name": "PySide6",
+      "url": "https://github.com/pyside/pyside-setup",
+      "language": "C++",
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 134,
+      "description": "Git super project for PySide",
+      "archived": false
+    },
+    {
+      "name": "pyspark",
+      "url": "https://github.com/apache/spark",
+      "language": "Scala",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 44291,
+      "description": "Apache Spark - A unified analytics engine for large-scale data processing",
+      "archived": false
+    },
+    {
+      "name": "Python-for-Scientists",
+      "url": "https://github.com/TomNicholas/Python-for-Scientists",
+      "language": null,
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 378,
+      "description": "A list of recommended Python libraries, and resources, intended for scientific Python users.",
+      "archived": false
+    },
+    {
+      "name": "pythonnet",
+      "url": "https://github.com/pythonnet/pythonnet",
+      "language": "C#",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 5528,
+      "description": "Python for .NET is a package that gives Python programmers nearly seamless integration with the .NET Common Language Runtime (CLR) and provides a powerful application scripting tool for .NET developers.",
+      "archived": false
+    },
+    {
+      "name": "pywin32",
+      "url": "https://github.com/mhammond/pywin32",
+      "language": "C++",
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 5632,
+      "description": "Python for Windows (pywin32) Extensions",
+      "archived": false
+    },
+    {
+      "name": "rbenv-win",
+      "url": "https://github.com/nak1114/rbenv-win",
+      "language": "VBScript",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 105,
+      "description": "rbenv for Windows",
+      "archived": false
+    },
+    {
+      "name": "rdkit",
+      "url": "https://github.com/rdkit/rdkit",
+      "language": "HTML",
+      "license_spdx": "BSD-3-Clause",
+      "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "stars": 3635,
+      "description": "The official sources for the RDKit library",
+      "archived": false
+    },
+    {
+      "name": "renpy",
+      "url": "https://github.com/renpy/renpy",
+      "language": "Ren'Py",
+      "license_spdx": null,
+      "license_name": null,
+      "stars": 6938,
+      "description": "The Ren'Py Visual Novel Engine",
+      "archived": false
+    },
+    {
+      "name": "ruff",
+      "url": "https://github.com/astral-sh/ruff",
+      "language": "Rust",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 50245,
+      "description": "An extremely fast Python linter and code formatter, written in Rust.",
+      "archived": false
+    },
+    {
+      "name": "selenium",
+      "url": "https://github.com/SeleniumHQ/selenium",
+      "language": "Java",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 34563,
+      "description": "A browser automation framework and ecosystem.",
+      "archived": false
+    },
+    {
+      "name": "tensorflow",
+      "url": "https://github.com/tensorflow/tensorflow",
+      "language": "C++",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 201201,
+      "description": "An Open Source Machine Learning Framework for Everyone",
+      "archived": false
+    },
+    {
+      "name": "Tesseract OCR",
+      "url": "https://github.com/tesseract-ocr/tesseract",
+      "language": "C++",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 77138,
+      "description": "Tesseract Open Source OCR Engine (main repository)",
+      "archived": false
+    },
+    {
+      "name": "tmux",
+      "url": "https://github.com/tmux/tmux",
+      "language": "C",
+      "license_spdx": "ISC",
+      "license_name": "ISC License",
+      "stars": 49970,
+      "description": "tmux source code",
+      "archived": false
+    },
+    {
+      "name": "uv",
+      "url": "https://github.com/astral-sh/uv",
+      "language": "Rust",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 91085,
+      "description": "An extremely fast Python package and project manager, written in Rust.",
+      "archived": false
+    },
+    {
+      "name": "uvloop",
+      "url": "https://github.com/MagicStack/uvloop",
+      "language": "Cython",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 11913,
+      "description": "Ultra fast asyncio event loop.",
+      "archived": false
+    },
+    {
+      "name": "xgboost",
+      "url": "https://github.com/dmlc/xgboost",
+      "language": "C++",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 28904,
+      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library,  for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "archived": false
+    },
+    {
+      "name": "zensical",
+      "url": "https://github.com/zensical/zensical",
+      "language": "Rust",
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "stars": 5982,
+      "description": "A modern static site generator by the Material for MkDocs team",
+      "archived": false
+    },
+    {
+      "name": "zvec",
+      "url": "https://github.com/alibaba/zvec",
+      "language": "C++",
+      "license_spdx": "Apache-2.0",
+      "license_name": "Apache License 2.0",
+      "stars": 16144,
+      "description": "A lightweight, lightning-fast, in-process vector database",
+      "archived": false
+    }
+  ],
+  "errors": []
+}

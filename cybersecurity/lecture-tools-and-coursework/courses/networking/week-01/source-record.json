@@ -1,0 +1,74 @@
+{
+  "className": "Networking",
+  "classNameStatus": "PROVISIONAL_OWNER_LABEL",
+  "officialCourseCode": "NOT_SUPPLIED",
+  "textbookEdition": "NOT_SUPPLIED",
+  "lecture": {
+    "title": "Week 1 Lecture",
+    "sourceUrl": "https://slu.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=dff6e47b-e241-43b7-856e-ae2101258817",
+    "lectureDate": "NOT_SUPPLIED"
+  },
+  "historicalExtraction": {
+    "extractedAt": "2026-10-22T02:07:52.198Z",
+    "distinctQueries": 901,
+    "speechSegments": 246,
+    "speechWords": 4020,
+    "slideAndHeadingEntries": 99,
+    "humanVerified": false,
+    "completeness": "NOT_VERIFIED"
+  },
+  "offlineReplay": {
+    "validatedAt": "2026-10-22T02:38:01.917Z",
+    "queries": 901,
+    "events": 345,
+    "requests": 0,
+    "exactOriginalEventsMatch": true,
+    "allRecoveredSpeechWordsSearched": true,
+    "queryLimitHit": false,
+    "result": "../../../runs/week-01-offline-replay/search-results.json",
+    "resultSha256": "6e64d5fa63e39c22ad9af528cfbfa231b0741aa5f5987185506511f2fcc572dc"
+  },
+  "sourceFiles": {
+    "sources/search-transcript.txt": {
+      "sha256": "76ba7d4da8848159dc6c68bfe341072074666643c85258dac710f0c2a3eb519b"
+    },
+    "sources/search-slides.txt": {
+      "sha256": "efae90a72553322c62fb8947cbf5ddf8d78cd65e39f809bae7eaa8b28ed94723"
+    },
+    "sources/local-whisper-transcript.txt": {
+      "sha256": "dbd11fa3eea2175076cdd824aba47a9d990e23062b04d44cd9971c9b84364476"
+    },
+    "sources/local-whisper-transcript.srt": {
+      "sha256": "a3e6956896a549366772ede82047981fbf4c94832ffe84bb5da2ad2d7d4e1b6f"
+    },
+    "sources/search-extraction.json": {
+      "sha256": "6e8d0360a460464c3ded1ed732e813cf0572167cab8afc955fc597f33dfa1e0e"
+    }
+  },
+  "skills": [
+    {
+      "name": "authorized-assessment-extraction",
+      "file": "user-installed Copilot skill: authorized-assessment-extraction (local path withheld)",
+      "sha256": "439fd0b83343fae17bd167327b1ee1cc7b86317c0123ad7ea785536a01f3dedd",
+      "frontmatter": "name/quoted-description validated",
+      "freshSessionDiscovery": "NOT_TESTED"
+    },
+    {
+      "name": "networking-course",
+      "file": "user-installed Copilot skill: networking-course (local path withheld)",
+      "sha256": "c8c48af956f3bf1d181b0f5df492cb3cf9da8c1af1a64e6857731388d6cb2e1c",
+      "frontmatter": "name/quoted-description validated",
+      "freshSessionDiscovery": "NOT_TESTED"
+    }
+  ],
+  "interpretation": "Notes are assistant-generated derivatives, not instructor answers. Machine output is not human-verified; the two recognition passes share the same underlying lecture.",
+  "notChecked": [
+    "Human word-for-word audio review",
+    "Instructor answer key",
+    "Original slide deck",
+    "Current class schedule",
+    "Live penetration-test targets",
+    "Universal platform support",
+    "Fresh-session skill discovery"
+  ]
+}

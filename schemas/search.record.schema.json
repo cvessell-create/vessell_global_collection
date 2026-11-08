@@ -11,9 +11,11 @@
     "result_count": {"type": "integer", "minimum": 0},
     "limit_hit": {"type": "boolean"},
     "primary_source_opened": {"type": "boolean"},
-    "status": {"enum": ["WORKING HYPOTHESIS", "SOURCE-ESTABLISHED", "UNVERIFIED"]},
+    "status": {"enum": ["WORKING HYPOTHESIS", "SOURCE-ESTABLISHED", "UNVERIFIED", "OWNER-VERIFIED"]},
     "what_was_not_checked": {"type": "string"},
     "primary_source": {"type": "string"},
-    "corrected_name": {"type": "string"}
+    "corrected_name": {"type": "string"},
+    "owner_verified_by": {"type": "string"},
+    "reference_citation": {"type": "string"}
   }
 }

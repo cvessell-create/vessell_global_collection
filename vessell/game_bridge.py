@@ -216,11 +216,18 @@ def framework_play(game_dir: Path, seed: int) -> dict[str, Any]:
         ["node", str(game_dir / "simulation/worker.cjs")],
         stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True,
     )
-    assert process.stdin is not None and process.stdout is not None
+    if process.stdin is None or process.stdout is None:
+        process.kill()
+        process.wait()
+        for stream in (process.stdin, process.stdout, process.stderr):
+            if stream is not None:
+                stream.close()
+        raise RuntimeError("Game worker pipes could not be opened.")
     frames = 0
 
     def exchange(request: dict[str, Any]) -> dict[str, Any]:
-        assert process.stdin is not None and process.stdout is not None
+        if process.stdin is None or process.stdout is None:
+            raise RuntimeError("Game worker pipes are unavailable.")
         process.stdin.write(json.dumps(request) + "\n")
         process.stdin.flush()
         if not select.select([process.stdout], [], [], 5)[0]:

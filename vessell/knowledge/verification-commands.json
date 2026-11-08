@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "commands": [
+    {
+      "id": "vessell-ambient-tests",
+      "projectRoot": ".",
+      "argv": [
+        ".venv/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "tests/test_ambient.py"
+      ],
+      "timeoutSeconds": 120,
+      "expectedExitCode": 0
+    },
+    {
+      "id": "authentication-node-tests",
+      "projectRoot": "cybersecurity",
+      "argv": [
+        "node",
+        "--test",
+        "authentication/test/authentication-orchestrator.test.mjs",
+        "authentication/test/authentication-gate.test.mjs",
+        "authentication/test/totp.test.mjs"
+      ],
+      "timeoutSeconds": 120,
+      "expectedExitCode": 0
+    }
+  ]
+}

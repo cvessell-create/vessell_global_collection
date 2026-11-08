@@ -28,6 +28,7 @@ from pathlib import Path
 from typing import Any, Protocol
 
 from vessell import myth_corpus, story_corpus
+from vessell.safe_http import safe_urlopen
 
 ROOT = Path(__file__).resolve().parent.parent
 MODEL_DIR = ROOT / "models" / "Qwen--Qwen2.5-0.5B-Instruct-GGUF"
@@ -145,7 +146,7 @@ class WebSearch:
         qs = urllib.parse.urlencode({"q": query, "format": "json", "no_html": 1, "no_redirect": 1,
                                      "skip_disambig": 1})
         req = urllib.request.Request(f"{self.url}?{qs}", headers={"User-Agent": "vessell-si/1"})
-        with urllib.request.urlopen(req, timeout=self.timeout) as resp:
+        with safe_urlopen(req, timeout=self.timeout, allow_loopback=True) as resp:
             return json.loads(resp.read(200_000))
 
     def search(self, query: str, k: int = 3) -> list[dict[str, str]]:
@@ -243,13 +244,13 @@ class OllamaBackend:
         req = urllib.request.Request(
             self.url + path, data=json.dumps(body).encode(), headers={"Content-Type": "application/json"},
         )
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
+        with safe_urlopen(req, timeout=timeout) as resp:
             data = json.loads(resp.read())
         return data if isinstance(data, dict) else {}
 
     def available(self) -> bool:
         try:
-            with urllib.request.urlopen(self.url + "/api/tags", timeout=2) as resp:
+            with safe_urlopen(self.url + "/api/tags", timeout=2, allow_loopback=True) as resp:
                 names = {m.get("name", "").split(":")[0] for m in json.loads(resp.read()).get("models", [])}
             return self.model in names
         except (urllib.error.URLError, OSError, ValueError):
@@ -408,7 +409,7 @@ class SIChat:
                         for m in myth]
         text, kind, error = "", "generated", None
         reply_route: str | None = None
-        if re.search(r"\bvessell formula\b|\bphase\s*[01]\b|\bup\s*=\s*not\s+down\b", message, re.I):
+        if re.search(r"\bvessell formula\b|\bphase\s*[01]\b|\bup\s*=\s*not\s+down\b", message, re.IGNORECASE):
             current = formula_snapshot()
             kind, sources = "telemetry", []
             reply_route = "formula_telemetry"

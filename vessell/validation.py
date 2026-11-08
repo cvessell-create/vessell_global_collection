@@ -9,17 +9,21 @@ from jsonschema import Draft202012Validator
 from referencing import Registry, Resource
 
 PACKAGED_SCHEMA_ROOT = Path(__file__).parent / "_resources" / "schemas"
-SCHEMA_ROOT = (
-    PACKAGED_SCHEMA_ROOT
-    if PACKAGED_SCHEMA_ROOT.is_dir()
-    else Path(__file__).parents[1] / "schemas"
+SOURCE_SCHEMA_ROOT = Path(__file__).parents[1] / "schemas"
+PACKAGE_DATA_SCHEMA_ROOT = Path(__file__).parent / "schemas"
+SCHEMA_ROOTS = (
+    PACKAGED_SCHEMA_ROOT,
+    SOURCE_SCHEMA_ROOT,
+    PACKAGE_DATA_SCHEMA_ROOT,
 )
 
 
 def load_schema(name: str) -> dict[str, Any]:
     if Path(name).name != name or not name.endswith(".schema.json"):
         raise ValueError("Schema name must identify a packaged schema, not an arbitrary path.")
-    path = SCHEMA_ROOT / name
+    path = next((root / name for root in SCHEMA_ROOTS if (root / name).is_file()), None)
+    if path is None:
+        raise FileNotFoundError(f"Schema not found in configured schema roots: {name}")
     with path.open("r", encoding="utf-8") as file:
         schema = json.load(file)
     if not isinstance(schema, dict):
