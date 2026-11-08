@@ -1,6 +1,6 @@
 {
   "package_version": "3.12.0",
-  "generated_utc": "2026-11-08T18:09:49.295372+00:00",
+  "generated_utc": "2026-11-08T18:12:53.891441+00:00",
   "runtime_state_claim": "UNVERIFIED/NOT APPLIED",
   "runtime_state_scope": "Historical private assistant-skill installation; distinct from verified local 3.12.0 software.",
   "files": [
@@ -2114,7 +2114,7 @@
     },
     {
       "path": "vessell/app/remediation_orchestrator.py",
-      "sha256": "23936ef10f5458f953b4e46520787e2e155ffcbe4b19cc4f24fdb82ca52511b8"
+      "sha256": "996c6ebbb863edbb9ccdc3f637d1c4452803572057b4103a8d0302c395ea2874"
     },
     {
       "path": "vessell/app/reporting.py",
