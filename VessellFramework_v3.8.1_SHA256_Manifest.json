@@ -1,6 +1,6 @@
 {
   "package_version": "3.12.0",
-  "generated_utc": "2026-11-04T04:21:58.557419+00:00",
+  "generated_utc": "2026-11-08T16:57:20.691866+00:00",
   "runtime_state_claim": "UNVERIFIED/NOT APPLIED",
   "runtime_state_scope": "Historical private assistant-skill installation; distinct from verified local 3.12.0 software.",
   "files": [
@@ -50,7 +50,7 @@
     },
     {
       "path": ".github/workflows/ci.yml",
-      "sha256": "b4e3b16ba42c7618955ece11462c0d70f962e72828b94bc738ea02d5301603a1"
+      "sha256": "af529c0027cd9831aa5f770998b1239db20e4e72d02241d016aef86c50c35e3d"
     },
     {
       "path": ".github/workflows/copilot-setup-steps.yml",
@@ -142,7 +142,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "abf7232ee07a6b8a8da35a4f9efd5873fd752891c46e5efd70237e0f0966f083"
+      "sha256": "ca0e193a28f281b472fc5375da79baa9556fceb58c8d770958037f39aaac65c5"
     },
     {
       "path": "SECURITY.md",
@@ -1165,6 +1165,10 @@
       "sha256": "f9e084aac0dc279cef26bd982f8d4b0229ee0d981949c20cd21b897b855f1329"
     },
     {
+      "path": "docs/web-research-engine.md",
+      "sha256": "3041c478b9b2e3cfb70ea691bb6698e5c856450972032c017423fd6460369365"
+    },
+    {
       "path": "example_asset_inventory.json",
       "sha256": "94a76d34ab96114ae25776a7f15a5f21096d42411b67b9dd7e8b50dd75041ae9"
     },
@@ -1314,7 +1318,7 @@
     },
     {
       "path": "pyproject.toml",
-      "sha256": "72c5ef585497cda98c18b67afbcd7277f99987ad9199485ccca5777c9c4a11a7"
+      "sha256": "40ec58357fae7b2af6cacc95573cef7df46562a2134d9da6decbabcc42245fcc"
     },
     {
       "path": "r/convert_python_memory_db.R",
@@ -1371,6 +1375,10 @@
     {
       "path": "r/test_statistics_environment.R",
       "sha256": "01e1475f7286cd78ce9407378f082d21bf7fdcf4627ec934ad5102a5df6265ec"
+    },
+    {
+      "path": "requirements-research.txt",
+      "sha256": "fa45419d9b8cc4eb57b1464623b2dc68bcc94bedb8fc55f1a5494c11ed381a62"
     },
     {
       "path": "requirements/agent.txt",
@@ -1543,6 +1551,10 @@
     {
       "path": "setup.py",
       "sha256": "1b23310bdfe19c5b478f0f50fc8586005c03f81beaa093ac34ea987d5d0af81b"
+    },
+    {
+      "path": "tasks/research/cybersecurity_research.json",
+      "sha256": "8ccd554a5b5ff84fd5a9b171d7ddb282629241d75e4135daba092e447817a0b3"
     },
     {
       "path": "tests/conformance/test_maskirovka_convergence.py",
@@ -1901,6 +1913,14 @@
       "sha256": "e4aa1703c20270864058d81e96408d13106ca8954fd712d6a9439ff5305c2444"
     },
     {
+      "path": "tests/test_research_pipeline.py",
+      "sha256": "3a61770142664ffe7e0567653138d4ac146bdaf57262d11dbde90501ce36703e"
+    },
+    {
+      "path": "tests/test_research_quality.py",
+      "sha256": "304ad032637a25be9dca16b89d10746b8432355a11eff15f4af231913ee0a77a"
+    },
+    {
       "path": "tests/test_root_script_validation.py",
       "sha256": "0a81494bcd105a64e37d9824821f0ccba5e8147af2576616c43b394ee679c9a4"
     },
@@ -1934,7 +1954,7 @@
     },
     {
       "path": "tests/test_si_agent.py",
-      "sha256": "d832be28a2bebf652de0a5ab135e8a75cec0db17262ca65378267a63e8269a7f"
+      "sha256": "b4fb0fcc92cee19c010368897cae53616c4360f9814a585f31a2e2854b27ae01"
     },
     {
       "path": "tests/test_si_chat.py",
@@ -2009,6 +2029,10 @@
       "sha256": "e5a4763b0b188350f153b8d71623cd501237f20aee1d1055ea637b40e93e637e"
     },
     {
+      "path": "tests/test_web_engine.py",
+      "sha256": "3b9b45e47f445edd4b3bed89391b2247810ad08031380ba41ea33b2170a73d4d"
+    },
+    {
       "path": "tests/test_weighter.py",
       "sha256": "f0c84f9748c36a26e422135280f5c38dfb0eed08ed0a1372a5bf30cb2c6f79b8"
     },
@@ -2022,7 +2046,7 @@
     },
     {
       "path": "uv.lock",
-      "sha256": "f4f5260def4a5d298fc0a09630e0b8e7e6193678c8616bcd0c9e39b3b7d99efa"
+      "sha256": "185e9f278204d414f1ddcae55696a7bf8dbca492a443a13d17ac45ba6ddc3b7d"
     },
     {
       "path": "verify_manifest.py",
@@ -2278,7 +2302,7 @@
     },
     {
       "path": "vessell/intake/store.py",
-      "sha256": "87d41042e3e4b25a1351796077fd68613e453cabe437f6de3fe526c2339e2dec"
+      "sha256": "99b52c82ac1905b244820d428aed7a3ebabeadc31f3d532e3b341c2db7c710bc"
     },
     {
       "path": "vessell/intake/web.py",
@@ -2363,6 +2387,34 @@
     {
       "path": "vessell/report.py",
       "sha256": "1f38498827d49d6532d8612e34279d5bdc33039eae443dabb6c5f800797c384c"
+    },
+    {
+      "path": "vessell/research/__init__.py",
+      "sha256": "475596336f562fb84e15583a20c5026fc4fe47ab877268dc5abd4814981db97d"
+    },
+    {
+      "path": "vessell/research/acceptance.py",
+      "sha256": "a8f2b7b5eb62c20e76226a333473b5e4e098e8daca64f54a3db822ebed8983a6"
+    },
+    {
+      "path": "vessell/research/cli.py",
+      "sha256": "85f762b5b8d2b92841d2422e1ffff5b6b904b80e409380e469791e83113bdcc5"
+    },
+    {
+      "path": "vessell/research/pipeline.py",
+      "sha256": "a9dfce09da487bf7ba7a90feb9179e14406f963ce9cb55f3c14f9e14dcbe7307"
+    },
+    {
+      "path": "vessell/research/quality.py",
+      "sha256": "daed745c177c6435a018da286baa274e10a1ba7b05d1451cc93e0ad302208e67"
+    },
+    {
+      "path": "vessell/research/safe_fetch.py",
+      "sha256": "851bea64c53ace3089750771b3a9bde3a3d13fe69afd71f40f0411fd7915cb45"
+    },
+    {
+      "path": "vessell/research/web_engine.py",
+      "sha256": "36799640a8be30f7e59df555988ebd17ae3832230f95e212e46e0be01c8f5092"
     },
     {
       "path": "vessell/research_catalog.py",
