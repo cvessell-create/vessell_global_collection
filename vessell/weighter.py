@@ -47,6 +47,7 @@ from dataclasses import dataclass, field
 from typing import Any
 
 from vessell.provenance import EvidenceItem, ProvenanceResolution
+from vessell.safe_http import safe_urlopen
 from vessell.weights import (
     SOURCE_TIER_WEIGHTS,
     LlamaScore,
@@ -159,7 +160,7 @@ class CalibratedLlamaWeighter(LlamaWeighter):
             headers={"Content-Type": "application/json", **self._auth_headers()},
             method="POST",
         )
-        with urllib.request.urlopen(request, timeout=self.timeout) as response:
+        with safe_urlopen(request, timeout=self.timeout, allow_loopback=True) as response:
             parsed = json.loads(response.read().decode("utf-8"))
         if not isinstance(parsed, dict):
             raise LlamaUnavailable(

@@ -64,7 +64,8 @@ The JSON record uses `query`, `tool`, `scope`, `result_count`, `limit_hit`,
 `primary_source_opened`, `status` and `what_was_not_checked`, with optional
 `primary_source` citation and `corrected_name`. Supply records for **one exact
 claim** to `evaluate_claim`; unrelated primary records cannot clear another claim.
-Status values are `WORKING HYPOTHESIS`, `SOURCE-ESTABLISHED` and `UNVERIFIED`.
+Status values are `WORKING HYPOTHESIS`, `SOURCE-ESTABLISHED`, `UNVERIFIED` and
+`OWNER-VERIFIED`.
 
 `vessell/search_gate.py` and `vf-search-gate` evaluate these supplied records without
 network access. A positive, opened, cited primary record marked SOURCE-ESTABLISHED
@@ -73,6 +74,25 @@ empty searches return UNVERIFIED; no records returns BLOCKED. Limit hits and
 unchecked scopes remain caveats even after clearance. The checker cannot
 authenticate the record, infer claim relevance, establish freshness or perform
 the search itself. Agents must perform and accurately record those steps.
+
+## Owner verification
+
+`OWNER-VERIFIED` is a distinct status meaning Christopher Vessell, the repo's
+owner, personally attests to a claim in place of an agent-run search for that
+claim. A record only reaches this status when `owner_verified_by` names him
+explicitly; the dataclass and schema both reject the status without that
+field, and reject the field on any other status. No tool or agent may set
+`OWNER-VERIFIED` on its own initiative — it is an owner sign-off, not an
+automated inference from "the owner asked." `evaluate_claim` reports
+`GateStatus.OWNER_VERIFIED`, treated as clearing for CLI exit-code purposes,
+but the Harm Gate, Evidence Assurance and the rest of this skill still apply;
+owner verification is not independent third-party corroboration.
+
+An optional `reference_citation` field lets an owner-verified record point to
+a specific work. Use the controlled list in
+[docs/references.md](docs/references.md) where an existing entry fits; its
+staging section holds a template for citations the owner has not yet supplied
+— do not fabricate entries there on the owner's behalf.
 `check_import` checks licence compatibility only; a CLEARED result still requires
 the primary licence verification, attribution and recorded decision above.
 

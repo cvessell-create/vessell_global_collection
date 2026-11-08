@@ -1,3 +1,5 @@
+import builtins
+
 import pytest
 
 from vessell.source_readers import audit_opm, audit_opm_rows, audit_pdf
@@ -47,6 +49,19 @@ def test_file_reference_period_does_not_relabel_action_dates():
     assert result["known_count_subtotal"] == 4
     assert result["reference_period_known_count_subtotal"] == 2
     assert result["period_counts"] == {"202409": 1, "202209": 1}
+
+
+def test_parquet_reader_reports_missing_optional_duckdb(monkeypatch, tmp_path):
+    original_import = builtins.__import__
+
+    def import_without_duckdb(name, *args, **kwargs):
+        if name == "duckdb":
+            raise ImportError("blocked for test")
+        return original_import(name, *args, **kwargs)
+
+    monkeypatch.setattr(builtins, "__import__", import_without_duckdb)
+    with pytest.raises(RuntimeError, match="optional DuckDB install"):
+        audit_opm(tmp_path / "source.parquet", "202409")
 
 
 def test_real_parquet_round_trip_decodes_all_rows(tmp_path):

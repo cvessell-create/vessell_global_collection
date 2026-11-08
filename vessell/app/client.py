@@ -35,7 +35,10 @@ import threading
 from http.server import ThreadingHTTPServer
 from typing import Any
 from urllib.error import HTTPError
-from urllib.request import Request, urlopen
+from urllib.parse import urlsplit
+from urllib.request import Request
+
+from vessell.safe_http import safe_urlopen
 
 from .server import VerifierHandler
 
@@ -48,6 +51,19 @@ class VerifierClient:
     """Thin JSON client for a running Claim Verifier server."""
 
     def __init__(self, base_url: str = "http://127.0.0.1:8765") -> None:
+        parsed = urlsplit(base_url)
+        if (
+            parsed.scheme not in {"http", "https"}
+            or parsed.hostname not in {"127.0.0.1", "::1", "localhost"}
+            or parsed.username is not None
+            or parsed.password is not None
+            or parsed.path not in {"", "/"}
+            or parsed.query
+            or parsed.fragment
+        ):
+            raise ValueError("Verifier base URL must be an HTTP(S) loopback origin.")
+        if parsed.port is not None and not 1 <= parsed.port <= 65535:
+            raise ValueError("Verifier port must be between 1 and 65535.")
         self.base_url = base_url.rstrip("/")
 
     def _post(self, path: str, payload: dict[str, Any]) -> dict[str, Any]:
@@ -58,7 +74,7 @@ class VerifierClient:
             method="POST",
         )
         try:
-            with urlopen(request, timeout=30) as response:
+            with safe_urlopen(request, timeout=30, allow_loopback=True) as response:
                 decoded: Any = json.loads(response.read().decode("utf-8"))
                 if not isinstance(decoded, dict):
                     raise VerifierError(f"{path}: unexpected non-object response")

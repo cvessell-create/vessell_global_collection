@@ -1,0 +1,5698 @@
+{
+  "sourceUrl": "https://slu.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=dff6e47b-e241-43b7-856e-ae2101258817",
+  "extractedAt": "2026-10-22T02:07:52.198Z",
+  "method": "Seed searches with each distinct alphanumeric word in the local Whisper transcript. Also search each new word in recovered MachineTranscript events until no new words remain. Deduplicate full Data fields, not truncated Caption snippets.",
+  "scope": {
+    "input": "transcript.txt",
+    "initialDistinctWords": 798,
+    "additionalSourceWords": 103,
+    "distinctQueries": 901,
+    "completedQueries": 901,
+    "knownLimit": "No total index-event count or documented search-result ceiling is available. Unindexed speech and speech absent from all query matches may be missing.",
+    "completeness": "NOT_VERIFIED",
+    "humanVerified": false
+  },
+  "counts": {
+    "speechEvents": 246,
+    "slideEvents": 99,
+    "uniqueEvents": 345
+  },
+  "queries": [
+    {
+      "query": "0",
+      "count": 1
+    },
+    {
+      "query": "1",
+      "count": 12
+    },
+    {
+      "query": "170",
+      "count": 1
+    },
+    {
+      "query": "2",
+      "count": 24
+    },
+    {
+      "query": "230",
+      "count": 1
+    },
+    {
+      "query": "24",
+      "count": 2
+    },
+    {
+      "query": "3",
+      "count": 22
+    },
+    {
+      "query": "4",
+      "count": 2
+    },
+    {
+      "query": "40",
+      "count": 0
+    },
+    {
+      "query": "5",
+      "count": 2
+    },
+    {
+      "query": "6",
+      "count": 1
+    },
+    {
+      "query": "7",
+      "count": 1
+    },
+    {
+      "query": "a",
+      "count": 90
+    },
+    {
+      "query": "ability",
+      "count": 2
+    },
+    {
+      "query": "able",
+      "count": 9
+    },
+    {
+      "query": "about",
+      "count": 8
+    },
+    {
+      "query": "access",
+      "count": 14
+    },
+    {
+      "query": "accessed",
+      "count": 14
+    },
+    {
+      "query": "acquired",
+      "count": 2
+    },
+    {
+      "query": "act",
+      "count": 2
+    },
+    {
+      "query": "actual",
+      "count": 4
+    },
+    {
+      "query": "actually",
+      "count": 4
+    },
+    {
+      "query": "address",
+      "count": 31
+    },
+    {
+      "query": "addresses",
+      "count": 31
+    },
+    {
+      "query": "again",
+      "count": 8
+    },
+    {
+      "query": "ago",
+      "count": 1
+    },
+    {
+      "query": "agp",
+      "count": 1
+    },
+    {
+      "query": "air",
+      "count": 2
+    },
+    {
+      "query": "all",
+      "count": 26
+    },
+    {
+      "query": "alright",
+      "count": 0
+    },
+    {
+      "query": "also",
+      "count": 4
+    },
+    {
+      "query": "always",
+      "count": 1
+    },
+    {
+      "query": "am",
+      "count": 1
+    },
+    {
+      "query": "among",
+      "count": 2
+    },
+    {
+      "query": "amount",
+      "count": 2
+    },
+    {
+      "query": "an",
+      "count": 34
+    },
+    {
+      "query": "analog",
+      "count": 5
+    },
+    {
+      "query": "analyst",
+      "count": 1
+    },
+    {
+      "query": "and",
+      "count": 157
+    },
+    {
+      "query": "announcement",
+      "count": 1
+    },
+    {
+      "query": "another",
+      "count": 4
+    },
+    {
+      "query": "answer",
+      "count": 2
+    },
+    {
+      "query": "antiquated",
+      "count": 0
+    },
+    {
+      "query": "any",
+      "count": 3
+    },
+    {
+      "query": "anything",
+      "count": 1
+    },
+    {
+      "query": "anyway",
+      "count": 0
+    },
+    {
+      "query": "apologize",
+      "count": 1
+    },
+    {
+      "query": "apparently",
+      "count": 1
+    },
+    {
+      "query": "application",
+      "count": 20
+    },
+    {
+      "query": "applications",
+      "count": 20
+    },
+    {
+      "query": "apps",
+      "count": 3
+    },
+    {
+      "query": "arb",
+      "count": 1
+    },
+    {
+      "query": "architect",
+      "count": 1
+    },
+    {
+      "query": "architecture",
+      "count": 2
+    },
+    {
+      "query": "are",
+      "count": 41
+    },
+    {
+      "query": "aren't",
+      "count": 0
+    },
+    {
+      "query": "around",
+      "count": 2
+    },
+    {
+      "query": "arp",
+      "count": 4
+    },
+    {
+      "query": "as",
+      "count": 23
+    },
+    {
+      "query": "assignments",
+      "count": 2
+    },
+    {
+      "query": "at",
+      "count": 13
+    },
+    {
+      "query": "atlanta",
+      "count": 1
+    },
+    {
+      "query": "attention",
+      "count": 1
+    },
+    {
+      "query": "automation",
+      "count": 2
+    },
+    {
+      "query": "availability",
+      "count": 7
+    },
+    {
+      "query": "available",
+      "count": 7
+    },
+    {
+      "query": "aware",
+      "count": 1
+    },
+    {
+      "query": "away",
+      "count": 1
+    },
+    {
+      "query": "b",
+      "count": 0
+    },
+    {
+      "query": "back",
+      "count": 2
+    },
+    {
+      "query": "backwards",
+      "count": 1
+    },
+    {
+      "query": "balance",
+      "count": 2
+    },
+    {
+      "query": "balancing",
+      "count": 2
+    },
+    {
+      "query": "bandwidth",
+      "count": 2
+    },
+    {
+      "query": "based",
+      "count": 12
+    },
+    {
+      "query": "be",
+      "count": 35
+    },
+    {
+      "query": "because",
+      "count": 7
+    },
+    {
+      "query": "become",
+      "count": 1
+    },
+    {
+      "query": "been",
+      "count": 4
+    },
+    {
+      "query": "before",
+      "count": 3
+    },
+    {
+      "query": "being",
+      "count": 35
+    },
+    {
+      "query": "benefits",
+      "count": 2
+    },
+    {
+      "query": "better",
+      "count": 7
+    },
+    {
+      "query": "between",
+      "count": 5
+    },
+    {
+      "query": "big",
+      "count": 3
+    },
+    {
+      "query": "billions",
+      "count": 0
+    },
+    {
+      "query": "blinking",
+      "count": 1
+    },
+    {
+      "query": "blocked",
+      "count": 1
+    },
+    {
+      "query": "book",
+      "count": 5
+    },
+    {
+      "query": "both",
+      "count": 2
+    },
+    {
+      "query": "break",
+      "count": 2
+    },
+    {
+      "query": "bridge",
+      "count": 10
+    },
+    {
+      "query": "broadband",
+      "count": 2
+    },
+    {
+      "query": "broadcast",
+      "count": 4
+    },
+    {
+      "query": "broader",
+      "count": 1
+    },
+    {
+      "query": "broken",
+      "count": 1
+    },
+    {
+      "query": "browder",
+      "count": 1
+    },
+    {
+      "query": "building",
+      "count": 4
+    },
+    {
+      "query": "built",
+      "count": 3
+    },
+    {
+      "query": "business",
+      "count": 42
+    },
+    {
+      "query": "businesses",
+      "count": 42
+    },
+    {
+      "query": "but",
+      "count": 14
+    },
+    {
+      "query": "by",
+      "count": 26
+    },
+    {
+      "query": "c",
+      "count": 1
+    },
+    {
+      "query": "cable",
+      "count": 2
+    },
+    {
+      "query": "cache",
+      "count": 2
+    },
+    {
+      "query": "call",
+      "count": 4
+    },
+    {
+      "query": "calls",
+      "count": 4
+    },
+    {
+      "query": "can",
+      "count": 28
+    },
+    {
+      "query": "can't",
+      "count": 10
+    },
+    {
+      "query": "card",
+      "count": 2
+    },
+    {
+      "query": "cash",
+      "count": 1
+    },
+    {
+      "query": "cause",
+      "count": 4
+    },
+    {
+      "query": "caused",
+      "count": 4
+    },
+    {
+      "query": "center",
+      "count": 3
+    },
+    {
+      "query": "centralize",
+      "count": 2
+    },
+    {
+      "query": "challenge",
+      "count": 31
+    },
+    {
+      "query": "challenges",
+      "count": 31
+    },
+    {
+      "query": "changed",
+      "count": 1
+    },
+    {
+      "query": "chapter",
+      "count": 20
+    },
+    {
+      "query": "characteristics",
+      "count": 2
+    },
+    {
+      "query": "chat",
+      "count": 1
+    },
+    {
+      "query": "check",
+      "count": 2
+    },
+    {
+      "query": "checking",
+      "count": 2
+    },
+    {
+      "query": "checksum",
+      "count": 2
+    },
+    {
+      "query": "choice",
+      "count": 1
+    },
+    {
+      "query": "chunks",
+      "count": 2
+    },
+    {
+      "query": "circuit",
+      "count": 13
+    },
+    {
+      "query": "cisco's",
+      "count": 0
+    },
+    {
+      "query": "civil",
+      "count": 1
+    },
+    {
+      "query": "clarified",
+      "count": 2
+    },
+    {
+      "query": "clarify",
+      "count": 2
+    },
+    {
+      "query": "clean",
+      "count": 3
+    },
+    {
+      "query": "cleaning",
+      "count": 3
+    },
+    {
+      "query": "client",
+      "count": 5
+    },
+    {
+      "query": "cloud",
+      "count": 11
+    },
+    {
+      "query": "cloud's",
+      "count": 6
+    },
+    {
+      "query": "coffee",
+      "count": 4
+    },
+    {
+      "query": "collaboration",
+      "count": 2
+    },
+    {
+      "query": "collapses",
+      "count": 1
+    },
+    {
+      "query": "combine",
+      "count": 4
+    },
+    {
+      "query": "combined",
+      "count": 4
+    },
+    {
+      "query": "combines",
+      "count": 4
+    },
+    {
+      "query": "come",
+      "count": 4
+    },
+    {
+      "query": "comes",
+      "count": 4
+    },
+    {
+      "query": "commerce",
+      "count": 3
+    },
+    {
+      "query": "commission",
+      "count": 1
+    },
+    {
+      "query": "common",
+      "count": 4
+    },
+    {
+      "query": "communicate",
+      "count": 69
+    },
+    {
+      "query": "communicated",
+      "count": 69
+    },
+    {
+      "query": "communicating",
+      "count": 69
+    },
+    {
+      "query": "communication",
+      "count": 69
+    },
+    {
+      "query": "communications",
+      "count": 69
+    },
+    {
+      "query": "community",
+      "count": 69
+    },
+    {
+      "query": "compare",
+      "count": 3
+    },
+    {
+      "query": "compares",
+      "count": 3
+    },
+    {
+      "query": "comparison",
+      "count": 2
+    },
+    {
+      "query": "component",
+      "count": 4
+    },
+    {
+      "query": "components",
+      "count": 4
+    },
+    {
+      "query": "computer",
+      "count": 20
+    },
+    {
+      "query": "computers",
+      "count": 20
+    },
+    {
+      "query": "computing",
+      "count": 20
+    },
+    {
+      "query": "concepts",
+      "count": 12
+    },
+    {
+      "query": "conferences",
+      "count": 2
+    },
+    {
+      "query": "conferencing",
+      "count": 2
+    },
+    {
+      "query": "configuration",
+      "count": 2
+    },
+    {
+      "query": "configured",
+      "count": 2
+    },
+    {
+      "query": "connect",
+      "count": 38
+    },
+    {
+      "query": "connected",
+      "count": 38
+    },
+    {
+      "query": "connecting",
+      "count": 38
+    },
+    {
+      "query": "connection",
+      "count": 38
+    },
+    {
+      "query": "connections",
+      "count": 38
+    },
+    {
+      "query": "connectivity",
+      "count": 38
+    },
+    {
+      "query": "connects",
+      "count": 38
+    },
+    {
+      "query": "constantly",
+      "count": 3
+    },
+    {
+      "query": "containers",
+      "count": 4
+    },
+    {
+      "query": "contrast",
+      "count": 2
+    },
+    {
+      "query": "controller",
+      "count": 6
+    },
+    {
+      "query": "controls",
+      "count": 6
+    },
+    {
+      "query": "convergence",
+      "count": 4
+    },
+    {
+      "query": "corporations",
+      "count": 2
+    },
+    {
+      "query": "corrupted",
+      "count": 2
+    },
+    {
+      "query": "could",
+      "count": 0
+    },
+    {
+      "query": "couple",
+      "count": 2
+    },
+    {
+      "query": "course",
+      "count": 16
+    },
+    {
+      "query": "cover",
+      "count": 7
+    },
+    {
+      "query": "covered",
+      "count": 7
+    },
+    {
+      "query": "covers",
+      "count": 7
+    },
+    {
+      "query": "cp",
+      "count": 1
+    },
+    {
+      "query": "crowd",
+      "count": 1
+    },
+    {
+      "query": "cup",
+      "count": 2
+    },
+    {
+      "query": "customer",
+      "count": 7
+    },
+    {
+      "query": "cut",
+      "count": 2
+    },
+    {
+      "query": "cycle",
+      "count": 3
+    },
+    {
+      "query": "data",
+      "count": 21
+    },
+    {
+      "query": "date",
+      "count": 1
+    },
+    {
+      "query": "days",
+      "count": 1
+    },
+    {
+      "query": "decision",
+      "count": 9
+    },
+    {
+      "query": "decisions",
+      "count": 9
+    },
+    {
+      "query": "deck",
+      "count": 1
+    },
+    {
+      "query": "deep",
+      "count": 4
+    },
+    {
+      "query": "define",
+      "count": 8
+    },
+    {
+      "query": "defining",
+      "count": 8
+    },
+    {
+      "query": "deliver",
+      "count": 2
+    },
+    {
+      "query": "deliverables",
+      "count": 2
+    },
+    {
+      "query": "delivery",
+      "count": 3
+    },
+    {
+      "query": "departments",
+      "count": 4
+    },
+    {
+      "query": "describe",
+      "count": 4
+    },
+    {
+      "query": "describes",
+      "count": 4
+    },
+    {
+      "query": "designed",
+      "count": 3
+    },
+    {
+      "query": "destination",
+      "count": 7
+    },
+    {
+      "query": "develop",
+      "count": 4
+    },
+    {
+      "query": "device",
+      "count": 28
+    },
+    {
+      "query": "devices",
+      "count": 28
+    },
+    {
+      "query": "dhcp",
+      "count": 2
+    },
+    {
+      "query": "diagram",
+      "count": 3
+    },
+    {
+      "query": "did",
+      "count": 2
+    },
+    {
+      "query": "didn't",
+      "count": 1
+    },
+    {
+      "query": "differ",
+      "count": 9
+    },
+    {
+      "query": "different",
+      "count": 9
+    },
+    {
+      "query": "digital",
+      "count": 6
+    },
+    {
+      "query": "directly",
+      "count": 2
+    },
+    {
+      "query": "disconnected",
+      "count": 2
+    },
+    {
+      "query": "discussed",
+      "count": 1
+    },
+    {
+      "query": "display",
+      "count": 1
+    },
+    {
+      "query": "dmz",
+      "count": 3
+    },
+    {
+      "query": "dns",
+      "count": 2
+    },
+    {
+      "query": "do",
+      "count": 9
+    },
+    {
+      "query": "does",
+      "count": 4
+    },
+    {
+      "query": "doing",
+      "count": 9
+    },
+    {
+      "query": "domain",
+      "count": 1
+    },
+    {
+      "query": "don't",
+      "count": 4
+    },
+    {
+      "query": "doors",
+      "count": 1
+    },
+    {
+      "query": "down",
+      "count": 1
+    },
+    {
+      "query": "dropped",
+      "count": 2
+    },
+    {
+      "query": "dynamic",
+      "count": 3
+    },
+    {
+      "query": "dynamics",
+      "count": 3
+    },
+    {
+      "query": "e",
+      "count": 5
+    },
+    {
+      "query": "each",
+      "count": 3
+    },
+    {
+      "query": "efficient",
+      "count": 3
+    },
+    {
+      "query": "either",
+      "count": 5
+    },
+    {
+      "query": "electricity",
+      "count": 1
+    },
+    {
+      "query": "email",
+      "count": 4
+    },
+    {
+      "query": "emails",
+      "count": 4
+    },
+    {
+      "query": "end",
+      "count": 1
+    },
+    {
+      "query": "endpoints",
+      "count": 3
+    },
+    {
+      "query": "enterprise",
+      "count": 8
+    },
+    {
+      "query": "entrance",
+      "count": 1
+    },
+    {
+      "query": "environments",
+      "count": 2
+    },
+    {
+      "query": "essentially",
+      "count": 2
+    },
+    {
+      "query": "ethernet",
+      "count": 13
+    },
+    {
+      "query": "every",
+      "count": 3
+    },
+    {
+      "query": "everybody",
+      "count": 9
+    },
+    {
+      "query": "everybody's",
+      "count": 5
+    },
+    {
+      "query": "everything",
+      "count": 5
+    },
+    {
+      "query": "evolution",
+      "count": 9
+    },
+    {
+      "query": "examine",
+      "count": 11
+    },
+    {
+      "query": "example",
+      "count": 9
+    },
+    {
+      "query": "examples",
+      "count": 9
+    },
+    {
+      "query": "excuse",
+      "count": 1
+    },
+    {
+      "query": "expand",
+      "count": 2
+    },
+    {
+      "query": "expectations",
+      "count": 2
+    },
+    {
+      "query": "explain",
+      "count": 7
+    },
+    {
+      "query": "explains",
+      "count": 7
+    },
+    {
+      "query": "extra",
+      "count": 1
+    },
+    {
+      "query": "extranet",
+      "count": 1
+    },
+    {
+      "query": "face",
+      "count": 4
+    },
+    {
+      "query": "facebook",
+      "count": 2
+    },
+    {
+      "query": "family",
+      "count": 4
+    },
+    {
+      "query": "far",
+      "count": 2
+    },
+    {
+      "query": "fast",
+      "count": 1
+    },
+    {
+      "query": "faster",
+      "count": 1
+    },
+    {
+      "query": "faulty",
+      "count": 1
+    },
+    {
+      "query": "faxing",
+      "count": 2
+    },
+    {
+      "query": "figure",
+      "count": 16
+    },
+    {
+      "query": "filtering",
+      "count": 3
+    },
+    {
+      "query": "final",
+      "count": 1
+    },
+    {
+      "query": "firewall",
+      "count": 6
+    },
+    {
+      "query": "firewalls",
+      "count": 6
+    },
+    {
+      "query": "five",
+      "count": 1
+    },
+    {
+      "query": "fixes",
+      "count": 2
+    },
+    {
+      "query": "flexible",
+      "count": 3
+    },
+    {
+      "query": "flow",
+      "count": 3
+    },
+    {
+      "query": "focused",
+      "count": 2
+    },
+    {
+      "query": "follow",
+      "count": 1
+    },
+    {
+      "query": "fool",
+      "count": 1
+    },
+    {
+      "query": "for",
+      "count": 38
+    },
+    {
+      "query": "forced",
+      "count": 1
+    },
+    {
+      "query": "form",
+      "count": 1
+    },
+    {
+      "query": "formulate",
+      "count": 2
+    },
+    {
+      "query": "forward",
+      "count": 15
+    },
+    {
+      "query": "forwarding",
+      "count": 15
+    },
+    {
+      "query": "forwards",
+      "count": 15
+    },
+    {
+      "query": "four",
+      "count": 2
+    },
+    {
+      "query": "fragments",
+      "count": 2
+    },
+    {
+      "query": "frames",
+      "count": 9
+    },
+    {
+      "query": "friend",
+      "count": 1
+    },
+    {
+      "query": "from",
+      "count": 9
+    },
+    {
+      "query": "ftp",
+      "count": 3
+    },
+    {
+      "query": "full",
+      "count": 4
+    },
+    {
+      "query": "fully",
+      "count": 3
+    },
+    {
+      "query": "functionality",
+      "count": 5
+    },
+    {
+      "query": "gain",
+      "count": 2
+    },
+    {
+      "query": "gateway",
+      "count": 3
+    },
+    {
+      "query": "get",
+      "count": 10
+    },
+    {
+      "query": "getting",
+      "count": 10
+    },
+    {
+      "query": "gives",
+      "count": 1
+    },
+    {
+      "query": "go",
+      "count": 49
+    },
+    {
+      "query": "goes",
+      "count": 7
+    },
+    {
+      "query": "going",
+      "count": 49
+    },
+    {
+      "query": "gone",
+      "count": 1
+    },
+    {
+      "query": "gonna",
+      "count": 0
+    },
+    {
+      "query": "good",
+      "count": 8
+    },
+    {
+      "query": "google",
+      "count": 1
+    },
+    {
+      "query": "googled",
+      "count": 1
+    },
+    {
+      "query": "got",
+      "count": 4
+    },
+    {
+      "query": "gotten",
+      "count": 1
+    },
+    {
+      "query": "grip",
+      "count": 1
+    },
+    {
+      "query": "group",
+      "count": 0
+    },
+    {
+      "query": "guarantees",
+      "count": 2
+    },
+    {
+      "query": "guess",
+      "count": 1
+    },
+    {
+      "query": "had",
+      "count": 2
+    },
+    {
+      "query": "handle",
+      "count": 5
+    },
+    {
+      "query": "handles",
+      "count": 5
+    },
+    {
+      "query": "hangs",
+      "count": 2
+    },
+    {
+      "query": "happening",
+      "count": 1
+    },
+    {
+      "query": "hardware",
+      "count": 1
+    },
+    {
+      "query": "has",
+      "count": 13
+    },
+    {
+      "query": "have",
+      "count": 38
+    },
+    {
+      "query": "he",
+      "count": 2
+    },
+    {
+      "query": "he's",
+      "count": 1
+    },
+    {
+      "query": "hear",
+      "count": 1
+    },
+    {
+      "query": "heard",
+      "count": 1
+    },
+    {
+      "query": "hears",
+      "count": 1
+    },
+    {
+      "query": "hello",
+      "count": 1
+    },
+    {
+      "query": "helped",
+      "count": 1
+    },
+    {
+      "query": "her",
+      "count": 2
+    },
+    {
+      "query": "here",
+      "count": 3
+    },
+    {
+      "query": "hey",
+      "count": 1
+    },
+    {
+      "query": "highest",
+      "count": 1
+    },
+    {
+      "query": "highly",
+      "count": 1
+    },
+    {
+      "query": "hit",
+      "count": 1
+    },
+    {
+      "query": "host",
+      "count": 7
+    },
+    {
+      "query": "hosted",
+      "count": 7
+    },
+    {
+      "query": "hosting",
+      "count": 7
+    },
+    {
+      "query": "how",
+      "count": 46
+    },
+    {
+      "query": "http",
+      "count": 2
+    },
+    {
+      "query": "hub",
+      "count": 5
+    },
+    {
+      "query": "hybrid",
+      "count": 3
+    },
+    {
+      "query": "hyper",
+      "count": 2
+    },
+    {
+      "query": "hyperconnected",
+      "count": 5
+    },
+    {
+      "query": "i",
+      "count": 28
+    },
+    {
+      "query": "i'm",
+      "count": 16
+    },
+    {
+      "query": "i've",
+      "count": 1
+    },
+    {
+      "query": "icmp",
+      "count": 2
+    },
+    {
+      "query": "identification",
+      "count": 2
+    },
+    {
+      "query": "identified",
+      "count": 4
+    },
+    {
+      "query": "identifies",
+      "count": 4
+    },
+    {
+      "query": "identify",
+      "count": 4
+    },
+    {
+      "query": "if",
+      "count": 7
+    },
+    {
+      "query": "ignore",
+      "count": 1
+    },
+    {
+      "query": "impact",
+      "count": 2
+    },
+    {
+      "query": "implementing",
+      "count": 2
+    },
+    {
+      "query": "important",
+      "count": 3
+    },
+    {
+      "query": "improve",
+      "count": 2
+    },
+    {
+      "query": "in",
+      "count": 34
+    },
+    {
+      "query": "increase",
+      "count": 5
+    },
+    {
+      "query": "increased",
+      "count": 5
+    },
+    {
+      "query": "individual",
+      "count": 2
+    },
+    {
+      "query": "industry",
+      "count": 4
+    },
+    {
+      "query": "inform",
+      "count": 6
+    },
+    {
+      "query": "informants",
+      "count": 6
+    },
+    {
+      "query": "information",
+      "count": 6
+    },
+    {
+      "query": "infrastructure",
+      "count": 4
+    },
+    {
+      "query": "instagram",
+      "count": 2
+    },
+    {
+      "query": "instant",
+      "count": 4
+    },
+    {
+      "query": "instead",
+      "count": 2
+    },
+    {
+      "query": "interact",
+      "count": 5
+    },
+    {
+      "query": "interacts",
+      "count": 5
+    },
+    {
+      "query": "interconnected",
+      "count": 3
+    },
+    {
+      "query": "interface",
+      "count": 2
+    },
+    {
+      "query": "internal",
+      "count": 4
+    },
+    {
+      "query": "internet",
+      "count": 27
+    },
+    {
+      "query": "into",
+      "count": 20
+    },
+    {
+      "query": "intranet",
+      "count": 3
+    },
+    {
+      "query": "ip",
+      "count": 52
+    },
+    {
+      "query": "is",
+      "count": 71
+    },
+    {
+      "query": "issues",
+      "count": 2
+    },
+    {
+      "query": "it",
+      "count": 60
+    },
+    {
+      "query": "it's",
+      "count": 18
+    },
+    {
+      "query": "its",
+      "count": 60
+    },
+    {
+      "query": "jump",
+      "count": 1
+    },
+    {
+      "query": "just",
+      "count": 9
+    },
+    {
+      "query": "keep",
+      "count": 9
+    },
+    {
+      "query": "keeps",
+      "count": 9
+    },
+    {
+      "query": "key",
+      "count": 11
+    },
+    {
+      "query": "kind",
+      "count": 6
+    },
+    {
+      "query": "know",
+      "count": 21
+    },
+    {
+      "query": "knowing",
+      "count": 21
+    },
+    {
+      "query": "knows",
+      "count": 21
+    },
+    {
+      "query": "l",
+      "count": 0
+    },
+    {
+      "query": "lan",
+      "count": 8
+    },
+    {
+      "query": "land",
+      "count": 1
+    },
+    {
+      "query": "landline",
+      "count": 3
+    },
+    {
+      "query": "lane",
+      "count": 0
+    },
+    {
+      "query": "large",
+      "count": 2
+    },
+    {
+      "query": "last",
+      "count": 1
+    },
+    {
+      "query": "layer",
+      "count": 53
+    },
+    {
+      "query": "layers",
+      "count": 53
+    },
+    {
+      "query": "layout",
+      "count": 3
+    },
+    {
+      "query": "learn",
+      "count": 30
+    },
+    {
+      "query": "learned",
+      "count": 30
+    },
+    {
+      "query": "learning",
+      "count": 30
+    },
+    {
+      "query": "legere",
+      "count": 1
+    },
+    {
+      "query": "length",
+      "count": 1
+    },
+    {
+      "query": "less",
+      "count": 2
+    },
+    {
+      "query": "let's",
+      "count": 4
+    },
+    {
+      "query": "letter",
+      "count": 1
+    },
+    {
+      "query": "level",
+      "count": 1
+    },
+    {
+      "query": "licensed",
+      "count": 1
+    },
+    {
+      "query": "life",
+      "count": 3
+    },
+    {
+      "query": "like",
+      "count": 5
+    },
+    {
+      "query": "link",
+      "count": 8
+    },
+    {
+      "query": "linkedin",
+      "count": 1
+    },
+    {
+      "query": "local",
+      "count": 6
+    },
+    {
+      "query": "locally",
+      "count": 6
+    },
+    {
+      "query": "logical",
+      "count": 8
+    },
+    {
+      "query": "look",
+      "count": 2
+    },
+    {
+      "query": "loop",
+      "count": 3
+    },
+    {
+      "query": "loops",
+      "count": 3
+    },
+    {
+      "query": "lose",
+      "count": 1
+    },
+    {
+      "query": "lot",
+      "count": 9
+    },
+    {
+      "query": "lsi",
+      "count": 1
+    },
+    {
+      "query": "mac",
+      "count": 16
+    },
+    {
+      "query": "machines",
+      "count": 4
+    },
+    {
+      "query": "made",
+      "count": 1
+    },
+    {
+      "query": "mail",
+      "count": 6
+    },
+    {
+      "query": "maintain",
+      "count": 3
+    },
+    {
+      "query": "make",
+      "count": 17
+    },
+    {
+      "query": "maker",
+      "count": 2
+    },
+    {
+      "query": "makes",
+      "count": 17
+    },
+    {
+      "query": "making",
+      "count": 17
+    },
+    {
+      "query": "male",
+      "count": 1
+    },
+    {
+      "query": "manage",
+      "count": 8
+    },
+    {
+      "query": "manageable",
+      "count": 8
+    },
+    {
+      "query": "management",
+      "count": 8
+    },
+    {
+      "query": "mandatory",
+      "count": 1
+    },
+    {
+      "query": "many",
+      "count": 4
+    },
+    {
+      "query": "map",
+      "count": 14
+    },
+    {
+      "query": "mapped",
+      "count": 14
+    },
+    {
+      "query": "maps",
+      "count": 14
+    },
+    {
+      "query": "mass",
+      "count": 1
+    },
+    {
+      "query": "match",
+      "count": 1
+    },
+    {
+      "query": "may",
+      "count": 2
+    },
+    {
+      "query": "maybe",
+      "count": 1
+    },
+    {
+      "query": "mcandrews",
+      "count": 1
+    },
+    {
+      "query": "me",
+      "count": 5
+    },
+    {
+      "query": "mean",
+      "count": 1
+    },
+    {
+      "query": "meant",
+      "count": 2
+    },
+    {
+      "query": "media",
+      "count": 10
+    },
+    {
+      "query": "medium",
+      "count": 3
+    },
+    {
+      "query": "meet",
+      "count": 4
+    },
+    {
+      "query": "meeting",
+      "count": 4
+    },
+    {
+      "query": "mesh",
+      "count": 4
+    },
+    {
+      "query": "message",
+      "count": 18
+    },
+    {
+      "query": "messages",
+      "count": 18
+    },
+    {
+      "query": "messaging",
+      "count": 18
+    },
+    {
+      "query": "methods",
+      "count": 6
+    },
+    {
+      "query": "minimize",
+      "count": 3
+    },
+    {
+      "query": "mobile",
+      "count": 3
+    },
+    {
+      "query": "model",
+      "count": 27
+    },
+    {
+      "query": "models",
+      "count": 27
+    },
+    {
+      "query": "modem",
+      "count": 2
+    },
+    {
+      "query": "monitor",
+      "count": 2
+    },
+    {
+      "query": "monolayers",
+      "count": 1
+    },
+    {
+      "query": "months",
+      "count": 1
+    },
+    {
+      "query": "more",
+      "count": 13
+    },
+    {
+      "query": "most",
+      "count": 5
+    },
+    {
+      "query": "mostly",
+      "count": 1
+    },
+    {
+      "query": "move",
+      "count": 3
+    },
+    {
+      "query": "moved",
+      "count": 3
+    },
+    {
+      "query": "much",
+      "count": 4
+    },
+    {
+      "query": "multiple",
+      "count": 9
+    },
+    {
+      "query": "must",
+      "count": 4
+    },
+    {
+      "query": "my",
+      "count": 3
+    },
+    {
+      "query": "necessarily",
+      "count": 1
+    },
+    {
+      "query": "need",
+      "count": 17
+    },
+    {
+      "query": "needed",
+      "count": 17
+    },
+    {
+      "query": "needs",
+      "count": 17
+    },
+    {
+      "query": "net",
+      "count": 3
+    },
+    {
+      "query": "nets",
+      "count": 3
+    },
+    {
+      "query": "network",
+      "count": 115
+    },
+    {
+      "query": "networked",
+      "count": 115
+    },
+    {
+      "query": "networking",
+      "count": 115
+    },
+    {
+      "query": "networks",
+      "count": 115
+    },
+    {
+      "query": "new",
+      "count": 3
+    },
+    {
+      "query": "nice",
+      "count": 3
+    },
+    {
+      "query": "no",
+      "count": 0
+    },
+    {
+      "query": "node",
+      "count": 8
+    },
+    {
+      "query": "non",
+      "count": 1
+    },
+    {
+      "query": "nonrefundable",
+      "count": 1
+    },
+    {
+      "query": "not",
+      "count": 9
+    },
+    {
+      "query": "now",
+      "count": 4
+    },
+    {
+      "query": "objective",
+      "count": 8
+    },
+    {
+      "query": "obviously",
+      "count": 5
+    },
+    {
+      "query": "ocr",
+      "count": 1
+    },
+    {
+      "query": "of",
+      "count": 112
+    },
+    {
+      "query": "off",
+      "count": 5
+    },
+    {
+      "query": "offers",
+      "count": 2
+    },
+    {
+      "query": "office",
+      "count": 3
+    },
+    {
+      "query": "offsite",
+      "count": 2
+    },
+    {
+      "query": "old",
+      "count": 2
+    },
+    {
+      "query": "on",
+      "count": 57
+    },
+    {
+      "query": "once",
+      "count": 10
+    },
+    {
+      "query": "one",
+      "count": 57
+    },
+    {
+      "query": "one's",
+      "count": 6
+    },
+    {
+      "query": "only",
+      "count": 9
+    },
+    {
+      "query": "operate",
+      "count": 15
+    },
+    {
+      "query": "operated",
+      "count": 15
+    },
+    {
+      "query": "operates",
+      "count": 15
+    },
+    {
+      "query": "operations",
+      "count": 15
+    },
+    {
+      "query": "or",
+      "count": 26
+    },
+    {
+      "query": "organization's",
+      "count": 10
+    },
+    {
+      "query": "organizational",
+      "count": 2
+    },
+    {
+      "query": "organizations",
+      "count": 13
+    },
+    {
+      "query": "organized",
+      "count": 13
+    },
+    {
+      "query": "osai",
+      "count": 7
+    },
+    {
+      "query": "osi",
+      "count": 8
+    },
+    {
+      "query": "other",
+      "count": 3
+    },
+    {
+      "query": "our",
+      "count": 2
+    },
+    {
+      "query": "out",
+      "count": 5
+    },
+    {
+      "query": "outside",
+      "count": 3
+    },
+    {
+      "query": "over",
+      "count": 7
+    },
+    {
+      "query": "overnight",
+      "count": 0
+    },
+    {
+      "query": "oversight",
+      "count": 1
+    },
+    {
+      "query": "overview",
+      "count": 2
+    },
+    {
+      "query": "overwhelming",
+      "count": 1
+    },
+    {
+      "query": "own",
+      "count": 2
+    },
+    {
+      "query": "p",
+      "count": 2
+    },
+    {
+      "query": "package",
+      "count": 1
+    },
+    {
+      "query": "packet",
+      "count": 24
+    },
+    {
+      "query": "packets",
+      "count": 24
+    },
+    {
+      "query": "pandemic",
+      "count": 1
+    },
+    {
+      "query": "parents",
+      "count": 1
+    },
+    {
+      "query": "partial",
+      "count": 3
+    },
+    {
+      "query": "pass",
+      "count": 1
+    },
+    {
+      "query": "passed",
+      "count": 1
+    },
+    {
+      "query": "passes",
+      "count": 1
+    },
+    {
+      "query": "past",
+      "count": 1
+    },
+    {
+      "query": "path",
+      "count": 7
+    },
+    {
+      "query": "paths",
+      "count": 7
+    },
+    {
+      "query": "pay",
+      "count": 1
+    },
+    {
+      "query": "peer",
+      "count": 2
+    },
+    {
+      "query": "people",
+      "count": 7
+    },
+    {
+      "query": "personally",
+      "count": 2
+    },
+    {
+      "query": "phone",
+      "count": 2
+    },
+    {
+      "query": "physical",
+      "count": 19
+    },
+    {
+      "query": "physically",
+      "count": 19
+    },
+    {
+      "query": "physicals",
+      "count": 19
+    },
+    {
+      "query": "picture",
+      "count": 2
+    },
+    {
+      "query": "piece",
+      "count": 1
+    },
+    {
+      "query": "pii",
+      "count": 1
+    },
+    {
+      "query": "ping",
+      "count": 0
+    },
+    {
+      "query": "plain",
+      "count": 2
+    },
+    {
+      "query": "playing",
+      "count": 1
+    },
+    {
+      "query": "plugged",
+      "count": 1
+    },
+    {
+      "query": "plus",
+      "count": 1
+    },
+    {
+      "query": "point",
+      "count": 6
+    },
+    {
+      "query": "points",
+      "count": 6
+    },
+    {
+      "query": "pop3",
+      "count": 3
+    },
+    {
+      "query": "popular",
+      "count": 2
+    },
+    {
+      "query": "port",
+      "count": 6
+    },
+    {
+      "query": "porter",
+      "count": 1
+    },
+    {
+      "query": "ports",
+      "count": 6
+    },
+    {
+      "query": "possible",
+      "count": 2
+    },
+    {
+      "query": "power",
+      "count": 6
+    },
+    {
+      "query": "ppp",
+      "count": 3
+    },
+    {
+      "query": "presence",
+      "count": 3
+    },
+    {
+      "query": "presentation",
+      "count": 6
+    },
+    {
+      "query": "presented",
+      "count": 6
+    },
+    {
+      "query": "pretty",
+      "count": 3
+    },
+    {
+      "query": "prevents",
+      "count": 2
+    },
+    {
+      "query": "private",
+      "count": 7
+    },
+    {
+      "query": "probably",
+      "count": 1
+    },
+    {
+      "query": "problem",
+      "count": 4
+    },
+    {
+      "query": "process",
+      "count": 6
+    },
+    {
+      "query": "processes",
+      "count": 6
+    },
+    {
+      "query": "productivity",
+      "count": 2
+    },
+    {
+      "query": "project",
+      "count": 2
+    },
+    {
+      "query": "promotes",
+      "count": 2
+    },
+    {
+      "query": "protocol",
+      "count": 28
+    },
+    {
+      "query": "protocols",
+      "count": 28
+    },
+    {
+      "query": "provide",
+      "count": 11
+    },
+    {
+      "query": "provided",
+      "count": 11
+    },
+    {
+      "query": "provider",
+      "count": 11
+    },
+    {
+      "query": "provides",
+      "count": 11
+    },
+    {
+      "query": "providing",
+      "count": 11
+    },
+    {
+      "query": "provisioning",
+      "count": 2
+    },
+    {
+      "query": "public",
+      "count": 5
+    },
+    {
+      "query": "put",
+      "count": 2
+    },
+    {
+      "query": "quality",
+      "count": 1
+    },
+    {
+      "query": "questions",
+      "count": 3
+    },
+    {
+      "query": "rarely",
+      "count": 1
+    },
+    {
+      "query": "read",
+      "count": 5
+    },
+    {
+      "query": "real",
+      "count": 8
+    },
+    {
+      "query": "really",
+      "count": 6
+    },
+    {
+      "query": "reassembled",
+      "count": 2
+    },
+    {
+      "query": "receive",
+      "count": 10
+    },
+    {
+      "query": "received",
+      "count": 10
+    },
+    {
+      "query": "receives",
+      "count": 10
+    },
+    {
+      "query": "receiving",
+      "count": 10
+    },
+    {
+      "query": "redesign",
+      "count": 1
+    },
+    {
+      "query": "reduce",
+      "count": 2
+    },
+    {
+      "query": "reduced",
+      "count": 2
+    },
+    {
+      "query": "redundancy",
+      "count": 3
+    },
+    {
+      "query": "reference",
+      "count": 23
+    },
+    {
+      "query": "regrettable",
+      "count": 1
+    },
+    {
+      "query": "reliable",
+      "count": 2
+    },
+    {
+      "query": "rely",
+      "count": 2
+    },
+    {
+      "query": "reminders",
+      "count": 2
+    },
+    {
+      "query": "remote",
+      "count": 6
+    },
+    {
+      "query": "remove",
+      "count": 1
+    },
+    {
+      "query": "repeater",
+      "count": 3
+    },
+    {
+      "query": "represents",
+      "count": 2
+    },
+    {
+      "query": "request",
+      "count": 3
+    },
+    {
+      "query": "requests",
+      "count": 3
+    },
+    {
+      "query": "required",
+      "count": 19
+    },
+    {
+      "query": "requirements",
+      "count": 19
+    },
+    {
+      "query": "reset",
+      "count": 2
+    },
+    {
+      "query": "resiliency",
+      "count": 7
+    },
+    {
+      "query": "resolve",
+      "count": 2
+    },
+    {
+      "query": "restrict",
+      "count": 1
+    },
+    {
+      "query": "retention",
+      "count": 2
+    },
+    {
+      "query": "reveal",
+      "count": 1
+    },
+    {
+      "query": "review",
+      "count": 1
+    },
+    {
+      "query": "rid",
+      "count": 2
+    },
+    {
+      "query": "right",
+      "count": 34
+    },
+    {
+      "query": "rights",
+      "count": 34
+    },
+    {
+      "query": "robert",
+      "count": 1
+    },
+    {
+      "query": "root",
+      "count": 0
+    },
+    {
+      "query": "routable",
+      "count": 1
+    },
+    {
+      "query": "route",
+      "count": 16
+    },
+    {
+      "query": "routed",
+      "count": 16
+    },
+    {
+      "query": "router",
+      "count": 15
+    },
+    {
+      "query": "routers",
+      "count": 15
+    },
+    {
+      "query": "routes",
+      "count": 16
+    },
+    {
+      "query": "routing",
+      "count": 16
+    },
+    {
+      "query": "run",
+      "count": 6
+    },
+    {
+      "query": "running",
+      "count": 6
+    },
+    {
+      "query": "said",
+      "count": 2
+    },
+    {
+      "query": "sales",
+      "count": 3
+    },
+    {
+      "query": "same",
+      "count": 9
+    },
+    {
+      "query": "satisfaction",
+      "count": 2
+    },
+    {
+      "query": "say",
+      "count": 4
+    },
+    {
+      "query": "says",
+      "count": 4
+    },
+    {
+      "query": "scandal",
+      "count": 1
+    },
+    {
+      "query": "screen",
+      "count": 0
+    },
+    {
+      "query": "sector",
+      "count": 4
+    },
+    {
+      "query": "secure",
+      "count": 8
+    },
+    {
+      "query": "see",
+      "count": 5
+    },
+    {
+      "query": "seems",
+      "count": 1
+    },
+    {
+      "query": "segmentation",
+      "count": 3
+    },
+    {
+      "query": "send",
+      "count": 8
+    },
+    {
+      "query": "sending",
+      "count": 8
+    },
+    {
+      "query": "sent",
+      "count": 2
+    },
+    {
+      "query": "separately",
+      "count": 2
+    },
+    {
+      "query": "server",
+      "count": 16
+    },
+    {
+      "query": "servers",
+      "count": 16
+    },
+    {
+      "query": "service",
+      "count": 14
+    },
+    {
+      "query": "services",
+      "count": 14
+    },
+    {
+      "query": "session",
+      "count": 5
+    },
+    {
+      "query": "set",
+      "count": 3
+    },
+    {
+      "query": "sets",
+      "count": 3
+    },
+    {
+      "query": "seven",
+      "count": 2
+    },
+    {
+      "query": "seventy",
+      "count": 0
+    },
+    {
+      "query": "she",
+      "count": 1
+    },
+    {
+      "query": "shorten",
+      "count": 1
+    },
+    {
+      "query": "show",
+      "count": 7
+    },
+    {
+      "query": "shows",
+      "count": 7
+    },
+    {
+      "query": "sign",
+      "count": 1
+    },
+    {
+      "query": "similar",
+      "count": 1
+    },
+    {
+      "query": "simple",
+      "count": 3
+    },
+    {
+      "query": "sits",
+      "count": 1
+    },
+    {
+      "query": "six",
+      "count": 3
+    },
+    {
+      "query": "skip",
+      "count": 1
+    },
+    {
+      "query": "slapping",
+      "count": 1
+    },
+    {
+      "query": "slash",
+      "count": 0
+    },
+    {
+      "query": "slayer",
+      "count": 1
+    },
+    {
+      "query": "slide",
+      "count": 17
+    },
+    {
+      "query": "slides",
+      "count": 17
+    },
+    {
+      "query": "smaller",
+      "count": 2
+    },
+    {
+      "query": "smart",
+      "count": 1
+    },
+    {
+      "query": "smartphone",
+      "count": 6
+    },
+    {
+      "query": "smartphones",
+      "count": 6
+    },
+    {
+      "query": "sms",
+      "count": 0
+    },
+    {
+      "query": "smtp",
+      "count": 2
+    },
+    {
+      "query": "snail",
+      "count": 6
+    },
+    {
+      "query": "so",
+      "count": 91
+    },
+    {
+      "query": "social",
+      "count": 7
+    },
+    {
+      "query": "software",
+      "count": 6
+    },
+    {
+      "query": "solution",
+      "count": 5
+    },
+    {
+      "query": "solutions",
+      "count": 5
+    },
+    {
+      "query": "solve",
+      "count": 17
+    },
+    {
+      "query": "solved",
+      "count": 17
+    },
+    {
+      "query": "solves",
+      "count": 17
+    },
+    {
+      "query": "solving",
+      "count": 17
+    },
+    {
+      "query": "some",
+      "count": 9
+    },
+    {
+      "query": "something",
+      "count": 1
+    },
+    {
+      "query": "sometimes",
+      "count": 1
+    },
+    {
+      "query": "somewhere",
+      "count": 1
+    },
+    {
+      "query": "sort",
+      "count": 2
+    },
+    {
+      "query": "sounds",
+      "count": 1
+    },
+    {
+      "query": "source",
+      "count": 2
+    },
+    {
+      "query": "spend",
+      "count": 0
+    },
+    {
+      "query": "spent",
+      "count": 1
+    },
+    {
+      "query": "split",
+      "count": 2
+    },
+    {
+      "query": "stamp",
+      "count": 1
+    },
+    {
+      "query": "stand",
+      "count": 1
+    },
+    {
+      "query": "standard",
+      "count": 2
+    },
+    {
+      "query": "start",
+      "count": 6
+    },
+    {
+      "query": "static",
+      "count": 2
+    },
+    {
+      "query": "stepped",
+      "count": 2
+    },
+    {
+      "query": "still",
+      "count": 0
+    },
+    {
+      "query": "storage",
+      "count": 2
+    },
+    {
+      "query": "store",
+      "count": 5
+    },
+    {
+      "query": "stored",
+      "count": 5
+    },
+    {
+      "query": "storm",
+      "count": 1
+    },
+    {
+      "query": "storms",
+      "count": 1
+    },
+    {
+      "query": "straightforward",
+      "count": 1
+    },
+    {
+      "query": "stream",
+      "count": 3
+    },
+    {
+      "query": "streaming",
+      "count": 3
+    },
+    {
+      "query": "streamline",
+      "count": 2
+    },
+    {
+      "query": "strictly",
+      "count": 1
+    },
+    {
+      "query": "stuff",
+      "count": 1
+    },
+    {
+      "query": "subnets",
+      "count": 1
+    },
+    {
+      "query": "such",
+      "count": 3
+    },
+    {
+      "query": "suite",
+      "count": 10
+    },
+    {
+      "query": "summary",
+      "count": 4
+    },
+    {
+      "query": "summer",
+      "count": 1
+    },
+    {
+      "query": "supping",
+      "count": 1
+    },
+    {
+      "query": "support",
+      "count": 11
+    },
+    {
+      "query": "sure",
+      "count": 2
+    },
+    {
+      "query": "surrounding",
+      "count": 1
+    },
+    {
+      "query": "svp",
+      "count": 1
+    },
+    {
+      "query": "sweet",
+      "count": 1
+    },
+    {
+      "query": "switch",
+      "count": 51
+    },
+    {
+      "query": "switched",
+      "count": 51
+    },
+    {
+      "query": "switches",
+      "count": 51
+    },
+    {
+      "query": "switching",
+      "count": 51
+    },
+    {
+      "query": "system",
+      "count": 3
+    },
+    {
+      "query": "t",
+      "count": 2
+    },
+    {
+      "query": "table",
+      "count": 15
+    },
+    {
+      "query": "tables",
+      "count": 15
+    },
+    {
+      "query": "tabling",
+      "count": 15
+    },
+    {
+      "query": "take",
+      "count": 5
+    },
+    {
+      "query": "talk",
+      "count": 3
+    },
+    {
+      "query": "tbi",
+      "count": 2
+    },
+    {
+      "query": "tcb",
+      "count": 2
+    },
+    {
+      "query": "tcp",
+      "count": 26
+    },
+    {
+      "query": "tcpi",
+      "count": 0
+    },
+    {
+      "query": "technical",
+      "count": 4
+    },
+    {
+      "query": "technologies",
+      "count": 15
+    },
+    {
+      "query": "technology",
+      "count": 15
+    },
+    {
+      "query": "teleconferences",
+      "count": 2
+    },
+    {
+      "query": "telegraph",
+      "count": 2
+    },
+    {
+      "query": "telephone",
+      "count": 6
+    },
+    {
+      "query": "telephony",
+      "count": 2
+    },
+    {
+      "query": "telnet",
+      "count": 3
+    },
+    {
+      "query": "test",
+      "count": 2
+    },
+    {
+      "query": "tests",
+      "count": 2
+    },
+    {
+      "query": "text",
+      "count": 4
+    },
+    {
+      "query": "texting",
+      "count": 4
+    },
+    {
+      "query": "tgp",
+      "count": 1
+    },
+    {
+      "query": "than",
+      "count": 4
+    },
+    {
+      "query": "thank",
+      "count": 2
+    },
+    {
+      "query": "that",
+      "count": 87
+    },
+    {
+      "query": "that'll",
+      "count": 2
+    },
+    {
+      "query": "that's",
+      "count": 13
+    },
+    {
+      "query": "the",
+      "count": 165
+    },
+    {
+      "query": "their",
+      "count": 8
+    },
+    {
+      "query": "them",
+      "count": 6
+    },
+    {
+      "query": "then",
+      "count": 25
+    },
+    {
+      "query": "there",
+      "count": 15
+    },
+    {
+      "query": "there's",
+      "count": 6
+    },
+    {
+      "query": "these",
+      "count": 10
+    },
+    {
+      "query": "they",
+      "count": 20
+    },
+    {
+      "query": "they're",
+      "count": 2
+    },
+    {
+      "query": "thing",
+      "count": 15
+    },
+    {
+      "query": "things",
+      "count": 15
+    },
+    {
+      "query": "thirty",
+      "count": 0
+    },
+    {
+      "query": "this",
+      "count": 45
+    },
+    {
+      "query": "those",
+      "count": 6
+    },
+    {
+      "query": "though",
+      "count": 1
+    },
+    {
+      "query": "threatened",
+      "count": 2
+    },
+    {
+      "query": "three",
+      "count": 24
+    },
+    {
+      "query": "through",
+      "count": 10
+    },
+    {
+      "query": "thursday",
+      "count": 1
+    },
+    {
+      "query": "time",
+      "count": 13
+    },
+    {
+      "query": "timelines",
+      "count": 3
+    },
+    {
+      "query": "to",
+      "count": 149
+    },
+    {
+      "query": "today",
+      "count": 8
+    },
+    {
+      "query": "today's",
+      "count": 7
+    },
+    {
+      "query": "together",
+      "count": 2
+    },
+    {
+      "query": "tons",
+      "count": 0
+    },
+    {
+      "query": "too",
+      "count": 5
+    },
+    {
+      "query": "topologies",
+      "count": 19
+    },
+    {
+      "query": "topology",
+      "count": 19
+    },
+    {
+      "query": "touches",
+      "count": 1
+    },
+    {
+      "query": "tough",
+      "count": 2
+    },
+    {
+      "query": "track",
+      "count": 6
+    },
+    {
+      "query": "transfer",
+      "count": 3
+    },
+    {
+      "query": "transform",
+      "count": 13
+    },
+    {
+      "query": "transformation",
+      "count": 13
+    },
+    {
+      "query": "transformed",
+      "count": 13
+    },
+    {
+      "query": "transmission",
+      "count": 2
+    },
+    {
+      "query": "transport",
+      "count": 10
+    },
+    {
+      "query": "tried",
+      "count": 1
+    },
+    {
+      "query": "troubleshooting",
+      "count": 1
+    },
+    {
+      "query": "true",
+      "count": 1
+    },
+    {
+      "query": "try",
+      "count": 5
+    },
+    {
+      "query": "turn",
+      "count": 1
+    },
+    {
+      "query": "twenty",
+      "count": 0
+    },
+    {
+      "query": "two",
+      "count": 24
+    },
+    {
+      "query": "type",
+      "count": 7
+    },
+    {
+      "query": "types",
+      "count": 7
+    },
+    {
+      "query": "typically",
+      "count": 3
+    },
+    {
+      "query": "udp",
+      "count": 3
+    },
+    {
+      "query": "understand",
+      "count": 2
+    },
+    {
+      "query": "unified",
+      "count": 16
+    },
+    {
+      "query": "unique",
+      "count": 2
+    },
+    {
+      "query": "uniquely",
+      "count": 2
+    },
+    {
+      "query": "unplug",
+      "count": 1
+    },
+    {
+      "query": "unplugged",
+      "count": 1
+    },
+    {
+      "query": "until",
+      "count": 1
+    },
+    {
+      "query": "untrusted",
+      "count": 1
+    },
+    {
+      "query": "up",
+      "count": 11
+    },
+    {
+      "query": "updates",
+      "count": 2
+    },
+    {
+      "query": "upgrade",
+      "count": 1
+    },
+    {
+      "query": "us",
+      "count": 25
+    },
+    {
+      "query": "use",
+      "count": 25
+    },
+    {
+      "query": "used",
+      "count": 25
+    },
+    {
+      "query": "users",
+      "count": 6
+    },
+    {
+      "query": "using",
+      "count": 25
+    },
+    {
+      "query": "validate",
+      "count": 2
+    },
+    {
+      "query": "versus",
+      "count": 13
+    },
+    {
+      "query": "very",
+      "count": 4
+    },
+    {
+      "query": "via",
+      "count": 2
+    },
+    {
+      "query": "video",
+      "count": 9
+    },
+    {
+      "query": "vip",
+      "count": 1
+    },
+    {
+      "query": "virtual",
+      "count": 6
+    },
+    {
+      "query": "virtualization",
+      "count": 6
+    },
+    {
+      "query": "vlans",
+      "count": 4
+    },
+    {
+      "query": "voice",
+      "count": 5
+    },
+    {
+      "query": "volumes",
+      "count": 1
+    },
+    {
+      "query": "vpn",
+      "count": 1
+    },
+    {
+      "query": "wait",
+      "count": 1
+    },
+    {
+      "query": "want",
+      "count": 8
+    },
+    {
+      "query": "wanted",
+      "count": 8
+    },
+    {
+      "query": "wants",
+      "count": 8
+    },
+    {
+      "query": "was",
+      "count": 7
+    },
+    {
+      "query": "way",
+      "count": 3
+    },
+    {
+      "query": "we",
+      "count": 24
+    },
+    {
+      "query": "we'll",
+      "count": 16
+    },
+    {
+      "query": "we're",
+      "count": 25
+    },
+    {
+      "query": "web",
+      "count": 11
+    },
+    {
+      "query": "website",
+      "count": 2
+    },
+    {
+      "query": "week",
+      "count": 4
+    },
+    {
+      "query": "weeks",
+      "count": 4
+    },
+    {
+      "query": "welcome",
+      "count": 1
+    },
+    {
+      "query": "well",
+      "count": 7
+    },
+    {
+      "query": "were",
+      "count": 9
+    },
+    {
+      "query": "what",
+      "count": 13
+    },
+    {
+      "query": "what's",
+      "count": 5
+    },
+    {
+      "query": "whatever",
+      "count": 1
+    },
+    {
+      "query": "when",
+      "count": 7
+    },
+    {
+      "query": "where",
+      "count": 20
+    },
+    {
+      "query": "which",
+      "count": 5
+    },
+    {
+      "query": "while",
+      "count": 2
+    },
+    {
+      "query": "who",
+      "count": 1
+    },
+    {
+      "query": "wife",
+      "count": 1
+    },
+    {
+      "query": "will",
+      "count": 12
+    },
+    {
+      "query": "wire",
+      "count": 1
+    },
+    {
+      "query": "wireless",
+      "count": 5
+    },
+    {
+      "query": "with",
+      "count": 23
+    },
+    {
+      "query": "work",
+      "count": 7
+    },
+    {
+      "query": "worker",
+      "count": 2
+    },
+    {
+      "query": "working",
+      "count": 7
+    },
+    {
+      "query": "works",
+      "count": 7
+    },
+    {
+      "query": "world",
+      "count": 6
+    },
+    {
+      "query": "worry",
+      "count": 1
+    },
+    {
+      "query": "would",
+      "count": 1
+    },
+    {
+      "query": "write",
+      "count": 2
+    },
+    {
+      "query": "writers",
+      "count": 1
+    },
+    {
+      "query": "writing",
+      "count": 2
+    },
+    {
+      "query": "yeah",
+      "count": 1
+    },
+    {
+      "query": "year",
+      "count": 1
+    },
+    {
+      "query": "you",
+      "count": 58
+    },
+    {
+      "query": "you'll",
+      "count": 14
+    },
+    {
+      "query": "you're",
+      "count": 67
+    },
+    {
+      "query": "your",
+      "count": 24
+    },
+    {
+      "query": "zero",
+      "count": 2
+    }
+  ],
+  "events": [
+    {
+      "id": "10a29a9b-2a9f-4f8b-a664-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 0,
+      "text": "Hello and welcome to week one, the end of this week,"
+    },
+    {
+      "id": "3b04c578-8666-4ea6-bace-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1.1100000000000003,
+      "text": "you're going to be able to explain how the evolution of the communications and network technologies sounds business that"
+    },
+    {
+      "id": "35de6425-1478-4d75-a53e-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 6.09,
+      "text": "challenges you to be able to compare and contrast the characteristics of network topologies types and technologies."
+    },
+    {
+      "id": "073c7afc-904d-4324-8af5-ae21012ae496",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 9,
+      "text": "Networking Concepts"
+    },
+    {
+      "id": "72040ee7-4e8f-4517-a4f4-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 9,
+      "text": "Week Learning Objectives • Explain how the evolution of communications and networking technologies solves business challenges. • Compare and contrast the characteristics of network topologies, types, and technologies. • Examine the TCP/IP protocol family and how IP is used to support voice, video, data, and Internet communications. • Describe how the web, the Internet of Things (loT), and cloud computing have transformed business • Transform communication requirements into network requirements • Define an organization's networking requirements SAINT LOUIS UNIVERSITY"
+    },
+    {
+      "id": "444d56a5-d17a-48ea-a766-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 13.68,
+      "text": "You'll be able to examine the TCP IP protocol family and how IP is used to support voice, video data and internet communications."
+    },
+    {
+      "id": "29cf4a8a-0d55-4170-90bd-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 24.72,
+      "text": "You may able to describe how the Web, the Internet of Things and cloud computing have transformed business."
+    },
+    {
+      "id": "87972c29-387f-4b67-973b-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 30.57,
+      "text": "You'll also be able to transform communication requirements into network requirements,"
+    },
+    {
+      "id": "610cbd7f-8b2d-4530-be3a-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 36,
+      "text": "and you will be able to define an organization's networking requirements. So chapter one,"
+    },
+    {
+      "id": "ba1fb5bd-50fe-4abd-912c-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 45,
+      "text": "Evolution of"
+    },
+    {
+      "id": "1a0d0db3-99f8-4c84-b4cc-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 45,
+      "text": "Technologies Copyright 2022 by Jones & Bartlett Learning, LLC an Ascend Learning Company 'mom Fundamentals Networking and"
+    },
+    {
+      "id": "5a1dd5eb-c05e-4019-aa5e-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 45.84,
+      "text": "we're going to cover the evolution of communication technologies and learning objective for this chapter"
+    },
+    {
+      "id": "a18cf27e-2e8e-4be7-824a-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 51,
+      "text": "Learning Objective(s) and Key Concepts"
+    },
+    {
+      "id": "a185ae2e-5c27-47c7-9b30-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 51,
+      "text": "Learning Objective(s) Explain how the evolution of communications and networking technologies solves busines challenges. Key Concepts The hyperconnected world The Internet and IP connectivity Unified communications (UC) Snail mail, store-and -forward messaging, social media, and real- time messaging How the web, the Internet of Things and cloud computing have transformed business by Jones & Bartlett Learning, LLC an Ascend Learning Company. www.j"
+    },
+    {
+      "id": "b8975609-2bab-4fd4-b927-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 51.78,
+      "text": "is explain how the evolution of communications and networked technology solves business challenges."
+    },
+    {
+      "id": "c5559e28-0e31-4974-8385-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 56.94,
+      "text": "Key concepts for this chapter really hyper connected world, the internet and IP connectivity,"
+    },
+    {
+      "id": "9ccdb141-d419-46d9-8fdf-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 64.41,
+      "text": "unified communications, snail mail store and forward messaging,"
+    },
+    {
+      "id": "d8c3e57a-d07f-4f87-8f40-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 68.55,
+      "text": "social media, Real-Time Messaging, How the Web, the Internet of Things and cloud computing have transformed business."
+    },
+    {
+      "id": "cf6e08c8-7457-45c4-b2b5-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 77.25,
+      "text": "All right, let's jump right in. So obviously today's world is hyperconnected. Everything has an IP address."
+    },
+    {
+      "id": "95fb4a9e-957c-4cd5-a795-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 81,
+      "text": "Today's Hyperconnected World"
+    },
+    {
+      "id": "a760398e-f6a6-43ab-8bc2-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 81,
+      "text": "Hyperconnectivity Computers, smartphones, tablets, printers, automobiles, refrigerators, doorbells, security systems, and more connect to digital networks People are connected to their homes and offices more than ever before"
+    },
+    {
+      "id": "abf652ae-5704-4e81-8d31-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 83.19,
+      "text": "Everything is on the network. Just a couple of weeks ago, I have a coffee maker, new coffee maker,"
+    },
+    {
+      "id": "f4e5905e-6ada-4f93-b9f8-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 89.07,
+      "text": "and it's it's been around for about six months and I guess it was time for cleaning."
+    },
+    {
+      "id": "7b24c997-a078-487b-8332-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 95.19,
+      "text": "I tried to get a cup of coffee out of it and blinking Google that, of course, and try to figure out what's going on."
+    },
+    {
+      "id": "8d0f2d6d-9e43-4a32-8ad8-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 102.09,
+      "text": "I obviously needed cleaning, it said."
+    },
+    {
+      "id": "4b9992a0-eb1b-4130-88ce-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 103.93,
+      "text": "So try to fool, unplug it, plugged it back in and I received a text from my wife, who was in Atlanta for a business meeting."
+    },
+    {
+      "id": "e7effeb4-a2be-4f6b-8483-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 111.99,
+      "text": "She said, What are you doing to the coffee maker? Just sent me a text."
+    },
+    {
+      "id": "6ebd3715-1224-4b8a-a626-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 115.08,
+      "text": "So all I wanted was a cup of coffee had to clean it, apparently before before I got that cup of coffee."
+    },
+    {
+      "id": "4e0aef58-15ba-4cef-bef2-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 123.69,
+      "text": "But hey, wait, maybe, maybe it can be overwhelming how connected we are now."
+    },
+    {
+      "id": "d211ee77-d90a-4bb9-b430-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 132,
+      "text": "Evolution from Analog to Digital to Internet and IP"
+    },
+    {
+      "id": "62df36d7-2ee7-4c0b-94da-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 132,
+      "text": "Analog • Telegraph • Telephone • Answering machine • Fax machine Digital Computer Smartphone Internet Broadband/wireless"
+    },
+    {
+      "id": "015e3dff-049c-4990-a281-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 134.74,
+      "text": "Networking has gone from analog to digital example, this is telephone telegraph to computers,"
+    },
+    {
+      "id": "bf12b4f7-ebdd-4a64-9682-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 143.08,
+      "text": "smart phone, internet, broadband, wireless, everybody seems to have gotten rid of their landline."
+    },
+    {
+      "id": "b94cba28-7ea7-4b28-8a53-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 148.27,
+      "text": "My parents got rid of their landline last year and that was the transformation, the final transformation for analog, the digital for me."
+    },
+    {
+      "id": "ed5a1c42-48c0-446c-834e-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 158.19,
+      "text": "They all got smartphones. They dropped their landline. It's happening all over."
+    },
+    {
+      "id": "8face936-2d04-4aca-bf55-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 162.31,
+      "text": "So unified communications, how how people connect and businesses connect."
+    },
+    {
+      "id": "352d8538-4e57-4669-a08f-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 165,
+      "text": "How Unified Communications Connect People and Businesses (1…"
+    },
+    {
+      "id": "c4876216-5ea0-4aae-a529-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 165,
+      "text": "Business Process Management (BPM) Streamlines business processes Minimizes amount of informion users receive Emphasizes process flow, required information, and process automation Promotes better decision making, competitive advantage, and customer responsiveness Optimizing Business Process Management Life Cycle Modeling Execution Monitoring FIGURE 1-5 Businesses process management (BPM) life cycle. Data from Liu, Dale and Luigi DeGrande., Introduction to Networking in Cisco CCNNCCENT Exam 640-802, 640-822, 640,16 Preparation Kit, Syngress, 2009."
+    },
+    {
+      "id": "34033c55-838c-4d97-b966-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 168.88,
+      "text": "Networking has transformed this as well. Streamline business processes."
+    },
+    {
+      "id": "076814ee-c803-42d2-81bd-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 174.31,
+      "text": "Minimize the amount of information users receive process flow."
+    },
+    {
+      "id": "fd18806f-cefe-4cf9-a196-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 178.03,
+      "text": "It says the process flow required information and process automation and promotes better decision making, right?"
+    },
+    {
+      "id": "0cbe4032-ab04-49e5-a861-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 184.81,
+      "text": "So we're all connected. Everybody's aware of what's going on."
+    },
+    {
+      "id": "d8df91b0-7db0-4805-8ff1-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 190.96,
+      "text": "Key components of unified communication, of course, are telephony, presence and availability, instant messaging, video conferencing and collaboration."
+    },
+    {
+      "id": "53292c2f-4dff-4269-8e5e-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 192,
+      "text": "Unified communications (UC) Developing effective BPM process often attempts to bring all communication mediums together into a unified structure = UC UC combines multiple technologies to provide effective real-time and non -real-time communications Telephony Presence/ availability Video conferencing Instant messaging Collaboration by Jones & Bartlett Learning, LLC an Ascend Learning Company. www"
+    },
+    {
+      "id": "347e53e9-8569-4982-9423-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 201.1,
+      "text": "This is the kind of shows everything interconnected, the benefits."
+    },
+    {
+      "id": "5d2101c8-9e49-4ce5-9f13-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 207,
+      "text": "Benefits of UC (1 of 2)"
+    },
+    {
+      "id": "f5fc354a-dc88-425a-ae94-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 207,
+      "text": "Better support of remote and mobile users Increased ability to conduct teleconferences and video conferences Higher worker productivity and retention Reduced sales cycle timeline"
+    },
+    {
+      "id": "b0a95b75-d255-4d4c-936b-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 207.07,
+      "text": "That's a big thing. Better support of remote and mobile users."
+    },
+    {
+      "id": "da7f944a-c5bc-4d20-a758-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 211.27,
+      "text": "Increased ability to connect teleconferences and video conferences, her worker productivity and retention, and reduced sales and cycle time."
+    },
+    {
+      "id": "3558872d-19ec-4c02-9fd9-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 222.04,
+      "text": "So so one of the things that unified communication did was made everybody more flexible."
+    },
+    {
+      "id": "e4d66b33-fc46-4b27-b557-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 226.15,
+      "text": "So, you know, when the pandemic hit, a lot of businesses were able to remove to move to remote work because of unified communications."
+    },
+    {
+      "id": "fc0fb17f-f7d8-4c4f-aa90-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 237,
+      "text": "Shortened project timelines Better identification of communication paths to resolve questions and issues Increased customer satisfaction"
+    },
+    {
+      "id": "48533bcc-1152-4878-8eb4-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 237.91,
+      "text": "A couple of other things that unified commission communications provide you sort of a project timelines because everybody's communicating."
+    },
+    {
+      "id": "5c92ee83-e824-4f66-8c9c-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 244.48,
+      "text": "Everybody knows what's going on."
+    },
+    {
+      "id": "a921c0c9-b611-448c-a6e0-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 246.4,
+      "text": "Better identification of community communication paths to resolve questions and issues and increase customer satisfaction."
+    },
+    {
+      "id": "cc565f5f-1d4d-4fbc-a391-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 252.91,
+      "text": "It's all covered in the book. I do like the slide."
+    },
+    {
+      "id": "c1a0ecad-7afc-44de-82b7-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 256.78,
+      "text": "It shows, you know, obviously snail mail,"
+    },
+    {
+      "id": "0781455a-745b-4456-af82-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 258,
+      "text": "How Communications Have Evolved"
+    },
+    {
+      "id": "8531a031-2433-4da7-8c43-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 258,
+      "text": "Snail Mail • Written documents sent through a delivery service, such as USPS or FedEx Store-and - Forward Messabes • Email Real -Time Communication • Face-to-face meeting • Telephone • Instant messaging • Text messaging Social Media • Social networking, such as Facebook, Instagram, and"
+    },
+    {
+      "id": "a9073e0c-da1a-4d63-ae31-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 258.91,
+      "text": "the days of slapping a stamp on a letter sort of way past us and emails that I had acquired straightforward messaging."
+    },
+    {
+      "id": "550d8277-f7c4-46ab-96cc-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 269.8,
+      "text": "We move to real time communications, so instant messaging, face to face messaging and then, of course, social media, Facebook, Instagram and LinkedIn."
+    },
+    {
+      "id": "b86429bf-5838-4d1a-8625-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 282,
+      "text": "Solving E -commerce Business Challenges (1 of 2)"
+    },
+    {
+      "id": "b115cfe9-3f98-4cfd-b16b-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 282,
+      "text": "Challenges that organizations face How to expand business offerings using the web Converting an existing organization to enable e commerce Ensuring data security and privacy for online customers and business partners Incorporating online technology into the organization's core business activities Keeping up with new technologies Using online resources and capabilities to reach new customers and develop ongoing relationships with them"
+    },
+    {
+      "id": "06f45871-1694-4e6d-97d1-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 282.14,
+      "text": "So solving e-commerce business challenges, challenges that organizations face, how to expand business operations using the web."
+    },
+    {
+      "id": "9d1f1ea7-e7dc-46da-8538-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 290.54,
+      "text": "You know, we have all this technology, but businesses are forced with with how they use it to improve their business."
+    },
+    {
+      "id": "d3f98791-0d8a-40a7-98a4-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 297.77,
+      "text": "Chapter goes goes pretty deep into it because pretty deep into it."
+    },
+    {
+      "id": "df9fc69c-d93b-4fe1-adcc-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 301.88,
+      "text": "In Chapter one, I spent too much time on the slide, either."
+    },
+    {
+      "id": "a74a2b63-5e71-4517-ba3a-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 306,
+      "text": "Determine which model will be the primary model Online entity only or traditional + e-commerce? Determine how you will interact with existing customers Determine how you will find new customers Determine how to provide the right services to convert prospects into repeat customers or long-term business partners Create a well -designed website to conduct e-commerce Engage with customers and prospects on social media, review and opinion apps, and company-specific apps by Jones & Bartlett Learning, LLC an Ascend Learning Company. www"
+    },
+    {
+      "id": "3ccc6d0d-3761-4eef-ab27-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 306.8,
+      "text": "I'm going to make these slides available so you can reveal that you're on time. But this is this is key, right?"
+    },
+    {
+      "id": "fb6fcca3-6c3b-44f5-bfba-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 312,
+      "text": "The Cloud's Impact on Business of 2)"
+    },
+    {
+      "id": "67844d19-a836-4740-94f6-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 312,
+      "text": "Cloud computing • Renting someone else's computers and network to run software to support your business Cloud service provider (CSP) • Businesses that offer cloud computing services Virtualization • Virtual machines (VMs), dynamic provisioning, hypervisors, snapshot"
+    },
+    {
+      "id": "94ccf356-74c6-4bbe-837e-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 313.02,
+      "text": "So Cloud's impact on business, obviously, cloud computing has changed how everybody does business, you know, to stand up a server."
+    },
+    {
+      "id": "793b40b4-32b6-4529-af32-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 321.5,
+      "text": "He stepped out of a data center and he hosted locally. Now hosted in the cloud."
+    },
+    {
+      "id": "ddf2e6a7-0c65-4e02-bb4c-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 327.26,
+      "text": "Virtualization has helped. And of course, that dynamic provisioning so you can have multiple servers on one piece of hardware."
+    },
+    {
+      "id": "906d6d0d-eb07-489a-97d4-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 337.01,
+      "text": "That's the summary for chapter one. Obviously, a hyper connected world internet and IP connectivity learn about."
+    },
+    {
+      "id": "2ae2fcb7-2e6d-435b-932b-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 339,
+      "text": "Summary"
+    },
+    {
+      "id": "c95ffded-b7f6-4349-b492-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 339,
+      "text": "The hyperconnected world The Internet and IP connectivity Unified communications (UC) Snail mail, store-and -forward messaging, social media, and real-time messaging How the web, the Internet of Things (loT), and cloud computing have transformed business by Jones & Bartlett Learning, LLC an Ascend Learning Company. www"
+    },
+    {
+      "id": "ae8228e9-ce03-4e29-89ae-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 345.68,
+      "text": "You can learn about unified communications and then snail mail."
+    },
+    {
+      "id": "6b73e818-6b48-454d-989b-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 349.82,
+      "text": "Start for messaging and social media and real time messaging and how the web, the Internet of Things and cloud computing have transformed business."
+    },
+    {
+      "id": "d5abbd8d-c784-4fc4-b9da-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 357.85,
+      "text": "Let's go to Chapter two right now, so that Chapter two is how we can solve today's business communication challenges with networking."
+    },
+    {
+      "id": "25c75d08-73ce-4a09-81eb-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 363,
+      "text": "Solving Business Communication Challenges Today's"
+    },
+    {
+      "id": "f8af4b5b-179f-4242-b2f5-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 363,
+      "text": "CHAPTER 2 Fundamentals Communications and Networking"
+    },
+    {
+      "id": "05bff1cf-a67a-4477-8038-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 367.13,
+      "text": "Very similar objective to Chapter one explain how the evolution of communications and networking technologies have"
+    },
+    {
+      "id": "905ccb67-e65e-429b-a6ea-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 369,
+      "text": "Learning Objective(s) and Key Concepts Learning Objective(s) Explain how the evolution of communications and networking technologies solves business Key Concepts Business communication How the public sector and private industry solve business communication challenges How to transform communication requirements into network requirements How to define an organization's networking requirements by Jones & Bartlett Lea CJt"
+    },
+    {
+      "id": "10135520-790a-4a02-8cf3-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 372.53,
+      "text": "solved the business challenges and key concepts for this chapter are going to be business communication challenges,"
+    },
+    {
+      "id": "dcc1d906-d6a4-4bed-8ba8-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 378.17,
+      "text": "how the public sector and private industry solve business communication challenges,"
+    },
+    {
+      "id": "5e5d61b8-bd26-4ce3-b920-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 382.76,
+      "text": "how to transform communication requirements and the network requirements sets."
+    },
+    {
+      "id": "72b214d6-0936-4212-a74d-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 386.83,
+      "text": "That's a key component of being a network analyst. Network architect is going to take those communication requirements and turn and turn them"
+    },
+    {
+      "id": "eb49e47d-3688-4c0b-af55-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 394.04,
+      "text": "into network requirements and how to define an organization's networking requirements."
+    },
+    {
+      "id": "fe755c1b-fdcb-43a8-83dd-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 398.84,
+      "text": "So some are going to get organizational communication challenges, challenge being off the air."
+    },
+    {
+      "id": "fdab6990-2ffe-4f72-a79b-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 402,
+      "text": "Organizational Communication Challenges"
+    },
+    {
+      "id": "e64e6bb8-84b5-4d68-a3f2-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 402,
+      "text": "Being \"off the air\" Constantly sending reminders and updates Disconnected messaging Fixes Act fast Clarify deliverables Set (or reset) expectations Try a different method Unified communications (UC) can address the mos important business challenges by making communication more efficient by Jones & Bartlett Learning, LLC an Ascend Learning Company. www"
+    },
+    {
+      "id": "5798baef-7248-4405-b2f0-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 404.66,
+      "text": "Everybody needs to be connected. A lot of people don't like that."
+    },
+    {
+      "id": "66f780a3-563d-413b-b6d4-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 408.74,
+      "text": "Me personally, I don't want to get either."
+    },
+    {
+      "id": "ad6a984d-2fdb-419a-bcfe-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 410.06,
+      "text": "But but you know, I'm constantly checking, checking my email, constantly sending reminders and updates and disconnected messaging."
+    },
+    {
+      "id": "d49f8e80-4c51-49b1-a496-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 422.09,
+      "text": "So these are challenges and fixes, of course. Clarified the deliverables, set or reset expectations and try different methods."
+    },
+    {
+      "id": "9a24624c-1b32-4fb3-a7de-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 430.31,
+      "text": "So, you know, unified communications addresses most important business challenges by making communication more efficient."
+    },
+    {
+      "id": "76bb05ba-0245-4f63-a406-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 436.61,
+      "text": "So that's the key. This shows what goes into unified communications."
+    },
+    {
+      "id": "c33c3c48-fc92-4655-9dda-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 441,
+      "text": "Today's Multimodal Business Communication Options"
+    },
+    {
+      "id": "38de6778-a273-4057-9517-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 441,
+      "text": "Controller Call Center Customers Customers FIGURE 2-1 Today's multimodal business communication options."
+    },
+    {
+      "id": "7cf59c79-ba48-419a-b68a-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 443.69,
+      "text": "Are all these components email and messaging, faxing,"
+    },
+    {
+      "id": "3b3ae263-7b40-441d-b1ee-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 446.78,
+      "text": "video chat voice as the mass texting all comes into unified controller, communications controller can be a call center."
+    },
+    {
+      "id": "3a2a080b-2243-46c9-941b-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 455,
+      "text": "That's just an example of of unified communications. So enterprise challenges communications are split among multiple devices, right?"
+    },
+    {
+      "id": "d2ac8a30-a9b6-4773-bf22-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 462,
+      "text": "Enterprise Challenges"
+    },
+    {
+      "id": "0468dfc8-d9bb-4d0b-aad4-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 462,
+      "text": "Enterprise businesses have 500+ employees Communications are split among multiple devices and applications IT departments need to maintain many devices and apps and keep them all secure with minimal cost Work/life balance is threatened by work communication on personal devices outside of normal business hours Secure environments must be maintained to protect all regulated and unregulated content and ensure that it is acquired and managed effectively and in compliance with regulations The customer experience needs to be improved through consistent and personalized communications utilizing the best channels"
+    },
+    {
+      "id": "cd8e6012-df98-474f-a839-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 465.5,
+      "text": "So you get your computer, smartphone, whatever your business provides you for communications,"
+    },
+    {
+      "id": "1461076e-8c7e-4377-a6ec-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 474.08,
+      "text": "IT departments need to maintain many devices, apps and keep them all secure."
+    },
+    {
+      "id": "9d007b96-bdb8-406f-993f-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 478.61,
+      "text": "There's a big challenge for I.T. departments balancing work life balance."
+    },
+    {
+      "id": "edb3f17e-e9df-43b8-b5dc-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 483.89,
+      "text": "That's that's that's tough for everybody, but it is threatened by by being constantly connected."
+    },
+    {
+      "id": "15dd32c7-26d8-47bd-846b-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 490.91,
+      "text": "So and then how to secure those environments, too. That's also a very big, big challenge for IT departments is how to secure everything."
+    },
+    {
+      "id": "8d3dda05-91bb-4d39-8dc4-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 505.11,
+      "text": "So, so solving enterprise business communication challenges,"
+    },
+    {
+      "id": "1dc24aa7-69eb-4759-b1f5-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 507,
+      "text": "Solving Enterprise Business Communication Challenges"
+    },
+    {
+      "id": "219507f9-d31f-4b48-b7ff-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 507,
+      "text": "Identify the problem Formulate a business solution Develop a technical solution that meets the business requirements by Jones 8, Bartlett Learning, LLC an Ascend Learning Company. www"
+    },
+    {
+      "id": "00c4715d-898d-4992-8038-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 508.2,
+      "text": "we identified a problem for and formulate a business solution and develop technical solutions that meet those business requirements."
+    },
+    {
+      "id": "485055c4-e17c-4b8b-a6fe-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 519,
+      "text": "Transforming Communication Requirements into Network…"
+    },
+    {
+      "id": "80abc500-fa3e-411d-ab4a-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 519,
+      "text": "Mapping People Processes Step #1: Functional Information Step #2: Technical Step #3: Technology FIGURE 2-12 Solving communication challenges."
+    },
+    {
+      "id": "0032fe1e-94d8-43bf-a233-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 520.08,
+      "text": "The slides are pretty good, as you know, a solution and then and maps, how how has that communication challenge is solved?"
+    },
+    {
+      "id": "0949f8da-7f29-4c3c-be31-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 532.67,
+      "text": "So I really like the slide here."
+    },
+    {
+      "id": "de1696f5-b601-4dd1-867d-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 537,
+      "text": "Defining Your Organization's Networking Requirements"
+    },
+    {
+      "id": "27a86e87-1aa2-4b63-a108-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 537,
+      "text": "High availability Physical and System/ application/data connectivity Bandwidth Quantity and types of endpoints Network security Physical infrastructure Access controls Network operations Hosting Remote access Network management"
+    },
+    {
+      "id": "8a2601fe-9063-4c43-9cda-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 537.42,
+      "text": "So this is something defining your organization's networking requirements."
+    },
+    {
+      "id": "6af67cb8-24f7-469c-9872-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 541.41,
+      "text": "So say you're presented with a problem and you need to upgrade your network."
+    },
+    {
+      "id": "de3c1e7b-75da-44c8-ad65-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 548.04,
+      "text": "These are all questions you have to answer before you come up with a solution, right?"
+    },
+    {
+      "id": "8810f107-51d8-4981-9732-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 551.5,
+      "text": "So, so there's the network need to be highly available. What are the bandwidth requirements?"
+    },
+    {
+      "id": "9ade053b-1259-41f4-b149-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 557.13,
+      "text": "What kind of physical infrastructure do we have? What do we start with? And is it going to be able to support the solution that we come up with?"
+    },
+    {
+      "id": "3e82b6e4-32f7-46ea-86bf-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 565.38,
+      "text": "Hosting infrastructure is going to be hosted locally. It's going to be hosted in the cloud."
+    },
+    {
+      "id": "36ab6d47-227c-45b3-86a2-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 569.94,
+      "text": "Of course, the physical and logical topology are going to have to redesign the network to support it."
+    },
+    {
+      "id": "3313ba19-6f21-4c5b-86c7-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 575.64,
+      "text": "How many endpoints do we have and what type of endpoints do we have access controls?"
+    },
+    {
+      "id": "6b68790c-48d6-4617-81d8-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 580.5,
+      "text": "How are we going to secure remote access? Those are going to be VPN access."
+    },
+    {
+      "id": "70c73f15-202a-4d0e-bef1-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 585.69,
+      "text": "And how that can be provided. System application data connectivity."
+    },
+    {
+      "id": "7d228550-e610-49ee-9472-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 591.18,
+      "text": "You know, what are the requirements is it does a lot of streaming. Do we need to provide a quality service?"
+    },
+    {
+      "id": "60b33f69-79b0-4d19-b209-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 597.75,
+      "text": "And then, of course, how we're going to secure it, how are we going to maintain a network operations,"
+    },
+    {
+      "id": "345f660d-ef75-4a1b-8c9f-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 602.49,
+      "text": "how we're going to monitor it and then how we're going to manage it?"
+    },
+    {
+      "id": "ef05f4e5-2603-4c0e-8e2a-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 605.65,
+      "text": "I'm going to centralize our management of all the devices. You know, how large is this network?"
+    },
+    {
+      "id": "bba95680-9177-4da1-84d8-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 610.95,
+      "text": "So really like that slide? That's Chapter two."
+    },
+    {
+      "id": "eaa7888a-7443-4b59-a44e-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 615,
+      "text": "Summary Business communication challenges How the public sector and private industry solve business communication challenges How to transform communication requirements into network requirements by Jones 8, Bartlett Learning, LLC an Ascend Learning Company,"
+    },
+    {
+      "id": "c54fe8a3-7450-448a-928d-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 616.86,
+      "text": "Of course, we in Chapter two, you know, learn about business communication challenges because really deep into that and there's"
+    },
+    {
+      "id": "64bb1aca-2651-4f67-9274-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 625.08,
+      "text": "some good examples of how different businesses solve communication challenges,"
+    },
+    {
+      "id": "f9105ce4-6248-4082-9e8f-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 631.17,
+      "text": "how the public sector and private sector solve business communication challenges and how they differ,"
+    },
+    {
+      "id": "8ef43ff4-59f7-49ac-84df-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 636.51,
+      "text": "and then how to transfer communication requirements and network requirements, and then how to define an organization's networking requirements."
+    },
+    {
+      "id": "e5231dc2-02a0-41b7-b013-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 643.74,
+      "text": "So you will learn that in Chapter two, Chapter three."
+    },
+    {
+      "id": "7dc01682-0b16-40a1-bca8-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 647.49,
+      "text": "Chapter three is where we start getting technical on the cover circuit switch, packet switch and IP based communications learning objective."
+    },
+    {
+      "id": "9f11d40e-24a0-4a13-a764-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 648,
+      "text": "Circuit-Switched, Packet-Switched, and IP-Based…"
+    },
+    {
+      "id": "a8854fd8-0b9b-4396-810e-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 648,
+      "text": "CHAPTER 3 Copyright 2022 by Jones & Bartlett Learning, LLC an Ascend Learning Company %vow Fundamentals Communications Networking and"
+    },
+    {
+      "id": "82b85153-20a0-4f3e-a025-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 655.9,
+      "text": "Examine TCP IP protocol family and how IP is used to support voice, video data and internet communications."
+    },
+    {
+      "id": "cc6bd8a7-8f8b-4d02-86da-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 657,
+      "text": "Learning Objective(s) and Key Concepts Learning Objective(s) Examine the TCP/IP protocol family and how IP is used to support voice, video, data, and Internet Key Concepts The OSI and TCP/IP Reference Models TCP/IP suite Network topologies Circuit and packet switching IP-based communications and convergence"
+    },
+    {
+      "id": "cf3f9137-d110-4fb4-b202-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 665.16,
+      "text": "Key concepts for this chapter of the OSAI and display IP reference models."
+    },
+    {
+      "id": "bdffef0d-ae10-4887-ae6a-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 672.42,
+      "text": "We're going to cover the TCP IP suite. I'm going to cover network topologies circuit and packet switching and IP based communications and convergence."
+    },
+    {
+      "id": "22673683-cd66-4ad4-8bbc-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 683.79,
+      "text": "All right, so we'll start off with the TCP IP reference model. Of course, this is on every net plus test."
+    },
+    {
+      "id": "9d5448f1-e0bc-476b-960f-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 687,
+      "text": "TCP/IP Reference Model"
+    },
+    {
+      "id": "f28374fa-2796-4901-862b-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 687,
+      "text": "• Represents the same functionality as the OSI model, but several layers are combined • Maps well to the TCP/IP protocol suite • Describes how the Internet Protocol suite operates Layer 6 Application Presentation Session Application ETransport IHost Layer 2 Network Network Layer Data link Physical Physical OSI Reference Model FIGURE 3-3 A comparison of the TCP/IP and OSI TCP/IP model"
+    },
+    {
+      "id": "2b3c29e4-acb3-4830-b62d-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 692.04,
+      "text": "You'll need to know this backwards and forwards represents the same functionality as the Osai model."
+    },
+    {
+      "id": "22193db3-bd2e-46f2-a022-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 697.74,
+      "text": "But but it combines it combines the layers, right?"
+    },
+    {
+      "id": "3bf12629-ea20-470a-9ec1-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 704.46,
+      "text": "So it maps well to TCP IP Protocol Suite. You will cover the oversight model."
+    },
+    {
+      "id": "3bbd3213-0f47-4041-8b35-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 708.99,
+      "text": "Also in the book, I combine the two for this one slide. So you learn all at once, right?"
+    },
+    {
+      "id": "45a2d80b-a7bf-44c6-a70b-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 713.46,
+      "text": "So describes how the Internet Protocol Suite operates. Excuse me, excuse me again."
+    },
+    {
+      "id": "57e938b5-80da-4f8c-be9a-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 722.01,
+      "text": "So a comparison of the the suite."
+    },
+    {
+      "id": "ba4b4da5-f309-489a-97a1-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 723.57,
+      "text": "So so the Osai reference model and the TBI model, PII, TCP IP model, you're going to use a lot and troubleshooting, right?"
+    },
+    {
+      "id": "030f1136-249f-4cb4-8dca-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 733.14,
+      "text": "That's where we're going to start and start at layer one. Work your way up the model once again, this slide compares the two models."
+    },
+    {
+      "id": "919c3453-e4ec-4191-adf4-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 741.09,
+      "text": "Together, the TBI model collapses layer one and layer two of the offsite reference model."
+    },
+    {
+      "id": "143d562f-63cf-4d88-be24-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 748.35,
+      "text": "Layer three is the same networking layer for TCP IP model because the host"
+    },
+    {
+      "id": "573c51d7-9e42-4a6c-bee7-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 754.8,
+      "text": "the host where the outside model actually they call it a the transport model."
+    },
+    {
+      "id": "bee66d73-4ac4-488f-b607-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 762.51,
+      "text": "And and so the TCP IP model layer two is networking, where layer three is the model layer three always network."
+    },
+    {
+      "id": "fc4f86aa-581c-4288-8310-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 772.11,
+      "text": "All right. So if you have a problem and the network layer layer three problem with writing layer"
+    },
+    {
+      "id": "6273f7cb-5535-4438-807f-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 778.77,
+      "text": "three layer for the application on the TCP IP model on the OSAI reference model,"
+    },
+    {
+      "id": "3dea8b51-270a-4347-a386-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 785.67,
+      "text": "layer five, six and seven are the session presentation application, so they break that up."
+    },
+    {
+      "id": "dc926cd5-1d9d-4cdc-87fc-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 794.98,
+      "text": "This slide, there's a better example as a good example of of the actual protocol suite that the maps to the reference models."
+    },
+    {
+      "id": "fa026d3f-5a38-44d4-a000-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 795,
+      "text": "The Main Protocols of the TCP/IP Suite in Relation to the…"
+    },
+    {
+      "id": "7d5cd0d9-7008-4688-8839-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 795,
+      "text": "OSI FIGURE 3-4 The main protocols of the TCP/IP suite in relation to the layers of the two reference models. Internet Network Access Telnet. SMTP, FTP, HTTP. DNS... TCP, UDP ARP\" DHCP Ethernet, PPP, ADSL TCP/IP FIGURE 3-4 The main protocols of the TCP/IP suite in relation to the layers of the two reference models. TCP/IP — Internet Protocol Suite"
+    },
+    {
+      "id": "1758405a-7ba6-413c-a919-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 806.47,
+      "text": "So network access for TCP IP and I would say reference model, physical and data link maps to Ethernet, right Ethernet or P.P.P."
+    },
+    {
+      "id": "606b2ea6-6e58-436a-97db-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 816.82,
+      "text": "If it's a service provider, the internet reference model for TCP IP and the network reference model for OCR maps, the IP, ICMP, supping,"
+    },
+    {
+      "id": "a598c600-d9a2-422f-9f59-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 828.76,
+      "text": "ARB and the AGP protocols, and then transport for TCP and the LSI model CP, TCP, IP and the OSAI reference model is TCB and UDP protocols."
+    },
+    {
+      "id": "519d08f5-d851-4af0-b501-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 844.33,
+      "text": "And of course, the application on the TCP IP reference model and then the offsite session presentation application layers."
+    },
+    {
+      "id": "4660158e-d29e-4275-81d6-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 855.25,
+      "text": "The protocols that mapped to that are Telnet, SVP, POP3, FTP to be, of course, web and DNS."
+    },
+    {
+      "id": "9af89e32-d439-4047-bcc7-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 865.21,
+      "text": "Once again kind of this."
+    },
+    {
+      "id": "2a6f7ec8-cc81-4282-930a-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 867,
+      "text": "OSI Reference Model Layers with Protocols,"
+    },
+    {
+      "id": "67c6b01e-8bf9-4bb3-a6ba-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 867,
+      "text": "Applications, and Devices (2 of 2) Reference Model Layer Common Protocols and ICMP, IGMP, IGRP, IPSec, IPX, GRE, OSPF, RIP ARP, Ethernet (IEEE 802.3), FDDI, Frame Relay, IND, PPP, MAC, NPD, RARP, STP, Token Ring, VLAN, Wi-Fi (IEEE 802.11), WiMax (IEEE 802.16), Bluetooth, DSL, Ethernet (Physical Layer), USB, (Physical Layer) Common Devices Router, brouter, Layer 3 switch Bridge, modem, network card, Layer 2 switch Hub, repeater, cable, fiber, wireless"
+    },
+    {
+      "id": "030f8c72-e2f8-4d0c-8200-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 868.36,
+      "text": "The slide will break out the OSAI and the protocols and then show the devices that are that are mapped to these protocols, right?"
+    },
+    {
+      "id": "ce410db3-0230-4eb3-8481-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 877.15,
+      "text": "So physical, there's going to be your cable, your you have a repeater."
+    },
+    {
+      "id": "db1d973d-5a0b-4f28-a6be-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 883.45,
+      "text": "Of course, wireless technologies data link is going to be your network card,"
+    },
+    {
+      "id": "f0f627a5-5bb7-4ea8-846d-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 889.3,
+      "text": "so that'll be layer two switch also and then bridge your modem and then your network device is going to be your router."
+    },
+    {
+      "id": "497b1785-07c6-44ca-bc00-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 898.93,
+      "text": "You layer three switch. So as far as application goes, you're going to have the gateway, the firewall,"
+    },
+    {
+      "id": "46b51841-cbd9-45e5-9ba8-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 903,
+      "text": "OSI Reference BitTorrent, DNC, DSNP, DHCP, FTP, HTTP(S), IMAP, MIME, NNTP, NIP, POP3, RADIUS, RDP, SMTP, SOAP, Telnet AFP, SSL, TLS Gateway, firewall, endpoint device (server, PC, mobile device, etc.) Gateway, firewall, server, PC Gateway, firewall, server, PC Gateway, firewall Presentation Session Transport NetBIOS, NFS, RPC, AH (over IP/IPSec), BGP, ESP (over IP/IPSec), TCP, UDP, SPX SMB, SSH AH (over IP/IPSec), BGP, ESP (over IP/IPSec), TCP, UDP, SPX PRdOC"
+    },
+    {
+      "id": "65476314-f4b0-44c8-834d-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 908.53,
+      "text": "your your you'll have application firewall that that will map to the application"
+    },
+    {
+      "id": "de59aadc-6c35-4069-979e-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 917.8,
+      "text": "layer and presentation session and transport all use gateway firewalls and servers,"
+    },
+    {
+      "id": "0736a127-c525-4f60-abf0-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 923.45,
+      "text": "of course, devices that that map to those layers."
+    },
+    {
+      "id": "e3e5e96d-48d0-462f-a31e-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 929.76,
+      "text": "So one more slide on this VIP reference monolayers."
+    },
+    {
+      "id": "745faf7b-4347-4a34-8878-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 933,
+      "text": "TCP/IP Reference Model Layers Application Layer Transport Layer Internet Layer Network Access Layer • Interacts with applications that need to gain access to network services Segments the data and adds a checksum to properly validate data to ensure that it has not been corrupted • Handles the routing of packets as they move around the network • Point at which the higher-layer protocols interface with the network transport media"
+    },
+    {
+      "id": "eb277688-a2d4-452c-a84b-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 935.62,
+      "text": "So the network access there is a point at which the highest layer protocols interface with the network transport media."
+    },
+    {
+      "id": "f4fe2920-5666-4634-9eb0-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 943.9,
+      "text": "The internet layer is going to handle the routing of the packets so that that makes sure the packets get there."
+    },
+    {
+      "id": "e49b821a-3f9d-4325-abeb-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 949.63,
+      "text": "The transport layer is going to be your checksum so that make sure they get there"
+    },
+    {
+      "id": "5022c50c-1f25-4989-9573-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 954.53,
+      "text": "and the transport layer is going to validate that the data has not been corrupted."
+    },
+    {
+      "id": "39a3637c-fd07-4fc2-a43f-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 962.35,
+      "text": "And then the application layer interacts with the applications that need to gain access to the network services."
+    },
+    {
+      "id": "5f4f8045-0747-4270-aea1-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 969,
+      "text": "Circuit Switching Versus Packet Switching"
+    },
+    {
+      "id": "fa507518-fe89-4c63-984c-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 969,
+      "text": "Types of Switched Networks Circuit-switched netork • Two devices use the same path, or circuit, throughout a conversation • Example: Plain old telephone service (POTS) Packet-switched network • Separates messages into smaller, manageable-sized chunks called packets • Software applications may choose to use different packet sizes even when using the same protocol by Jones & Bartlett Learning, LLC an Ascend Learning Company. www.j"
+    },
+    {
+      "id": "6dc7ad4a-8cee-4362-a09b-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 969.44,
+      "text": "Circuit switching versus packet switching in circuit switching is the plain old telephone service."
+    },
+    {
+      "id": "750cae6a-09ab-4440-86c5-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 974.15,
+      "text": "So that is your analog telephone service. It was one path through four that that network connection and then packet switched as what we see today,"
+    },
+    {
+      "id": "40292db5-9317-4b84-8748-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 983.72,
+      "text": "right, where messages are broken up into smaller, manageable chunks and put on the wire."
+    },
+    {
+      "id": "7c82b427-0c9d-4a55-82fa-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 989.63,
+      "text": "So the example of a circuit switch network and they are out there. So where packet one,"
+    },
+    {
+      "id": "d53e3535-7316-4541-8c18-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 990,
+      "text": "Circuit-Switched Network"
+    },
+    {
+      "id": "b5985335-98ed-4346-90da-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 990,
+      "text": "Sending Computer Packet 1 Packet 3 Packet 2 Message Packet 1 Packet 3 Packet 2 Router Router Router FIGURE 3-5 Circuit-switched network. Packet 1 Packet 3 Packet 2 Receiving Computer Packet 1 Packet 3 Packet 2 Message Fragments Message Reassembled Message"
+    },
+    {
+      "id": "e4f8a007-f899-4ead-ba4d-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 994.43,
+      "text": "two and three will follow the same path every time through messages fragments come through and the message is read some packets switch."
+    },
+    {
+      "id": "c8ac1f24-aff6-42df-a5e6-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1004.06,
+      "text": "This is once again what we're used to."
+    },
+    {
+      "id": "7a8c67d4-9cb5-4b37-bb3b-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1005.62,
+      "text": "So the the the network transmission can take multiple pass through the network and then reassembled by by your receiving computer."
+    },
+    {
+      "id": "dd90bd69-36f2-4cc0-96b6-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1018.04,
+      "text": "So IP based communications, you get this this is going to cover TCB and IP, so this is the route of networking, right?"
+    },
+    {
+      "id": "c0cc7002-b633-4cb2-b9ac-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 1020,
+      "text": "IP-Based Communications (1 of 2)"
+    },
+    {
+      "id": "f96aa733-bd88-4ba3-bc33-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 1020,
+      "text": "Transmission Control Protocol (TCP) • Guarantees the delivery of a reliable stream of data between two computer programs • One of the most popular protocols that organizations use to communicate on the Internet • Operates at OSI Layer 4 Internet Protocol (I P) • Makes it possible to deliver packets across a complex network to a destination • Handles the routing decisions necessary to get packets from their source to the destination • Operates at OSI Layer 3 by Jones & Bart. Lea"
+    },
+    {
+      "id": "1d27628c-bbdd-4c19-aa6b-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1027.19,
+      "text": "So TGP guarantees the delivery of reliable stream between two computers."
+    },
+    {
+      "id": "397a32dc-8ac6-4b79-a4d6-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1033.88,
+      "text": "It's one of the most popular protocols that organizations use,"
+    },
+    {
+      "id": "7418c5f8-2553-40d9-9006-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1037.54,
+      "text": "so it operates in layer four and then IP makes it so possible to deliver the packets, right?"
+    },
+    {
+      "id": "9cedb1da-d68d-4a7f-bb13-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1044.35,
+      "text": "So the scandal surrounding handle surrounding decisions and operates at layer three IP based communications applications are designed and built."
+    },
+    {
+      "id": "cb877c75-42f7-45fa-8de8-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 1053,
+      "text": "Applications are designed and built knowing that TCP/IP is the transport protocol of choice Standard is so prevalent that network presence is often expressed as an IP address If you have an IP address, you're on the network IP address identifies a device or computer to a network as a unique node Private IP addresses identify nodes within an organization Applications that want to communicate over networks only need to reference the IP address of the destination node by Jones & Bartlett Learning, LLC an Ascend Learning Company. www"
+    },
+    {
+      "id": "48e82a45-1a94-4cf0-befa-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1055.69,
+      "text": "Knowing that TCP is the transport protocol is goes. So if people are built building applications for any other protocol, that's not necessarily true."
+    },
+    {
+      "id": "c56dc3e0-680d-4acb-a130-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1067.76,
+      "text": "But yeah, the TCP IP is the industry standard."
+    },
+    {
+      "id": "39b4c18f-d6d5-4b32-b58a-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1071.38,
+      "text": "Of course, IP address identifies a device or computer to a network as a uniquely unique node, right?"
+    },
+    {
+      "id": "0dec81ae-e549-4f94-a344-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1078.43,
+      "text": "And then private addresses. Private IP addresses are routed locally on the local network."
+    },
+    {
+      "id": "6615e2dc-be74-4165-b3bf-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1087.28,
+      "text": "Applications that want to communicate over networks only need to reference the IP address of the destination."
+    },
+    {
+      "id": "a0f882cf-7329-483a-b79e-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1092.47,
+      "text": "Right. So you just need to know where it's going. Network topology or overview, right?"
+    },
+    {
+      "id": "7ea0283d-e562-4de2-b6a6-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 1098,
+      "text": "Network Topology Overview"
+    },
+    {
+      "id": "f616bd2d-b3c2-45c3-83bf-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 1098,
+      "text": "• Network topology • The layout of how devices connect to a network • A map of the network that shows how devices connect to one another and how they use a connection medium to communicate • A node (server, computer, gmartphone, etc.) can physically connect to the network and has an assigned IP host address Physical topology The picture of the actual network devices and the medium the devices use to connect to the network Logical topology How the actual network works and how you transfer data in a network; view focuses more on how the network topology operates"
+    },
+    {
+      "id": "28994a81-1b16-4c3c-8086-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1098.68,
+      "text": "So this is the layout of how devices are connecting the network."
+    },
+    {
+      "id": "a5c3624f-f83f-449e-b800-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1102.91,
+      "text": "A map of the network shows how devices connect to one another and how they use a network."
+    },
+    {
+      "id": "0371e88f-a43d-44a1-81f2-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1108.4,
+      "text": "He's the connection medium to communicate so the node can be a server computer."
+    },
+    {
+      "id": "1c5d610c-2f2a-4461-a5c5-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1113.2,
+      "text": "Smartphone can physically connect to the network and sign an IP address."
+    },
+    {
+      "id": "c523a4b6-927c-4f32-ab19-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1119.8,
+      "text": "We're going to go over the physical and the logical topology physicals,"
+    },
+    {
+      "id": "5eb86700-f3e3-4ac4-b8e5-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1123.04,
+      "text": "the picture of how they actually connect up logical, how the network works and how you transfer data in a network, right?"
+    },
+    {
+      "id": "5d5e146e-1313-4ecb-9ca3-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1130.36,
+      "text": "So it's more of more of a layer three logical connection."
+    },
+    {
+      "id": "19c9f057-d853-4548-97c2-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1134.95,
+      "text": "So simple network diagram. This just shows multiple devices connect to a layer to switch and then the physical topology, right?"
+    },
+    {
+      "id": "ef9035b0-53ec-4cfd-9352-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 1137,
+      "text": "Simple Network Diagram"
+    },
+    {
+      "id": "3ca7a878-a84e-483a-852f-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 1137,
+      "text": "Printer Router Layer 2 Switch Laptop Desktop PC Smartphone FIGURE 3-7 Simple network diagram."
+    },
+    {
+      "id": "7a6f56b3-9d5f-45a3-8f26-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 1143,
+      "text": "Physical Network Topology"
+    },
+    {
+      "id": "8b7024b6-573f-4135-bed6-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 1143,
+      "text": "Office 100 Server Server Room 101 Server Office 102 FIGURE 3-9 Physical network topology."
+    },
+    {
+      "id": "a30dac5e-592f-413b-ac38-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1143.71,
+      "text": "So this is how they physically connect to that network."
+    },
+    {
+      "id": "08732a3f-71fb-49d2-85dd-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1149.99,
+      "text": "And then the logical so logical you're going to you're going to grip your servers in and their own network,"
+    },
+    {
+      "id": "625b2168-c161-41ba-919f-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 1152,
+      "text": "Web Server Firewall Demilitarized Zone Application Database Server LAN Internet Internal LAN"
+    },
+    {
+      "id": "5ff54bfd-b033-4f03-be37-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1158.09,
+      "text": "your internal LAN will be kind of an untrusted LAN and you're going to want to run everything up until a firewall and then the DMZ."
+    },
+    {
+      "id": "a1d37ee6-f072-43d4-aafd-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1167.36,
+      "text": "The DMZ is where the web server sits, right, so that people connect directly to directly to your web server from the internet."
+    },
+    {
+      "id": "369e47fc-8618-43d6-8ae0-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1174.92,
+      "text": "You can put it in the DMZ and restrict all data going in and out of that network."
+    },
+    {
+      "id": "2aea8e18-72e3-4eea-83a0-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1184.99,
+      "text": "It's some common network topologies these are good to for tests."
+    },
+    {
+      "id": "6ac93b2d-56c4-4d89-9422-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 1188,
+      "text": "Common Network Topologies"
+    },
+    {
+      "id": "8f67ffe1-da79-4f5c-96c9-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 1188,
+      "text": "Ring Point -to -Point Bus Full Mesh FIGURE 3-11 Common network topologies. Star Partial Mesh"
+    },
+    {
+      "id": "66b48f05-d102-4ca0-9d34-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1189.8,
+      "text": "The one one thing you want you want to pay attention to is the full match, right? So this is where you are."
+    },
+    {
+      "id": "cf8b7e79-d3c9-4925-b432-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1196.1,
+      "text": "You have full redundancy. So if you lose a link here and you stuff, connect multiple connections through that network."
+    },
+    {
+      "id": "1b8f5a96-de63-4777-bc7a-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1205.52,
+      "text": "This is a good slide that that kind of explains how a hub works versus a switch, right?"
+    },
+    {
+      "id": "bd9db634-bd04-45ec-a7c4-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 1206,
+      "text": "LAN Hub versus LAN Switch"
+    },
+    {
+      "id": "282e48f7-9cff-4c9f-9a8b-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 1206,
+      "text": "Frame Frame Frame Hub Frame Single Broadcast Domain FIGURE 3-19 LAN hub versus LAN switch. Frama Switch Frame Individual Broadcast Domains savor Aq"
+    },
+    {
+      "id": "a9dfae58-b1ee-416c-aa3b-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1211.67,
+      "text": "So you have a node here, you have a node here and you have a node here when this node wants to talk to this node in a switch."
+    },
+    {
+      "id": "f153b284-dd5f-4d0e-88fd-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1218.72,
+      "text": "It's an individual broadcast away in a hub."
+    },
+    {
+      "id": "7a802e80-deff-4840-a46c-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1223.25,
+      "text": "Everybody hears it right. So this one is going to hear as well as this one,"
+    },
+    {
+      "id": "6ee55f25-2f35-48dc-8e83-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1227.39,
+      "text": "this one's going to ignore it because it's going to say, Well, this was meant for that node right there."
+    },
+    {
+      "id": "b97017d3-6270-4c64-bf75-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1232.37,
+      "text": "It's not meant for me. I know that so."
+    },
+    {
+      "id": "4a62b9f6-5921-4e07-8b5f-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 1236,
+      "text": "Mesh, Fully Connected Mesh, and Hybrid Topologies"
+    },
+    {
+      "id": "0fa0e3e1-6e5f-417d-8ab2-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 1236,
+      "text": "Mesh topology A network layout in which all nodes are directly connected to all other nodes Hybrid topology A network that contains several different topologies Can provide fault tolerance for some nodes while providing flexibility for other parts of the network Full Mesh FIGURE 3-20 Fully connected mesh. Partial Mesh FIGURE 3-21 Partially connected mesh. cnq"
+    },
+    {
+      "id": "acb1156a-3213-4b5f-8afc-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1236.77,
+      "text": "Once again, this is a mesh technology and a hybrid technology, or it's a fully mesh versus partial mesh, and these are all network connections."
+    },
+    {
+      "id": "2c1acf5d-8393-47ae-acc1-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1249.53,
+      "text": "Sometimes you need a male friend or networking, right, so you get client server architecture."
+    },
+    {
+      "id": "f8f18213-27d8-4a07-ae29-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 1251,
+      "text": "Internetworking Terms (1 of 2)"
+    },
+    {
+      "id": "1c559d3d-e4f5-4f8e-9cb3-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 1251,
+      "text": "Client/server architecture • Users interact with enterprise applications via local software running on client devices that use a network to connect to, and request services from, one or more servers • Depends on client/server internetworking Peer-to-peer internetworking • The use of an enterprise network for peers to exchange messages without depending on a central server to manage connections or message handling Most of today's digital networks can support client/server and peer-to-peer communications by Jones & Bartlett Learning, LLC an Ascend Learning Company."
+    },
+    {
+      "id": "9d158e21-0005-430d-88bc-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1254.33,
+      "text": "Users interact with enterprise applications via local servers, software running on client devices that use a network to connect,"
+    },
+    {
+      "id": "e00500d1-bbc2-4fcd-bc31-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1262.28,
+      "text": "to write and request services from one or more source servers."
+    },
+    {
+      "id": "0bdeccf2-206f-4b58-a730-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1265.82,
+      "text": "So Client Connect services, client requests, services from a server, peer to peer networking, its use of enterprise networks, but goes into this."
+    },
+    {
+      "id": "e64877c3-ad5c-42dd-b5ef-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1277.49,
+      "text": "I'm not going to go into it too deep. It's it's it's good to know. But mostly most of your networks can be a client server."
+    },
+    {
+      "id": "14f21858-9391-465b-94db-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 1287,
+      "text": "Intranet • An internal network that only employees can access • A private network within that organization's IP network infrastructure Extranet • A remotely accessible network that an organization makes accessible to its business partners and suppliers through the public Internet"
+    },
+    {
+      "id": "a59d2c8b-ad71-46f9-af12-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1288.26,
+      "text": "Internet or internet versus intranet, so internet is an internal network, you know,"
+    },
+    {
+      "id": "ac866027-1a6a-4a83-bf76-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1294.83,
+      "text": "large corporations are going to have an internet and then anything, any services they need outside of that extra."
+    },
+    {
+      "id": "3ba171dc-d93a-40a0-895b-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1303.23,
+      "text": "You have corporations that have an intranet website, right?"
+    },
+    {
+      "id": "a3a584cd-cd7b-4d38-9e3d-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1307.28,
+      "text": "So it's can only be accessed locally. Skip that."
+    },
+    {
+      "id": "8bb02fe9-3759-4131-a8a2-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 1314,
+      "text": "Internetworking with Bridges"
+    },
+    {
+      "id": "fd3993de-5547-4518-9d0d-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 1314,
+      "text": "Internetworking at the Data Link Layer requires a bridge Easiest way to interconnect two networks is to place a MAC layer bridge in between the two networks Bridge Examinps the MAC address of each frame received Makes a filtering or forwarding decision based on the MAC address forwarding table by Jones & Bartlett Learning, LLC an Ascend Learning Company. wwwjb"
+    },
+    {
+      "id": "5902c028-06f4-48c5-a7e1-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1317.57,
+      "text": "So this is good as far as Mac address for tabling, Mac McAndrews Table is going to map a Mac address to a Porter right in a Mac address table."
+    },
+    {
+      "id": "2dad9293-d3c9-4f5b-add1-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 1320,
+      "text": "MAC Address Forwarding Table"
+    },
+    {
+      "id": "e1473935-8ece-4047-bf1d-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 1320,
+      "text": "Port 1 Port 2 MAC Layer Address Table Port 1 Port 2 FIGURE 3-24 MAC address forwarding table."
+    },
+    {
+      "id": "8822185a-0036-48b1-a628-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1331.04,
+      "text": "The switch is going to the switch is going to learn where devices are on the network and when they receive a packet for that Mac address."
+    },
+    {
+      "id": "3f229f25-5216-488d-a633-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1340.49,
+      "text": "It's going to know where to send it to an internet networking with switches, which is essentially a bridge with more than two ports."
+    },
+    {
+      "id": "02a675bb-c0bc-45c4-86d6-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 1347,
+      "text": "Internetworking with Switches (1 of 2)"
+    },
+    {
+      "id": "89359528-bb04-445e-a643-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 1347,
+      "text": "Switch Is essentially a bridge with more than two ports Often has the capability to connect many devices and networks; a bridge generally connects two networks Operates as an OSI Layer 2 device Uses MAC addresses and builds address tables of devices connected to each physical port Switches that connect multiple devices or networks keep track of Media Access Control (MAC) addresses on all ports When the switch sees an Ethernet frame destined for a specific MAC address, it forwards that frame to that port by Jones & Bartlett Lea Awn, -&Jerk.,"
+    },
+    {
+      "id": "e54ce0cd-ff20-495d-b14c-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1352.79,
+      "text": "You're going to connect multiple devices to a switch. That switch is going to keep track of the Mac addresses for all ports,"
+    },
+    {
+      "id": "f4610576-3231-4654-83eb-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1360.56,
+      "text": "and when it receives a packet for a device that's going to check its Mac address table and send that packet down the port."
+    },
+    {
+      "id": "59a4bdab-ecb5-45ca-9793-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1373.8,
+      "text": "Slayer two switches versus layer three switches, layer two switches operated the date and length level layer."
+    },
+    {
+      "id": "993047ab-17c5-4b7c-8bc6-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 1374,
+      "text": "Layer 2 switches Operate at the Data Link Layer Examine the MAC layer addresses of Ethernet frames Layer 3 switches Operate at either the Data Link Layer or Network Layer Typically have software that lets them function like Layer 2 switches or multiport bridges Usually operate at the Network Layer that examines the network layer address within the Ethernet frame Can look up the destination IP network number in their IP routing tables, and then make a path determination decision"
+    },
+    {
+      "id": "e5ad2b32-42d5-4e70-adec-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1379.97,
+      "text": "They examine the back entrance layer of Ethernet frames, layer three switches, switches operate at both."
+    },
+    {
+      "id": "b8dea99f-ec55-49d4-b412-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1388.46,
+      "text": "So if two typically the the layer two switch, it can be licensed to be a layer three switch."
+    },
+    {
+      "id": "cb18852d-ebe6-4a9f-bad4-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1400.18,
+      "text": "As discussed, been doing a lot of that where they have a switch that can be both on the layer"
+    },
+    {
+      "id": "f84838e8-8bf7-4f3b-a568-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1405.95,
+      "text": "three switches are nice because used to be the layer two switch in a router."
+    },
+    {
+      "id": "e5399554-4bcf-4212-bf8a-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1411.11,
+      "text": "And if you wanted to talk between networks, you needed a router where now the layer three switch will be able to do that."
+    },
+    {
+      "id": "e5d71874-d98e-400c-81a5-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1422.43,
+      "text": "Once again, Robert Browder operates at a network layer and is strictly a layer three device."
+    },
+    {
+      "id": "2f906519-569d-4a7a-9b5e-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 1425,
+      "text": "Internetworking with Routers Router Operates at the Network Layer Is the same thing as a Layer 3 switch, but is typically used for WAN circuit connections, campus backbone connections, and building backbone connections Can make intelligent decisions on where to send packets Instead of just reading the MAC address and forwarding a packet based on a forwarding table, can see the packet's Network Layer address or IP address Network Layer address contains information about the destination network number and host number Performs a path determination calculation to find the best path for the IP packets to traverse Typically has redundant processors and plenty of memory Takes longer to examine a packet than for a Layer 2 switch or bridge"
+    },
+    {
+      "id": "ca66295f-8de6-4276-a226-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1431.01,
+      "text": "Let's see it make tough decisions on where to send the package, right?"
+    },
+    {
+      "id": "f56cb91d-92a8-41bf-a2a9-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1434.76,
+      "text": "So instead of just read the Mac address and doing that, it has a routing table where it keeps track of all the different networks."
+    },
+    {
+      "id": "e7f9cf76-535c-47e2-a15c-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1447.15,
+      "text": "And this is an example of the the right cash civil rights to the IP routing table,"
+    },
+    {
+      "id": "4fdf5115-948c-4d4a-979b-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 1449,
+      "text": "Router ARP Cache Table and IP Routing Table"
+    },
+    {
+      "id": "9e45bfa8-cf1c-462a-a397-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 1449,
+      "text": "Eth Eth 2 ARP Cache Address Table Eth 1 Eth 2 (Eth 1) (Eth 2) IP Routing Table FIGURE 3-25 Router ARP cache table and IP routing table."
+    },
+    {
+      "id": "01ebe574-e3db-4144-adbe-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1454.17,
+      "text": "and it will once again keep track of the routes and networks, different networks and where they physically connect to."
+    },
+    {
+      "id": "47667d26-a4a4-41c0-84ef-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1464.61,
+      "text": "So in this example, once every 230 got one that zero such 24 as one network 170 230 to zero is less 24 as another network."
+    },
+    {
+      "id": "a1c7fc48-ad48-4036-a335-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1476.82,
+      "text": "The one that zero network hangs off either not one."
+    },
+    {
+      "id": "64e82610-d3ae-483f-8993-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1482.31,
+      "text": "The 2.0 hangs up the Ethernet to a receives a packet."
+    },
+    {
+      "id": "1cf26faf-7d25-49a9-9304-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1486.96,
+      "text": "This router is going to know where to send it to, right?"
+    },
+    {
+      "id": "a27df95d-d75f-4956-92d6-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1493.84,
+      "text": "So routers examine packets only informants understand and network, then must use protocols that routers can understand that this can cause challenges."
+    },
+    {
+      "id": "38dd4923-1d70-44b4-a793-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 1494,
+      "text": "Internetworking with a Bridge/Router Routers can examine packets only in formats they understand All network nodes must use protocols the routers understand; can cause challenges Nonroutable protocol does not have a Network Layer address; routable protocol has a Network Layer address that is routable Brouter A device that can act as a bridge or router Is the same thing as a Layer 3 switch with Layer 2 bridging software Bridges Ethernet frames that are nonroutable and will route IP packets that are routable Is a more flexible and powerful internetworking device for networks, given that it can interconnect LANs at the Data Link Layer or Network Layer by Jones & Bartlett Lea Rued"
+    },
+    {
+      "id": "0bd2a6ed-d283-4473-a0c5-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1506.23,
+      "text": "So nonrefundable protocols did not have a network Legere address."
+    },
+    {
+      "id": "6f89a3c9-466a-4cb7-b41e-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1510.94,
+      "text": "But while the protocols have a network layer address that is regrettable, they're going to go into the broader book covers."
+    },
+    {
+      "id": "543dc584-55aa-474c-97de-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1520.73,
+      "text": "This is a device that can be a bridge or a router. It's the same thing as the layer three switch."
+    },
+    {
+      "id": "df5b5928-b310-4fd6-8b8d-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1526.12,
+      "text": "I've only heard of layer three switches. Very rarely have I've heard of the router or be router."
+    },
+    {
+      "id": "ce8d433b-fc2a-4d4c-a3cb-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1535.26,
+      "text": "All right. Switch concepts. This slide gives you physical versus logical network segmentation."
+    },
+    {
+      "id": "bbb850a9-e0b7-4e55-975d-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 1536,
+      "text": "Switching Concepts"
+    },
+    {
+      "id": "bc6a08bb-be02-4080-9acc-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 1536,
+      "text": "LAN switches rely on VLANS to share LAN traffic Engineering VLAN Accounting VLAN Layer 2 Switch Routers rely on IP addressing to define IP subnetworks IP Subnet Sales VLAN Sales VLAN IP Subnet Accounting VLAN Engineering VLAN Virtual LANs IP Subnet IP Subnet IP Subnet IP Subnet FIGURE 3-26 Physical versus logical network segmentation."
+    },
+    {
+      "id": "bd90069f-b2f7-41dc-ab62-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1546.66,
+      "text": "So in this layer, to switch, where to switch keeps track of the volumes, right?"
+    },
+    {
+      "id": "6dd60973-7909-41df-abba-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1554.05,
+      "text": "So each of these are virtual land and writers rely on IP addresses."
+    },
+    {
+      "id": "a6f63929-e1f5-4e67-bba1-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1561.12,
+      "text": "So they're going to they're going to have some nets that where they keep track of the different networks."
+    },
+    {
+      "id": "c11cd7af-2188-4af3-8490-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 1572,
+      "text": "Switch Functionality"
+    },
+    {
+      "id": "ac4c51f3-7390-40ef-93ef-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 1572,
+      "text": "Layer 2 versus workstation connectivity MAC addressing tables Power over Ethernet (PoE) switch ports Forwarding/ filtering (VLANs) Preventing broadcast storms caused by loops Layer 2 or Layer 3 switch resiliency"
+    },
+    {
+      "id": "60744070-c3b8-49d0-b206-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1572.49,
+      "text": "The slide is good and what's going to make these slides available?"
+    },
+    {
+      "id": "c5591fda-bd5f-4e2e-82f3-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1576.67,
+      "text": "Take a look at it, that layer two versus layer three."
+    },
+    {
+      "id": "9e2f6672-86d4-41c6-81d4-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1581.77,
+      "text": "It's going to Mac address tables for and filtering prevents broadcast doors caused by loops, power or."
+    },
+    {
+      "id": "cfc5c96b-bbc9-4afb-91f7-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1590.44,
+      "text": "We didn't really talk about that too much, but that power over Ethernet switches can provide power to the access point her phone that needs power."
+    },
+    {
+      "id": "e18bed0b-df9d-40ad-aee7-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1598.15,
+      "text": "So you have to worry about providing power separately."
+    },
+    {
+      "id": "dff8cfc9-df8d-4638-88f8-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1601.93,
+      "text": "This is real nice for access points so you don't have to run electricity to power that access point."
+    },
+    {
+      "id": "679c9835-e8c7-4e52-ba16-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1607.28,
+      "text": "The wireless access point of the VLANs layer two layer three switch resiliency so."
+    },
+    {
+      "id": "b4ef7971-e723-4a4c-b3de-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1615.71,
+      "text": "Faulty methods. The book goes into this I can't go too deep into this, one thing that's nice is so,"
+    },
+    {
+      "id": "45c0781a-7be8-4b25-8e43-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 1617,
+      "text": "Forwarding Methods"
+    },
+    {
+      "id": "2eb1f874-fcb3-45d2-b85c-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 1617,
+      "text": "IEEE 802.3 or Ethernet v2.0 Frame Format 1500-Byte Frame Size In IEEE 802.3 or Ethernet v2.0 Frame MAC Address Header FIGURE 3-27 Forwarding methods. IEEE 802.3 or Ethernet v2.0 Frame Format Store -and -forward switch examines IEEE 802.3 or Ethernet v2.0 Frame LAN Switch Cutthrough switch examines only MAC address header and then forwards MAC Address Header"
+    },
+    {
+      "id": "13397ce8-4e4c-4789-9f98-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1625.1,
+      "text": "so switches become more efficient, and the cut through is just a faster form of switching."
+    },
+    {
+      "id": "35ebe605-84a5-4b0f-8292-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1633.11,
+      "text": "That's probably the one thing you take off that that's either. And then there's another slide that kind of goes into the same thing."
+    },
+    {
+      "id": "e7dc39c1-413d-47be-aba3-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 1638,
+      "text": "Switch Forwarding Methods"
+    },
+    {
+      "id": "9734eeb0-b70f-46a9-b61a-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 1638,
+      "text": "Cut-through switching As LAN switch reads the destination MAC address, it starts to forward the packet to the destination and does not examine the entire frame Increases network throughput and performance LAN switches must receive the entire Ethernet frame and make forwarding decision based on MAC address table Device can drop any packets with errors prior to forwarding them Uses less of a network's capacity but increases latency"
+    },
+    {
+      "id": "17d1c5c1-066e-4002-a507-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 1644,
+      "text": "route"
+    },
+    {
+      "id": "38749620-5678-41ec-9182-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 1644,
+      "text": "Copyright () 2022 by Jones & Bartlett Learning, LLC an Ascend Learning Company."
+    },
+    {
+      "id": "7683cd74-85bb-4fbf-bf1e-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1645.17,
+      "text": "Running concepts, these are important to know the dynamic route versus static route dynamics,"
+    },
+    {
+      "id": "b6dd2d27-9a9b-4d3c-83f8-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1650.96,
+      "text": "and of course, the Learn Route static crowd is configured and network playing address, of course."
+    },
+    {
+      "id": "127710ca-78f7-44e2-9835-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1658.86,
+      "text": "So there are two layer three resiliency. The book just touches on this."
+    },
+    {
+      "id": "ec2f6352-762b-4bc0-a7e6-ae21012ae4bc",
+      "type": "CandidateSmartOcrToc",
+      "seconds": 1659,
+      "text": "Resiliency and Redundancy"
+    },
+    {
+      "id": "b1458345-9b4e-44f5-8841-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 1659,
+      "text": "Layer 2 Layer 3 Resiliency Virtual Networking Networking Components Network Storage Types • Enabling resiliency protocols, such as Spanning Tree Protocol (STP) and Resilient Ethernet Protocol (REP), to avoid network communication interruptions • Supporting alternate routes to a WAN when the primary route is unavailable • Example: Cisco Hot Standby Routing Protocol (HSRP) • Implementing some network devices as virtual machines (VMs) or containers, or building entire virtualized networks • Implementing network storage devices as VMs; storage area networks and network attached storage"
+    },
+    {
+      "id": "0a45f1e6-eff8-4dc6-aac9-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1665.39,
+      "text": "This is, I mean, layer three, resiliency is so pretty much a a course on our on to its own."
+    },
+    {
+      "id": "ce44fbd2-cb00-43e8-b86d-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1674.18,
+      "text": "There are two resiliency those the mandatory protocol C have two physical"
+    },
+    {
+      "id": "ac8895ac-5c70-4cee-9030-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1679.25,
+      "text": "connections and once blocked so that you don't have a loop for storage types,"
+    },
+    {
+      "id": "df4ff55b-efd1-4905-97d3-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1686.6,
+      "text": "virtual networking concepts. So implementing some network devices as virtual machines or containers."
+    },
+    {
+      "id": "dbec7be3-4bec-482a-9948-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1700.35,
+      "text": "And then this summer, this is what we learn, we learned a lot is there is a lot in this chapter."
+    },
+    {
+      "id": "ebcb328a-2b2a-4b63-a3d2-ae21012ae43c",
+      "type": "OCR Output",
+      "seconds": 1701,
+      "text": "Summary The OSI and TCP/IP Reference Models TCP/IP suite Network topologies Circuit and packet switching IP-based communications and convergence by Jones & Bartlett Learning, LLC an Ascend Learning Company www"
+    },
+    {
+      "id": "82348dc4-2e6c-4db2-b566-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1705.18,
+      "text": "I'm really focused on Chapter three. There really is a lot in that."
+    },
+    {
+      "id": "f6f1b824-3ef2-4251-bade-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1710.73,
+      "text": "In that chapter somewhere, though, the OSAI model, we learned about that by reference models to sweet network topologies,"
+    },
+    {
+      "id": "a2f35c47-f2d0-4bd0-a89a-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1722.34,
+      "text": "circuit and packet switching and IP based configuration communications and convergence."
+    },
+    {
+      "id": "7e748810-5cc2-476b-bd2b-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1727.51,
+      "text": "So once again, read Chapter one through three."
+    },
+    {
+      "id": "e7520399-fe58-43a9-a03c-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1731.54,
+      "text": "Do the assignments. I am going to have some office time Thursday."
+    },
+    {
+      "id": "fcbe75e9-e3ca-4928-a01b-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1738.03,
+      "text": "Let's try between six and seven. You see it in the week and the announcement."
+    },
+    {
+      "id": "4c37b39d-b9fc-4caa-9365-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1741.82,
+      "text": "So thank you very much for your time. I apologize for all the slides."
+    },
+    {
+      "id": "65959522-c147-49f4-832a-ae21012aa5a7",
+      "type": "MachineTranscript",
+      "seconds": 1745.2,
+      "text": "I will make the slide deck available. Thank you."
+    }
+  ]
+}

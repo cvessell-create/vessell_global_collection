@@ -13,7 +13,8 @@ from collections import Counter
 from datetime import date, timedelta
 from pathlib import Path
 from typing import Any
-from xml.etree import ElementTree
+
+from defusedxml import ElementTree
 
 from vessell.evaluation import sha256, write_reports
 
@@ -214,7 +215,7 @@ def audit_data(
         "limitation": "Bundle shape only, not STIX conformance or negative labels/patch outcomes.",
     }
     checks["state_travel_advisories.xml"] = {
-        "items": len(ElementTree.parse(data_dir / "state_travel_advisories.xml")
+        "items": len(ElementTree.parse(data_dir / "state_travel_advisories.xml", forbid_dtd=True)
                      .findall("./channel/item")),
         "evidence_role": "POLICY_CONTEXT_NOT_EVENT_PROBABILITY",
     }

@@ -1,0 +1,17 @@
+{
+  "configurations": [
+    {
+      "name": "Node native addon headers",
+      "includePath": [
+        "${workspaceFolder}/cybersecurity/node_modules/node-addon-api",
+        "/opt/homebrew/include/node",
+        "/usr/local/include/node",
+        "/usr/include/node",
+        "${env:HOME}/.node-gyp/**/include/node"
+      ],
+      "cppStandard": "c++17",
+      "cStandard": "c17"
+    }
+  ],
+  "version": 4
+}

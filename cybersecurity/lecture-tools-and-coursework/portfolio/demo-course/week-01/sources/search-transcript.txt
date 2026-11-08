@@ -1,0 +1,4 @@
+Synthetic demonstration, not a lecture transcript.
+[00:00:00] Packet switching divides a message into packets. Routers forward packets toward their destinations.
+[00:01:00] Circuit switching reserves a communication path for a session.
+[00:02:00] Unified communications coordinates messaging, presence, voice and video services.

@@ -3,6 +3,10 @@
 
 from __future__ import annotations
 
+import json
+from pathlib import Path
+from types import SimpleNamespace
+
 import pytest
 
 from vessell.provenance import SourceStatus
@@ -91,11 +95,45 @@ def test_si_cli_matrix_and_coordinate(capsys: pytest.CaptureFixture[str]) -> Non
     assert "SI Level 3 autonomous coordination complete" in captured_coord.out
 
 
-def test_orchestrator_run_autonomous_simulation_loop() -> None:
+def test_orchestrator_run_autonomous_simulation_loop(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    game_dir = tmp_path / "game"
+    script = game_dir / "scripts" / "autonomous-interop.js"
+    script.parent.mkdir(parents=True)
+    script.write_text("// Synthetic interop fixture; no game code is executed.\n", encoding="utf-8")
+
+    def fake_run(
+        command: list[str],
+        *,
+        cwd: str,
+        capture_output: bool,
+        text: bool,
+        check: bool,
+    ) -> SimpleNamespace:
+        assert command == ["node", str(script), "--steps=5"]
+        assert cwd == str(game_dir)
+        assert capture_output is True
+        assert text is True
+        assert check is False
+        return SimpleNamespace(
+            returncode=0,
+            stdout=json.dumps(
+                {
+                    "arenaUrl": "https://example.test/",
+                    "roundSettled": True,
+                    "tacticalStepsCount": 5,
+                    "receipts": [{"kind": "synthetic"}],
+                }
+            ),
+            stderr="",
+        )
+
+    monkeypatch.setattr("vessell.si_agent.subprocess.run", fake_run)
     orchestrator = AutonomousSIOrchestrator()
-    res = orchestrator.run_autonomous_simulation_loop(steps=5)
+    res = orchestrator.run_autonomous_simulation_loop(game_repo_dir=game_dir, steps=5)
     assert res["event_chain_verified"] is True
     assert res["steps_executed"] == 5
     assert len(res["receipts"]) > 0
     assert len(res["learning_insights"]) > 0
-

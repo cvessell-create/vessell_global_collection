@@ -16,15 +16,21 @@ import urllib.request
 from datetime import UTC, date, datetime, timedelta
 from typing import Any
 
+from vessell.safe_http import safe_urlopen
+
 KEV_FEED_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
 DEFAULT_LOOKBACK_DAYS = 14
 DEFAULT_LIMIT = 10
 
 
 def fetch_kev_catalog(url: str = KEV_FEED_URL, timeout: float = 10.0) -> dict[str, Any]:
-    """Fetch the raw CISA KEV catalog JSON from the official feed."""
+    """Fetch KEV JSON from the official feed or an explicitly supplied public URL.
+
+    Custom URLs and redirects are public-network-only; accepting their response
+    does not establish CISA authorship or validate the catalog's assertions.
+    """
     request = urllib.request.Request(url, headers={"User-Agent": "VesselFramework-CaseIntake/1.0"})
-    with urllib.request.urlopen(request, timeout=timeout) as response:
+    with safe_urlopen(request, timeout=timeout) as response:
         payload = response.read().decode("utf-8")
     data = json.loads(payload)
     if not isinstance(data, dict):

@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0",
+  "collected_at": "2026-10-28",
+  "unit": "TCP/UDP discussion; official week NOT_SUPPLIED",
+  "video": {
+    "id": "youtube-bDjP6bQLy3M",
+    "url": "https://www.youtube.com/watch?v=bDjP6bQLy3M",
+    "title": "tcp vs udp compared and explained in simple terms | CCNA 200-301",
+    "channel": "NETWORKING WITH H",
+    "published_date_as_displayed": "2020-10-26",
+    "listed_duration_seconds": 398,
+    "duration_measured_from_media": false,
+    "chapter_markers": [
+      {"seconds": 0, "title": "Introduction to transport"},
+      {"seconds": 109, "title": "TCP functionality"},
+      {"seconds": 260, "title": "UDP functionality"},
+      {"seconds": 318, "title": "TCP and UDP comparison"}
+    ],
+    "access": "DIRECT_PAGE_METADATA_AND_OWNER_SUPPLIED_TRANSCRIPT",
+    "transcript": {
+      "status": "OWNER_SUPPLIED_IN_CHAT_AFTER_BROWSER_FAILURE",
+      "method_attempted": "Expanded description and selected legitimate Show transcript UI",
+      "segments_observed": 0,
+      "follow_up_after_owner_login": {
+        "owner_report": "Owner reported logging in and transcript loading",
+        "checked_at": "2026-10-28T19:29:03Z",
+        "action": "Re-inspected the shared page and selected the Transcript tab again",
+        "segments_observed": 0,
+        "visible_panel": "In this video / Chapters / Transcript with no speech text",
+        "result": "STILL_LOADING_OR_FAILED_FROM_AGENT_VIEW; owner report not disputed",
+        "scope": "Visible shared browser panel only; no account or credential inspection"
+      },
+      "coverage": "NOT_VERIFIED",
+      "owner_supplied_follow_up": {
+        "received_at": "2026-10-28",
+        "method": "Owner pasted timestamped transcript into chat",
+        "first_cue_seconds": 0,
+        "last_cue_seconds": 388,
+        "listed_video_duration_seconds": 398,
+        "audio_verified": false,
+        "full_caption_export_verified": false,
+        "stored_derivative": "notes.md#timestamped-video-concepts-and-qualifications",
+        "storage": "Original paraphrases and qualifications only; raw pasted transcript remains in conversation",
+        "unresolved_transcriptions": ["syslock at 05:10", "rgsb at 05:14"],
+        "scope": "All supplied transcript text reviewed; no audio or visual-frame verification"
+      },
+      "limit": "Initial browser recovery failed; supplied transcript is usable evidence of supplied wording, not independently authenticated speech or complete caption coverage"
+    },
+    "playback": {
+      "status": "FAILED_IN_INTEGRATED_BROWSER",
+      "media_ready_state_observed": 0,
+      "position_seconds_observed": 0,
+      "visible_error": "An error occurred. Please try again later.",
+      "audio_or_video_saved": false,
+      "frames_reviewed": 0
+    },
+    "whisper": {
+      "status": "NOT_RUN",
+      "reason": "No authorized local media file supplied or obtained; no audio transcription claimed"
+    }
+  },
+  "sources": [
+    {"id":"youtube-transcript-owner-supplied","url":"https://www.youtube.com/watch?v=bDjP6bQLy3M","access":"USER_SUPPLIED_TRANSCRIPT_READ","sections_reviewed":"All supplied text, timestamp cues 00:00-06:28","supports":"Presenter-attributed comparison, connection setup, retransmission and application examples as transcribed","provenance_root":"youtube-bDjP6bQLy3M","independent_of_watch_page":false,"limit":"Not audio-verified; absolute delivery/speed claims qualified; unclear protocol names unresolved; no cyberattack discussion"},
+    {"id":"rfc9293","url":"https://www.rfc-editor.org/rfc/rfc9293.html#section-2.2","access":"PRIMARY_OPENED","sections_reviewed":"2.2 and beginning of 3.1","supports":"TCP ordered reliable byte-stream service, connection orientation and ports"},
+    {"id":"rfc768","url":"https://www.rfc-editor.org/rfc/rfc768.html","access":"PRIMARY_OPENED","sections_reviewed":"Introduction, format, fields and protocol application","supports":"UDP datagrams, lack of delivery/duplicate guarantees, eight-byte header and name service example"},
+    {"id":"rfc8085","url":"https://www.rfc-editor.org/rfc/rfc8085.html","access":"PRIMARY_OPENED","sections_reviewed":"Abstract and opening context","supports":"UDP upper-layer congestion, reliability and design responsibilities"},
+    {"id":"rfc9000","url":"https://www.rfc-editor.org/rfc/rfc9000.html","access":"PRIMARY_OPENED","sections_reviewed":"Title and abstract","supports":"QUIC UDP-based secure transport with streams and accompanying loss/congestion mechanisms"},
+    {"id":"rfc4987","url":"https://www.rfc-editor.org/rfc/rfc4987.html","access":"PRIMARY_OPENED","sections_reviewed":"Abstract, introduction and defenses table of contents","supports":"SYN state exhaustion and named defense classes; no measured defense efficacy"},
+    {"id":"rfc5358","url":"https://www.rfc-editor.org/rfc/rfc5358.html","access":"PRIMARY_OPENED","sections_reviewed":"1-3 and opening of 4","supports":"DNS reflection/amplification, source spoofing, source validation and restricted recursion"}
+  ],
+  "search_records": [
+    {
+      "query": "TCP/UDP concepts and qualifications in owner-pasted transcript",
+      "tool": "Direct reading of user message",
+      "scope": "One supplied timestamped transcript, cues 00:00-06:28",
+      "result_count": 1,
+      "result_unit": "user-supplied transcript reviewed",
+      "limit_hit": false,
+      "primary_source_opened": false,
+      "status": "USER_SUPPLIED_SOURCE_REVIEWED",
+      "what_was_not_checked": "Audio correspondence, full caption export, visual examples, unresolved protocol names or measured protocol prevalence"
+    },
+    {
+      "query": "bDjP6bQLy3M transcript and captions",
+      "tool": "Integrated browser description/transcript controls",
+      "scope": "One supplied watch page",
+      "result_count": 0,
+      "result_unit": "transcript segments",
+      "limit_hit": false,
+      "primary_source_opened": true,
+      "status": "NOT_RECOVERED_IN_SCOPE",
+      "what_was_not_checked": "No downloaded media, full playback, audio review or all possible caption tracks"
+    },
+    {
+      "query": "Exact video ID/title transcript plus UDP reflection defenses",
+      "tool": "web_search",
+      "scope": "Returned search summary and leads",
+      "result_count": 0,
+      "result_unit": "usable transcripts returned",
+      "limit_hit": "NOT_REPORTED",
+      "primary_source_opened": false,
+      "status": "WORKING HYPOTHESIS",
+      "what_was_not_checked": "Search backend coverage; secondary defense pages were not adopted"
+    },
+    {
+      "query": "TCP, UDP, QUIC, SYN flood and recursive DNS reflection specifications",
+      "tool": "web_fetch",
+      "scope": "Six explicitly named RFC Editor documents and bounded sections",
+      "result_count": 6,
+      "result_unit": "primary documents opened",
+      "limit_hit": true,
+      "primary_source_opened": true,
+      "status": "SOURCE-ESTABLISHED",
+      "what_was_not_checked": "Entire RFC bodies, errata, deployment reachability, current attack prevalence and instructor answer key"
+    }
+  ],
+  "derivatives": ["notes.md", "response.md", "knowledge.json"],
+  "interpretation": "Original assistant synthesis of opened standards and owner-supplied timestamped transcript; transcript paraphrases and standards qualifications remain distinct. Initial browser failures preserved; no audio verification, independent transcript corroboration or transcript fabrication claimed.",
+  "live_attack_testing": false,
+  "model_training_performed": false,
+  "human_review": "PENDING"
+}

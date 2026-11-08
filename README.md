@@ -26,7 +26,26 @@ Superseded setup notes, demonstration skills and reports are in the
 [GitHub agent integration](docs/github-agent-integration.md) |
 [Review workspace](docs/ambient-workflows.md)
 
-## Product focus: 
+[Vessell Creator workflow](docs/vessell-creator-workflow.md): bounded local
+research intake, project-scoped engineering memory, context packets, and
+explicitly gated completion checks. The [Web Research Engine](docs/web-research-engine.md)
+adds direct, owner-approved URL extraction without requiring a paid search API;
+its Research Pipeline adds DNS-pinned HTML/PDF ingestion, page-level provenance,
+an inspectable lexical evidence gate, and extractive citation reports.
+
+[Read-only Flipper USB bridge](docs/flipper-bridge.md): local firmware observations
+and explicitly requested local specialist submission; no radio commands or flashing.
+The separate [human-controlled game sandbox](docs/flipper-sandbox.md) adds a
+reviewed companion controller/display around Hail's retained native test slice,
+not the live campaign.
+
+[Local Hivemapper companion](companions/hivemapper/README.md): manually record
+mapping sessions, USD costs and pending/received HONEY, then explicitly save or
+export. Its optional localhost fleet API adapter is disabled by default and
+does not establish original-HDC eligibility. No live phone-app, dashcam, wallet,
+transaction or Flipper integration.
+
+## Product focus
 
 It will organize evidence, research options and
 prepare responses for human review. Evidence analysis is its supporting engine.
@@ -55,6 +74,7 @@ See [VISION_AND_SCOPE.md](VISION_AND_SCOPE.md).
 | [Local verifier](docs/claim-verifier.md) | Bounded assessment of supplied material | Analysis-only; it does not authenticate supplied sources or release a report |
 | [GitHub agent integration](docs/github-agent-integration.md) | Public discovery, reference search and owner-authorized Actions analysis | Non-sensitive unreleased previews only; remote deployment/adoption not verified |
 | [Human review workspace](docs/ambient-workflows.md) | Supporting control plane | Existing single-owner review, not demonstrated family isolation |
+| [Offline security auto-triage](docs/security-auto-triage.md) | Conditional attack paths, hardening and patch-verification plans | Synthetic-first draft analysis; no live scanning, exploit verification, patch execution or release authority |
 | [Protection guide](docs/personal-family-protection-guide.md) | Rights/process reference and response preparation | Owner-review draft; source access is not a legal eligibility finding |
 | [Personal/family specification](docs/personal-family-agent-spec.md) | Proposed safety, permissions and lifecycle contract | No new runtime, account integration, monitoring or filing capability |
 
@@ -307,3 +327,12 @@ tools retain their entry points and tests. The original paper, source logs,
 six-pillar skills and licences remain at their established paths.
 Historical game experiments are described separately in
 [game integration](docs/game-integration.md); they are not the live campaign.
+
+### Cybersecurity coursework toolkit
+
+[cybersecurity/](cybersecurity/README.md) is a separate, owner-led Node.js
+project (password-lab exercises, an offline hash cracker, and a scoped
+evidence-collection toolkit) integrated from local coursework. It has its own
+`package.json`/tests and is not wired into the Python `vessell` package. See
+its README for authorization requirements before running any of its tools;
+`node_modules/` and generated `runs/` output are git-ignored.

@@ -115,6 +115,79 @@ def test_inaccessible_claude_account_is_unverified():
     assert any("paste material" in reason for reason in result.reasons)
 
 
+def test_owner_verified_clears_the_gate_and_names_the_verifier():
+    owner_record = record(
+        status=EvidenceStatus.OWNER_VERIFIED,
+        owner_verified_by="Christopher Vessell",
+        primary_source="",
+        primary_source_opened=False,
+        result_count=0,
+        reference_citation=(
+            "Doyle, J. (1979). A Truth Maintenance System. "
+            "Artificial Intelligence, 12(3), 231-272. (docs/references.md)"
+        ),
+    )
+    result = evaluate_claim(ClaimType.CODE_EXISTENCE, [owner_record])
+    assert result.status is GateStatus.OWNER_VERIFIED
+    assert any("Owner-verified by Christopher Vessell" in reason for reason in result.reasons)
+    assert any("no tool or agent may set OWNER-VERIFIED" in reason for reason in result.reasons)
+    assert any("Reference/citation: Doyle, J. (1979)" in reason for reason in result.reasons)
+
+
+def test_owner_verified_without_citation_points_to_staging_list():
+    owner_record = record(
+        status=EvidenceStatus.OWNER_VERIFIED,
+        owner_verified_by="Christopher Vessell",
+        primary_source="",
+        primary_source_opened=False,
+        result_count=0,
+    )
+    result = evaluate_claim(ClaimType.CODE_EXISTENCE, [owner_record])
+    assert any("docs/references.md" in reason for reason in result.reasons)
+
+
+def test_owner_verified_requires_naming_the_verifier():
+    with pytest.raises(ValueError, match="OWNER-VERIFIED requires owner_verified_by"):
+        record(status=EvidenceStatus.OWNER_VERIFIED, owner_verified_by="")
+
+
+def test_owner_verified_by_cannot_be_set_on_other_statuses():
+    with pytest.raises(ValueError, match="only be set when status is OWNER-VERIFIED"):
+        record(status=EvidenceStatus.SOURCE_ESTABLISHED, owner_verified_by="Christopher Vessell")
+
+
+def test_reference_citation_requires_owner_verified_status():
+    with pytest.raises(ValueError, match="reference_citation must only be set"):
+        record(
+            status=EvidenceStatus.SOURCE_ESTABLISHED,
+            reference_citation="Doyle, J. (1979). A Truth Maintenance System.",
+        )
+
+
+def test_cli_owner_verified_exits_zero(tmp_path):
+    records_path = tmp_path / "records.json"
+    records_path.write_text(
+        json.dumps(
+            [
+                {
+                    "query": "manual review",
+                    "tool": "human review",
+                    "scope": "docs/claim-verifier.md",
+                    "result_count": 0,
+                    "limit_hit": False,
+                    "primary_source_opened": False,
+                    "status": "OWNER-VERIFIED",
+                    "what_was_not_checked": "none",
+                    "owner_verified_by": "Christopher Vessell",
+                    "reference_citation": "See docs/references.md staging section.",
+                }
+            ]
+        ),
+        encoding="utf-8",
+    )
+    assert main(["evaluate", "code/safety-check", str(records_path), "--json"]) == 0
+
+
 def test_repo_name_correction_after_failed_direct_lookup():
     failed = record(
         query="Cvessell-create/Vessellframework_Localrebuild",
@@ -251,7 +324,8 @@ def test_records_are_frozen():
 def test_schema_validates_sample_records(status):
     schema = load_schema("search.record.schema.json")
     jsonschema.Draft202012Validator.check_schema(schema)
-    jsonschema.validate(asdict(record(status=status)), schema)
+    extra = {"owner_verified_by": "Christopher Vessell"} if status is EvidenceStatus.OWNER_VERIFIED else {}
+    jsonschema.validate(asdict(record(status=status, **extra)), schema)
 
 
 @pytest.mark.parametrize(

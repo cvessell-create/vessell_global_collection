@@ -13,10 +13,11 @@ import argparse
 import hashlib
 import json
 import re
-import urllib.request
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
+
+from vessell.safe_http import safe_urlopen
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / "data" / "myth_corpus" / "cache"
@@ -68,7 +69,7 @@ def fetch(sources: tuple[MythSource, ...] = SOURCES) -> dict[str, str]:
     for source in sources:
         path = CACHE / f"{source.id}.txt"
         if not path.exists():
-            with urllib.request.urlopen(GUTENBERG.format(id=source.gutenberg), timeout=60) as response:
+            with safe_urlopen(GUTENBERG.format(id=source.gutenberg), timeout=60) as response:
                 path.write_bytes(response.read())
         lock[source.id] = hashlib.sha256(path.read_bytes()).hexdigest()
     LOCK.parent.mkdir(parents=True, exist_ok=True)

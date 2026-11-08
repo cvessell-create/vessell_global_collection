@@ -35,16 +35,117 @@ import argparse
 import base64
 import gzip
 import hashlib
+import ipaddress
 import json
 import os
 import re
+import socket
+import ssl
 import subprocess
 import sys
 import tempfile
+from functools import partial
+from http.client import HTTPConnection, HTTPSConnection
 from pathlib import Path
 from typing import Any
 from urllib.error import HTTPError, URLError
-from urllib.request import Request, urlopen
+from urllib.parse import urlsplit
+from urllib.request import (
+    HTTPHandler,
+    HTTPRedirectHandler,
+    HTTPSHandler,
+    ProxyHandler,
+    Request,
+    build_opener,
+)
+
+
+class _PinnedHTTPConnection(HTTPConnection):
+    def __init__(self, host: str, address: str, **kwargs: Any) -> None:
+        self.address = address
+        super().__init__(host, **kwargs)
+
+    def connect(self) -> None:
+        self.sock = socket.create_connection((self.address, self.port), self.timeout)
+
+
+class _PinnedHTTPSConnection(HTTPSConnection):
+    def __init__(self, host: str, address: str, **kwargs: Any) -> None:
+        self.address = address
+        self.tls_context: ssl.SSLContext = kwargs.pop("context", None) or ssl.create_default_context()
+        super().__init__(host, context=self.tls_context, **kwargs)
+
+    def connect(self) -> None:
+        sock = socket.create_connection((self.address, self.port), self.timeout)
+        self.sock = self.tls_context.wrap_socket(sock, server_hostname=self.host)
+
+
+class _NoRedirectHandler(HTTPRedirectHandler):
+    def redirect_request(self, *args: Any, **kwargs: Any) -> None:
+        return None
+
+
+class _PinnedHTTPHandler(HTTPHandler):
+    def __init__(self, address: str) -> None:
+        self.address = address
+        super().__init__()
+
+    def http_open(self, request: Request) -> Any:
+        return self.do_open(
+            partial(_PinnedHTTPConnection, address=self.address),
+            request,
+        )
+
+
+class _PinnedHTTPSHandler(HTTPSHandler):
+    def __init__(self, address: str) -> None:
+        self.address = address
+        self.tls_context = ssl.create_default_context()
+        super().__init__(context=self.tls_context)
+
+    def https_open(self, request: Request) -> Any:
+        return self.do_open(
+            partial(_PinnedHTTPSConnection, address=self.address),
+            request,
+            context=self.tls_context,
+        )
+
+
+def _safe_urlopen(request: Request, timeout: float) -> Any:
+    parsed = urlsplit(request.full_url)
+    if (
+        parsed.scheme != "https"
+        or not parsed.hostname
+        or parsed.username is not None
+        or parsed.password is not None
+        or parsed.fragment
+    ):
+        raise ValueError("Model endpoint must be an absolute HTTPS URL without credentials or fragments.")
+    if parsed.port is not None and not 1 <= parsed.port <= 65535:
+        raise ValueError("Model endpoint port must be between 1 and 65535.")
+    try:
+        addresses = [str(ipaddress.ip_address(parsed.hostname))]
+    except ValueError:
+        try:
+            addresses = list(
+                dict.fromkeys(
+                    str(result[4][0])
+                    for result in socket.getaddrinfo(
+                        parsed.hostname, None, type=socket.SOCK_STREAM
+                    )
+                )
+            )
+        except OSError as error:
+            raise ValueError("Unable to resolve model endpoint.") from error
+    if not addresses or any(
+        not ipaddress.ip_address(address).is_global for address in addresses
+    ):
+        raise ValueError("Model endpoint must resolve only to public addresses.")
+    opener = build_opener(
+        ProxyHandler({}), _NoRedirectHandler(),
+        _PinnedHTTPHandler(addresses[0]), _PinnedHTTPSHandler(addresses[0])
+    )
+    return opener.open(request, timeout=timeout)
 
 SINGLE_FILE_VERSION = "0.2"
 BUNDLE_SHA256 = "d576f04b805bf10b9c09573358b7c24458a3216fb53270ebe24cde9fa01d2085"
@@ -194,7 +295,7 @@ def chat(system: str, user: str, *, model_override: str | None = None) -> str:
         },
     )
     try:
-        with urlopen(req, timeout=120) as resp:
+        with _safe_urlopen(req, timeout=120) as resp:
             data = json.loads(resp.read().decode("utf-8"))
     except HTTPError as exc:
         detail = exc.read().decode("utf-8", errors="replace")
