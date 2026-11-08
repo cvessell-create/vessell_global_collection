@@ -3,12 +3,13 @@
 
 from __future__ import annotations
 
+import hashlib
 import ipaddress
 import json
 import re
 import sqlite3
 import uuid
-from collections.abc import Generator
+from collections.abc import Generator, Sequence
 from contextlib import contextmanager
 from datetime import UTC, datetime
 from pathlib import Path
@@ -104,6 +105,15 @@ def connect_database(database: str | Path = DEFAULT_DATABASE) -> sqlite3.Connect
                 verification_status TEXT NOT NULL DEFAULT 'UNVERIFIED'
                     CHECK(verification_status = 'UNVERIFIED'),
                 FOREIGN KEY(source_domain) REFERENCES source_hosts(domain)
+            );
+            CREATE TABLE IF NOT EXISTS research_document_pages (
+                document_id TEXT NOT NULL REFERENCES research_documents(id),
+                locator TEXT NOT NULL,
+                page_number INTEGER,
+                text TEXT NOT NULL,
+                text_sha256 TEXT NOT NULL,
+                ocr_required INTEGER NOT NULL CHECK(ocr_required IN (0, 1)),
+                PRIMARY KEY(document_id, locator)
             );
             CREATE VIRTUAL TABLE IF NOT EXISTS research_fts USING fts5(
                 document_id UNINDEXED,
@@ -282,9 +292,11 @@ def store_document(
     extracted_text: str,
     source_tier: str,
     title: str,
+    fetched_at: str | None = None,
+    pages: Sequence[dict[str, Any]] | None = None,
 ) -> dict[str, Any]:
     identifier = str(uuid.uuid4())
-    fetched_at = _now()
+    document_fetched_at = fetched_at or _now()
     with database_connection(database) as connection:
         connection.execute(
             """INSERT INTO research_documents
@@ -292,11 +304,28 @@ def store_document(
                 content_type, title, content_sha256, raw_content, extracted_text, source_tier)
                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
             (
-                identifier, source_domain, requested_url, final_url, fetched_at,
+                identifier, source_domain, requested_url, final_url, document_fetched_at,
                 http_status, content_type, title, content_sha256, raw_content, extracted_text,
                 source_tier,
             ),
         )
+        if pages:
+            connection.executemany(
+                """INSERT INTO research_document_pages
+                   (document_id, locator, page_number, text, text_sha256, ocr_required)
+                   VALUES (?, ?, ?, ?, ?, ?)""",
+                [
+                    (
+                        identifier,
+                        str(page["locator"]),
+                        page.get("page_number"),
+                        str(page["text"]),
+                        hashlib.sha256(str(page["text"]).encode("utf-8")).hexdigest(),
+                        int(bool(page.get("ocr_required", False))),
+                    )
+                    for page in pages
+                ],
+            )
         connection.execute(
             """INSERT INTO research_fts(document_id, title, extracted_text)
                VALUES (?, ?, ?)""",
@@ -361,6 +390,23 @@ def get_document(
         return _document_dict(connection, row, include_content=include_content)
 
 
+def list_research_documents(
+    database: str | Path,
+    *,
+    limit: int = 20,
+) -> list[dict[str, Any]]:
+    if type(limit) is bool or not 1 <= limit <= 100:
+        raise ValueError("limit must be between 1 and 100.")
+    with database_connection(database) as connection:
+        rows = connection.execute(
+            """SELECT * FROM research_documents
+               ORDER BY fetched_at DESC, id DESC
+               LIMIT ?""",
+            (limit,),
+        ).fetchall()
+        return [_document_dict(connection, row, include_content=False) for row in rows]
+
+
 def review_document(
     database: str | Path,
     identifier: str,
@@ -391,8 +437,12 @@ def review_document(
                (document_id, review_state, reviewer, note, evidence_json, occurred_at)
                VALUES (?, ?, ?, ?, ?, ?)""",
             (
-                identifier, review_state, reviewer.strip(), note.strip(),
-                json.dumps(evidence), _now(),
+                identifier,
+                review_state,
+                reviewer.strip(),
+                note.strip(),
+                json.dumps(evidence),
+                _now(),
             ),
         )
 

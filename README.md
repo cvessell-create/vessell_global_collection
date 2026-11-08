@@ -28,7 +28,10 @@ Superseded setup notes, demonstration skills and reports are in the
 
 [Vessell Creator workflow](docs/vessell-creator-workflow.md): bounded local
 research intake, project-scoped engineering memory, context packets, and
-explicitly gated completion checks.
+explicitly gated completion checks. The [Web Research Engine](docs/web-research-engine.md)
+adds direct, owner-approved URL extraction without requiring a paid search API;
+its Research Pipeline adds DNS-pinned HTML/PDF ingestion, page-level provenance,
+an inspectable lexical evidence gate, and extractive citation reports.
 
 [Read-only Flipper USB bridge](docs/flipper-bridge.md): local firmware observations
 and explicitly requested local specialist submission; no radio commands or flashing.
