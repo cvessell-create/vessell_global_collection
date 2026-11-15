@@ -2002,7 +2002,7 @@
     },
     {
       "path": "uv.lock",
-      "sha256": "acc01b60087012f450dd552af71d1a1b7162e35bbbbb3cd704892c28786309d1"
+      "sha256": "a745870032044f834ec1d4f68059b08c20b17666abdca5234387622e47ce9db8"
     },
     {
       "path": "verify_manifest.py",
