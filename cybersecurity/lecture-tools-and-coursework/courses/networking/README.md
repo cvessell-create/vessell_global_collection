@@ -1,15 +1,16 @@
 # Personal networking course
 
 Provisional name: Networking. Official course number: NOT_SUPPLIED.
-The shared ebook is *Fundamentals of Communications and Networking*, Third
+The course references *Fundamentals of Communications and Networking*, Third
 Edition (Jones & Bartlett Learning). Original study derivatives below are
-separate from licensed publisher material and preserved lecture sources.
+separate from licensed publisher material; some source captures remain local.
 
 | Week | Topics | Status |
 |---|---|---|
 | [01](./week-01/notes.md) | Communications evolution, business requirements, OSI/TCP-IP, switching and routing | Machine sources preserved; generated notes awaiting owner review |
 | [02](./week-02/notes.md) | Chapters 4-5: physical/data link, Ethernet, IP addressing and transport | Original notes, diagrams and concept JSON; selected-source review, exact course week NOT_VERIFIED |
 | [03](./week-03/notes.md) | TCP/UDP comparison, specialties, SYN floods and reflection/amplification | RFC-grounded draft plus timestamped paraphrases of owner-supplied video transcript; no audio verification; exact course week NOT_VERIFIED |
+| [04](./week-04/notes.md) | Layer 2 switching/VLANs, redundancy, Layer 3 routing, ACLs | Study guide and searchable pre-lab; Lab 4 assignment supplied, execution/screenshots pending; Lab 5 and essay not supplied |
 
 ## Ethernet assignment
 
@@ -42,7 +43,8 @@ and [machine-readable concepts](week-02/concepts.json). The
 [source record](week-02/source-record.json) states the selected sections read
 and the unresolved viewer/printed-page numbering. This is not the entire book.
 
-The existing local retrieval tool indexes `notes.md` as assistant-written
+The existing local retrieval tool indexes `notes.md`, `prelab.md`,
+`lab-04-preparation.md`, and `lab-and-research-runbook.md` as assistant-written
 derivatives, including `book-guide/notes.md`. Build a fresh index outside this source folder:
 
 ```sh
@@ -53,6 +55,21 @@ node knowledge.mjs ask --index /absolute/new/networking-index.json --prompt "TCP
 Run those commands from the coursework toolkit root. BM25 retrieval does not
 train a model. Existing lecture sources in a whole-course index retain their
 own sharing restrictions; do not publish that index as part of this source commit.
+
+## Week 4 lab and research
+
+The [Week 4 study guide](week-04/notes.md) links original explanations to the
+course sources. Its [pre-lab guide](week-04/prelab.md) and
+[Lab 4 preparation worksheet](week-04/lab-04-preparation.md) organize the
+student-supplied requirements without inventing steps or results. The
+[runbook](week-04/lab-and-research-runbook.md) sequences Lab 4, Lab 5, and the
+research essay; Lab 5 and essay requirements remain `NOT_SUPPLIED`.
+
+The [source record](week-04/source-record.json) distinguishes machine-derived
+lecture observations and user-supplied requirements. Raw lecture capture files
+and search results are excluded because a primary redistribution grant was not
+verified. No ebook chapter or publisher deck is included. Source materials
+retain their own rights and are not relicensed by this repository.
 
 ## Add a week
 

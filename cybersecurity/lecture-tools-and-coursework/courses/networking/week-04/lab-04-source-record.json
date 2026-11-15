@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "recorded_at": "2026-11-15T10:46:35.672-08:00",
+  "source": {
+    "type": "student-supplied assignment text in conversation",
+    "title_as_supplied": "Lab 4 - Configuring a Layer 2 Network with the Spanning Tree Protocol",
+    "scope": [
+      "Sections 1-3 screenshot deliverables",
+      "Jones & Bartlett Cloud Labs capture requirement",
+      "Lab 4 Deliverables PDF requirement",
+      "Rubric category weights"
+    ],
+    "status": "SOURCE-ESTABLISHED for the text supplied in conversation; official LMS copy, completeness, and instructor updates were not independently checked"
+  },
+  "derivative": {
+    "file": "lab-04-preparation.md",
+    "type": "original assistant-authored checklist and study worksheet",
+    "verbatim_assignment_reproduced": false,
+    "student_lab_execution_recorded": false,
+    "screenshots_or_deliverables_created": false,
+    "publication_scope": "Private coursework repository; source assignment and publisher materials retain their own rights and are not relicensed by the repository license"
+  },
+  "not_supplied_or_not_checked": [
+    "Complete step-by-step lab procedure and task/page order",
+    "Cloud Labs session access and starting configuration",
+    "Full topology and device/software versions",
+    "Expected command output and numeric values",
+    "Student screenshots, command history, observations, and analysis",
+    "Lab 5 assignment",
+    "Research essay prompt and requirements",
+    "Due dates and upload destination",
+    "Complete licensed ebook Chapter 7 text"
+  ]
+}

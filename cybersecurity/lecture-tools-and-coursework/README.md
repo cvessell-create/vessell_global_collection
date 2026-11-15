@@ -182,6 +182,8 @@ Review exact wording, ambiguous technical terms, timestamps and source material.
 
 ## Personal skills and course materials
 
+- The repository [networking coursework capture skill](../../.github/skills/networking-coursework-capture/SKILL.md)
+  guides incremental source intake, pre-lab study and lab-to-study updates.
 - `~/.copilot/skills/authorized-assessment-extraction/SKILL.md`: authorization,
   discovery, extraction and cybersecurity-assessment workflow.
 - `~/.copilot/skills/networking-course/SKILL.md`: incremental course study workflow.

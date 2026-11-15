@@ -1,6 +1,6 @@
 {
   "package_version": "3.12.0",
-  "generated_utc": "2026-11-08T18:12:53.891441+00:00",
+  "generated_utc": "2026-11-15T19:12:23.357845+00:00",
   "runtime_state_claim": "UNVERIFIED/NOT APPLIED",
   "runtime_state_scope": "Historical private assistant-skill installation; distinct from verified local 3.12.0 software.",
   "files": [
@@ -35,6 +35,10 @@
     {
       "path": ".github/skills/network-lab-portfolio/SKILL.md",
       "sha256": "fb6e88176c72bf3fe57cd080b7f044a433300a5629172df0b0732b1f55906c74"
+    },
+    {
+      "path": ".github/skills/networking-coursework-capture/SKILL.md",
+      "sha256": "e1c8fa255726a06c0f38aa502b9240aeb32878e7ef2b1119d1faf9dd9f52b6b9"
     },
     {
       "path": ".github/skills/r-inferential-workflow/SKILL.md",
@@ -430,7 +434,7 @@
     },
     {
       "path": "cybersecurity/lecture-tools-and-coursework/README.md",
-      "sha256": "569e02d6b4d824b59fb0bd076a44b32061e35e6b097a4bea00574690c2b7eeb5"
+      "sha256": "eb8b7837357323db750c7c87f83c587b3a12d6c71a56dc8ae23daca7fbf0b807"
     },
     {
       "path": "cybersecurity/lecture-tools-and-coursework/authorization.example.json",
@@ -442,7 +446,7 @@
     },
     {
       "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/README.md",
-      "sha256": "f572992c50b3620166406b0045a6e19706fdfe787d81170cc5b11de21e1b8b23"
+      "sha256": "44a76ff0c84924fb11a7ef42b83dd5f05a831b4cda64b216d549ab3acf239f27"
     },
     {
       "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/assignments/ethernet/ethernet-networks.docx",
@@ -525,8 +529,32 @@
       "sha256": "8428b05ec87ebc659d00bab55468f76b651f55ab7504a7b60540f0c75f764500"
     },
     {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-04/lab-04-preparation.md",
+      "sha256": "35728d0dcfb4b2982dc09e46776e552f099ebd47b1de97daa4d8a807d02188b5"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-04/lab-04-source-record.json",
+      "sha256": "1ceaf85eb0094c4fd83cffbef993a2dad1c1875908a8539f83edb51a805f58dd"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-04/lab-and-research-runbook.md",
+      "sha256": "8331672e48835182333c333a0cc32fce57027b6c52b51f3b933d8b9873835194"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-04/notes.md",
+      "sha256": "3485183215136d6ed922e25d710d513e24a5034cd649ef6197c126c6fc57ac12"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-04/prelab.md",
+      "sha256": "b8e8cd49e61ee1c8ef35fcb1a5f5cc2b24347c57d8d29aac56f6ca1d339bd8a7"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-04/source-record.json",
+      "sha256": "3b731b7952b5349413fb370d3b4dc9186e0f8fee41004fc65f78f416bb36f888"
+    },
+    {
       "path": "cybersecurity/lecture-tools-and-coursework/knowledge.mjs",
-      "sha256": "a92cf7948ee318140fc52f800262638fffb77acfb2a437e326807fa124f9244d"
+      "sha256": "a87500152e521010cd18e55735bb69f03b815111a9028bfc36c8bacb7aae08a3"
     },
     {
       "path": "cybersecurity/lecture-tools-and-coursework/labs/network-infrastructure/learning-record.json",
@@ -562,7 +590,7 @@
     },
     {
       "path": "cybersecurity/lecture-tools-and-coursework/test/knowledge.test.mjs",
-      "sha256": "da573534ac6e197d8ad68781b8528921349fd9b13fde8b1a5319beaf9bab15e6"
+      "sha256": "853cf8e9d2fb0126b014609e9c158608847bdae988905fb35db650f56cbdf6e8"
     },
     {
       "path": "cybersecurity/lecture-tools-and-coursework/test/lab-portfolio.test.mjs",

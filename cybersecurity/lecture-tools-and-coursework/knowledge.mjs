@@ -24,7 +24,11 @@ export function tokens(text) {
 }
 
 const secs = (h, m, s) => Number(h) * 3600 + Number(m) * 60 + Number(s);
-export const stamp = (t) => [Math.floor(t / 3600), Math.floor((t % 3600) / 60), t % 60].map((n) => String(n).padStart(2, "0")).join(":");
+export const stamp = (t) => {
+  const total = Math.floor(t);
+  return [Math.floor(total / 3600), Math.floor((total % 3600) / 60), total % 60]
+    .map((n) => String(n).padStart(2, "0")).join(":");
+};
 
 export function parseSrt(text, windowSeconds = 45) {
   const cues = [];
@@ -33,6 +37,25 @@ export function parseSrt(text, windowSeconds = 45) {
     if (m) cues.push({ t: secs(m[1], m[2], m[3]), text: m[4].replace(/\s+/g, " ").trim() });
   }
   return windowed(cues, windowSeconds);
+}
+
+export function parseVtt(text, windowSeconds = 45) {
+  const cues = [];
+  const blocks = text.replace(/^\uFEFF/, "").replace(/\r/g, "").split(/\n\s*\n/);
+  for (const block of blocks) {
+    const lines = block.split("\n");
+    const index = lines.findIndex((line) => /(?:\d+:)?\d{2}:\d{2}\.\d{3}\s+-->/.test(line));
+    if (index < 0) continue;
+    const match = lines[index].match(/(?:(\d+):)?(\d{2}):(\d{2})\.(\d{3})\s+-->/);
+    if (!match) continue;
+    const hours = Number(match[1] ?? 0);
+    const seconds = Number(match[4]) / 1000;
+    cues.push({
+      t: hours * 3600 + Number(match[2]) * 60 + Number(match[3]) + seconds,
+      text: lines.slice(index + 1).join(" ").replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim(),
+    });
+  }
+  return windowed(cues.filter((cue) => cue.text), windowSeconds);
 }
 
 export function parseTimestampLines(text, windowSeconds = 45) {
@@ -88,9 +111,44 @@ const SOURCES = [
   ["sources/search-transcript.txt", "machine-speech-panopto", parseTimestampLines],
   ["sources/search-slides.txt", "slide-ocr", parseSlides],
   ["notes.md", "assistant-notes", parseNotes],
+  ["prelab.md", "assistant-notes", parseNotes],
+  ["lab-04-preparation.md", "assistant-notes", parseNotes],
+  ["lab-and-research-runbook.md", "assistant-notes", parseNotes],
 ];
 
+const CAPTURE_SOURCES = new Map([
+  ["speech.txt", ["machine-speech-panopto", parseTimestampLines]],
+  ["other-index-text.txt", ["slide-ocr", parseSlides]],
+  ["transcript.srt", ["machine-speech-whisper", parseSrt]],
+  ["transcript.vtt", ["machine-speech-whisper", parseVtt]],
+]);
+
 const sha = (buffer) => createHash("sha256").update(buffer).digest("hex");
+
+async function findCaptureSources(weekRoot) {
+  const sourceRoot = path.join(weekRoot, "sources");
+  const captures = [];
+  async function visit(directory) {
+    let entries;
+    try {
+      entries = await readdir(directory, { withFileTypes: true });
+    } catch (error) {
+      if (error.code === "ENOENT") return;
+      throw error;
+    }
+    for (const entry of entries.sort((a, b) => a.name.localeCompare(b.name))) {
+      const file = path.join(directory, entry.name);
+      if (entry.isDirectory()) {
+        await visit(file);
+      } else if (entry.isFile() && CAPTURE_SOURCES.has(entry.name)) {
+        const [type, parse] = CAPTURE_SOURCES.get(entry.name);
+        captures.push([path.relative(weekRoot, file), type, parse]);
+      }
+    }
+  }
+  await visit(sourceRoot);
+  return captures;
+}
 
 export async function buildIndex(courseRoot) {
   const root = await realpath(courseRoot);
@@ -99,7 +157,8 @@ export async function buildIndex(courseRoot) {
   const weeks = (await readdir(root, { withFileTypes: true }))
     .filter((d) => d.isDirectory() && (/^week-/.test(d.name) || d.name === "book-guide"));
   for (const week of weeks.map((d) => d.name).sort()) {
-    for (const [relative, type, parse] of SOURCES) {
+    const sourceDefinitions = [...SOURCES, ...await findCaptureSources(path.join(root, week))];
+    for (const [relative, type, parse] of sourceDefinitions) {
       const file = path.join(root, week, relative);
       let buffer;
       try {
