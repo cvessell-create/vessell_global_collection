@@ -75,6 +75,21 @@ The pure logic is in `logic.js`: status rollup, merge order, WIP detection, rela
 node --test dashboard/tests/*.test.js
 ```
 
+## Skill coverage panel
+
+The page also renders a read-only skill coverage section from the committed
+`skill-status.json`. Regenerate it after changing `.github/skills`:
+
+```bash
+node dashboard/build-skill-status.mjs
+```
+
+The generator records observed state only: frontmatter, relative-link
+resolution, and the last git commit date per skill. `testEvidence` stays
+`NOT_VERIFIED` until observed results are supplied; the panel never fabricates
+health scores. Pure rendering/classification lives in `skill-logic.js` and is
+covered by `tests/skill-logic.test.js`.
+
 ## Security notes
 
 - Every piece of API text goes through the escaping `html` template in `logic.js` before it reaches the page. Links are limited to `https://github.com/...`.

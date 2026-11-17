@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://api.github.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self' https://api.github.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <meta name="description" content="Read-only phone dashboard for Copilot agent pull requests, checks and Actions runs.">
   <meta name="color-scheme" content="dark">
@@ -39,6 +39,12 @@
     <div id="content">
       <noscript><p class="note">This dashboard needs JavaScript to load data from the GitHub API.</p></noscript>
     </div>
+
+    <section id="skills" aria-label="Skill coverage">
+      <h2>Skill coverage</h2>
+      <p class="note">Observed state from the committed <code>skill-status.json</code> (regenerate with <code>node dashboard/build-skill-status.mjs</code>). Test evidence stays NOT_VERIFIED until observed results are supplied.</p>
+      <div id="skills-content"><p class="muted">Loading skill status…</p></div>
+    </section>
   </main>
 
   <footer class="footer muted">
@@ -46,6 +52,7 @@
   </footer>
 
   <script src="logic.js"></script>
+  <script src="skill-logic.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

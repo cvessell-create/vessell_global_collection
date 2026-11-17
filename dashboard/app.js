@@ -465,6 +465,23 @@ ${REPOS.map((full, index) => repoSection(full, index, now))}`;
     });
   }
 
+  // ---------- Skill coverage panel (read-only, committed JSON) ----------
+
+  async function loadSkillStatus() {
+    const container = document.getElementById('skills-content');
+    if (!container || !window.SkillLogic) return;
+    try {
+      const response = await fetch('./skill-status.json', { cache: 'no-store' });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const data = await response.json();
+      const generated = html`<p class="muted">Generated: ${data.generatedAt || 'NOT_AVAILABLE'}</p>`;
+      container.innerHTML = generated.toString()
+        + window.SkillLogic.renderSkillRows(data.skills || [], html);
+    } catch (_err) {
+      container.innerHTML = html`<p class="muted">skill-status.json not available; run node dashboard/build-skill-status.mjs and commit the result.</p>`.toString();
+    }
+  }
+
   // ---------- Start ----------
 
   async function start() {
@@ -473,6 +490,7 @@ ${REPOS.map((full, index) => repoSection(full, index, now))}`;
       state.repos[full] = cached ? Object.assign(cached, { stale: true }) : emptyEntry();
     }
     render();
+    loadSkillStatus();
     els.refresh.addEventListener('click', () => refresh(true));
     setupPullToRefresh();
     document.addEventListener('visibilitychange', () => {

@@ -641,6 +641,10 @@
       "sha256": "ddafed48b2ddaefb96913fa8d6fcf87c5245fa4d21afbddd7d4f2440f95c19bc"
     },
     {
+      "path": "cybersecurity/lecture-tools-and-coursework/scripts/draft-assist.mjs",
+      "sha256": "b142512de6d1153af796f668ac7336f53106a6fdfc8189388e02dd6a1b24ee2c"
+    },
+    {
       "path": "cybersecurity/lecture-tools-and-coursework/scripts/lab-ask.mjs",
       "sha256": "b3bef81e316b94c440b95acdbe4542373d3b58f23b595aa4e7a6315b5d8017b1"
     },
@@ -655,6 +659,10 @@
     {
       "path": "cybersecurity/lecture-tools-and-coursework/scripts/validate-course.mjs",
       "sha256": "e2c65d89c8f22803949f886b914b5427ea21f135549dcad35601f4152a3828c9"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/test/draft-assist.test.mjs",
+      "sha256": "5075cc2b54b86bb208fbe6e6dc688db395f53bee48f0be3d4470b2adbb5fdb74"
     },
     {
       "path": "cybersecurity/lecture-tools-and-coursework/test/knowledge.test.mjs",
@@ -798,19 +806,31 @@
     },
     {
       "path": "dashboard/README.md",
-      "sha256": "94da0ad3db47308ef2e79cda800f4be6fdc2d01c92bac7010d5c60b8a2071d30"
+      "sha256": "5c22c547cb1366625ca65b51a1d1571e257823ec4b65adabb516c0f3d4dd73c5"
     },
     {
       "path": "dashboard/app.js",
-      "sha256": "4ca6504fcdbf7d6e3605c8c3fd4715f9debb671cfd11b9258e9782834f9726a9"
+      "sha256": "c8769be76fad786268af167720a51bb0ab3468ae6b832f15b97405123971ff69"
+    },
+    {
+      "path": "dashboard/build-skill-status.mjs",
+      "sha256": "bd0dc48a84ee6d8632668613f1fc2e60bdc524d6740f021580107433dcc47ba1"
     },
     {
       "path": "dashboard/index.html",
-      "sha256": "493a9c3bf36887bd2e07e452b5273846c76e6565c5bbfc1caeffa51821a1508d"
+      "sha256": "6f671931553eb61bfbceb5e4a8796acd85f303a0312d297fde5d9f816f4fa977"
     },
     {
       "path": "dashboard/logic.js",
       "sha256": "8a664408987373afb0b3790e9b7ccae460050c9758fab96b3ff137a880a7513d"
+    },
+    {
+      "path": "dashboard/skill-logic.js",
+      "sha256": "4f566493841cf00a068dd768b904aad43fb241ac62a8407df02539f02b3a18d6"
+    },
+    {
+      "path": "dashboard/skill-status.json",
+      "sha256": "f3d28cb276599e63b76e89009155160236f1861fd61a7cb27c78b776a8f2e5c3"
     },
     {
       "path": "dashboard/style.css",
@@ -819,6 +839,10 @@
     {
       "path": "dashboard/tests/logic.test.js",
       "sha256": "a1da47d2a0c761accaf2ce39a0c5ff8c573f822779ce403d9397891c63a71556"
+    },
+    {
+      "path": "dashboard/tests/skill-logic.test.js",
+      "sha256": "16355488bb3af9bf26acecfaa7c3bb1f293c792300431259290534648dccd60f"
     },
     {
       "path": "data/myth_corpus/lock.json",

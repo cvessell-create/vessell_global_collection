@@ -1,0 +1,36 @@
+{
+  "generatedAt": "2026-11-17T23:28:05.440Z",
+  "source": ".github/skills",
+  "skills": [
+    {
+      "path": ".github/skills/network-lab-portfolio/SKILL.md",
+      "name": "network-lab-portfolio",
+      "description": "Use when working through the JBL physical and logical network infrastructure lab, Section 1, workstation IP configuration, ARP, Quagga, pfSense, or building a learning portfolio from observed lab evidence.",
+      "linkCount": 4,
+      "missingResources": [],
+      "lastCommit": "2026-11-16",
+      "testEvidence": "NOT_VERIFIED",
+      "status": "OK"
+    },
+    {
+      "path": ".github/skills/networking-coursework-capture/SKILL.md",
+      "name": "networking-coursework-capture",
+      "description": "Use when adding networking lectures, slides, ebook access notes, lab demonstrations, student lab evidence, or incremental study materials to this course repository.",
+      "linkCount": 1,
+      "missingResources": [],
+      "lastCommit": "2026-11-16",
+      "testEvidence": "NOT_VERIFIED",
+      "status": "OK"
+    },
+    {
+      "path": ".github/skills/r-inferential-workflow/SKILL.md",
+      "name": "r-inferential-workflow",
+      "description": ">",
+      "linkCount": 0,
+      "missingResources": [],
+      "lastCommit": "2026-10-08",
+      "testEvidence": "NOT_VERIFIED",
+      "status": "OK"
+    }
+  ]
+}
