@@ -27,7 +27,7 @@ jobs:
   copilot-setup-steps:
     runs-on: ubuntu-latest
     env:
-      R_LIBS_USER: ${{ runner.temp }}/R/library
+      R_LIBS_USER: ${{ github.workspace }}/.R/library
     permissions:
       contents: read
     timeout-minutes: 59
@@ -49,7 +49,7 @@ jobs:
       - run: mkdir -p "$R_LIBS_USER"
       - uses: actions/cache@v4
         with:
-          path: ${{ runner.temp }}/R/library
+          path: ${{ github.workspace }}/.R/library
           key: ${{ runner.os }}-r-4.3.3-${{ hashFiles('r/setup.R') }}
           restore-keys: |
             ${{ runner.os }}-r-4.3.3-

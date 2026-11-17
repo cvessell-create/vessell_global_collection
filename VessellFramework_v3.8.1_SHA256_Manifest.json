@@ -6,7 +6,7 @@
   "files": [
     {
       "path": ".DS_Store",
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "sha256": "e1d65869f32bf7a5be340ef31dc71373bccbc80b26205de0f39f0b6c4e5e69c9"
     },
     {
       "path": ".devcontainer/devcontainer.json",
@@ -58,7 +58,7 @@
     },
     {
       "path": ".github/workflows/copilot-setup-steps.yml",
-      "sha256": "f533ee0b48487aa87b47bd0164d0666785b642cf8fdb89ea716ddfda9b92b347"
+      "sha256": "55820ac1324aabee81b1bdb4010af2960a4651eb388fc8cdcac3ad1c0fd83073"
     },
     {
       "path": ".github/workflows/dashboard-pages.yml",
