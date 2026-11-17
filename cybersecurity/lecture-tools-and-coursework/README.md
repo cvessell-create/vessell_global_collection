@@ -80,6 +80,30 @@ and a manifest. It requires evidence for observed steps, refuses existing output
 directories, and makes no network connections or VM changes. Lab screenshots
 and command output must be collected during the student's actual work.
 
+### Lab evidence records and raw data export
+
+The [lab record tool](./scripts/lab-record.mjs) validates a
+`lab-evidence-record` JSON (one item per assignment-required capture) and
+exports raw data for analysis or archival. The seeded
+[Lab 4 record](./courses/networking/week-04/lab-04-record.json) tracks the 13
+Cloud Labs captures from the supplied assignment, all pending.
+
+```sh
+npm run lab:record -- validate --record courses/networking/week-04/lab-04-record.json
+npm run lab:record -- export \
+  --record courses/networking/week-04/lab-04-record.json \
+  --out /path/to/new-raw-output
+```
+
+The export writes `lab-raw-data.json` and `lab-raw-data.csv`: one row per
+evidence item with status (`pending`, `captured`, `not_observed`, `reviewed`),
+capture time, relative screenshot path, SHA-256 and byte count of each present
+evidence file, observation, interpretation and review. Unset paths export as
+`NOT_AVAILABLE` and missing files as `FILE_NOT_FOUND`. Captured/reviewed items
+require evidence fields; `deliverable.uploaded` requires student confirmation.
+A passing validation means the record is well-formed, not that the lab was
+performed or submitted.
+
 | Command | Behavior |
 |---|---|
 | `scope` | Validate a user-supplied authorization record without network access |
@@ -182,6 +206,8 @@ Review exact wording, ambiguous technical terms, timestamps and source material.
 
 ## Personal skills and course materials
 
+- The repository [networking coursework capture skill](../../.github/skills/networking-coursework-capture/SKILL.md)
+  guides incremental source intake, pre-lab study and lab-to-study updates.
 - `~/.copilot/skills/authorized-assessment-extraction/SKILL.md`: authorization,
   discovery, extraction and cybersecurity-assessment workflow.
 - `~/.copilot/skills/networking-course/SKILL.md`: incremental course study workflow.

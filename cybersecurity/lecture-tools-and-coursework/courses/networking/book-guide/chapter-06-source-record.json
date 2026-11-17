@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0",
+  "recorded_at": "2026-11-04",
+  "unit": "Chapter 6: The Session, Presentation, and Application Layers; supplied slides identify CYBR-5010 Week 3",
+  "book": {
+    "title": "Fundamentals of Communications and Networking",
+    "edition": "Third Edition",
+    "publisher": "Jones & Bartlett Learning",
+    "chapter_locator": "xhtml_16_chapter06",
+    "access": "CONTENTS_ONLY",
+    "chapter_body_access": "NOT_ACCESSED",
+    "full_chapter_scraped_or_saved": false
+  },
+  "slide_deck": {
+    "title": "Network Concepts Week 3 Slides",
+    "source_filename": "Network Concepts Week 3 Slides.pptx",
+    "source_location": "Owner-supplied local file; retained outside the repository",
+    "access": "OWNER_SUPPLIED_LOCAL_FILE",
+    "sha256": "d26299bb85e351adbc9b07fbbafd6fc561346846aec40484e5c653523e3370a1",
+    "slide_count": 22,
+    "text_review": "Text from all 22 slides extracted from the supplied PPTX package using Python standard-library ZIP/XML tools.",
+    "not_reviewed": [
+      "Slide images and diagrams",
+      "Speaker notes",
+      "Hidden slides or embedded media",
+      "Instructor delivery or answer key"
+    ],
+    "copied_to_repository": false,
+    "redistribution_permission": "NOT_DOCUMENTED"
+  },
+  "derivatives": [
+    "chapter-06-notes.md",
+    "chapter-06-notes.odt"
+  ],
+  "attribution": "Original assistant-authored study synthesis based on the owner-supplied slide text; no publisher chapter or slide text/images were reproduced as a substitute.",
+  "web_research": {
+    "seed": "chapter-06-notes.md",
+    "seed_bytes_before_search": 5534,
+    "seed_sha256_before_search": "8860f158d936052d03ee5224fbe262f53610d912b51a482ce01c5ff626511d4c",
+    "retrieved_at_utc": "2026-11-05T00:15:42Z/2026-11-05T00:16:05Z",
+    "discovery": "Six bounded web searches used Chapter 6 topics to identify public documentation. Search summaries were treated as leads; selected pages were then retrieved by the repository toolkit.",
+    "search_queries": 6,
+    "search_result_count": 11,
+    "search_limit": "The search service did not report an exhaustive-search or result-cap guarantee.",
+    "fetch_tool": "cybersecurity/lecture-tools-and-coursework/toolkit.mjs inspect",
+    "fetch_method": "Six paced, read-only HTTP GET requests to explicitly allowlisted page paths; redirects were not followed.",
+    "fetches": 6,
+    "http_200_count": 6,
+    "response_bytes_total": 2262052,
+    "raw_responses": "Retained only in the private session run output; not copied into the repository.",
+    "sources": [
+      {
+        "id": "mdn-http-overview",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
+        "bytes": 228534,
+        "sha256": "8a7974cc8a9cc384a902b40dfe881632c6e707ce65fae97ba95e12af4154b621",
+        "http_status": 200,
+        "supports": "HTTP as an application-layer client/server request-response protocol; stateless core with cookies supporting application sessions."
+      },
+      {
+        "id": "rfc-9110",
+        "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+        "bytes": 1187554,
+        "sha256": "d431760660ea44e130f6e919dab216df2d0b3a490567a98089267523368fe1e5",
+        "http_status": 200,
+        "supports": "HTTP as a stateless request/response protocol."
+      },
+      {
+        "id": "rfc-9846",
+        "url": "https://www.rfc-editor.org/rfc/rfc9846.html",
+        "bytes": 610709,
+        "sha256": "e2500fd8c735e614128efd3817da426382bc26b97d7056f031c6453d13a67fe3",
+        "http_status": 200,
+        "supports": "TLS 1.3 specification, published July 2026; RFC 9846 obsoletes RFC 8446 and describes protection goals for client/server communications."
+      },
+      {
+        "id": "nist-authenticate",
+        "url": "https://csrc.nist.gov/glossary/term/authenticate",
+        "bytes": 98303,
+        "sha256": "940ab3b4ecfd10e6f8bb52cccd8f184bece76b7ec149d1204b3448a44e8f74b3",
+        "http_status": 200,
+        "supports": "NIST glossary definitions of authentication and identity verification."
+      },
+      {
+        "id": "nist-authorization",
+        "url": "https://csrc.nist.gov/glossary/term/authorization",
+        "bytes": 75099,
+        "sha256": "a7ebda20fbdc3de6fba57b74e51e93f9a4c6bbd9beba34c90751fb81ac775228",
+        "http_status": 200,
+        "supports": "NIST glossary definitions of access privileges and permit/deny decisions."
+      },
+      {
+        "id": "nist-encryption",
+        "url": "https://csrc.nist.gov/glossary/term/encryption?external_link=true",
+        "bytes": 61853,
+        "sha256": "24173c69f1db2e15952c407f83061c86db300a42b55cc1e135cf87f1008e7a6c",
+        "http_status": 200,
+        "supports": "NIST glossary definition of encryption as a transformation of data to ciphertext."
+      }
+    ]
+  },
+  "search_records": [
+    {
+      "query": "site:developer.mozilla.org/en-US/docs/Web/HTTP/Overview HTTP overview request response URL HTML",
+      "tool": "web_search",
+      "scope": "Public MDN Web Docs results related to the Chapter 6 HTTP and Web topics",
+      "result_count": 2,
+      "limit_hit": "NOT_REPORTED",
+      "primary_source_opened": true,
+      "primary_source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
+      "status": "SOURCE-ESTABLISHED",
+      "what_was_not_checked": "The second returned MDN page was not fetched; search exhaustiveness and the whole MDN documentation set were not checked."
+    },
+    {
+      "query": "site:rfc-editor.org/rfc/rfc9110.html HTTP Semantics request response",
+      "tool": "web_search",
+      "scope": "RFC Editor result for HTTP semantics",
+      "result_count": 1,
+      "limit_hit": "NOT_REPORTED",
+      "primary_source_opened": true,
+      "primary_source": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "status": "SOURCE-ESTABLISHED",
+      "what_was_not_checked": "The full RFC body, errata, and every related HTTP specification were not reviewed."
+    },
+    {
+      "query": "site:csrc.nist.gov authentication authorization encryption glossary official NIST",
+      "tool": "web_search",
+      "scope": "NIST CSRC glossary results for authentication and authorization",
+      "result_count": 2,
+      "limit_hit": "NOT_REPORTED",
+      "primary_source_opened": true,
+      "status": "SOURCE-ESTABLISHED",
+      "what_was_not_checked": "Other NIST publications and glossary entries were not exhaustively reviewed."
+    },
+    {
+      "query": "site:csrc.nist.gov/glossary/term encryption NIST CSRC glossary",
+      "tool": "web_search",
+      "scope": "NIST CSRC glossary results for encryption",
+      "result_count": 2,
+      "limit_hit": "NOT_REPORTED",
+      "primary_source_opened": true,
+      "primary_source": "https://csrc.nist.gov/glossary/term/encryption?external_link=true",
+      "status": "SOURCE-ESTABLISHED",
+      "what_was_not_checked": "The second returned result was not fetched; related cryptography standards were not surveyed."
+    },
+    {
+      "query": "RFC Editor RFC 8446 TLS 1.3 official https://www.rfc-editor.org/rfc/rfc8446.html",
+      "tool": "web_search",
+      "scope": "RFC Editor search results for the previously cited TLS 1.3 specification",
+      "result_count": 2,
+      "limit_hit": "NOT_REPORTED",
+      "primary_source_opened": false,
+      "status": "WORKING HYPOTHESIS",
+      "what_was_not_checked": "RFC 8446 itself was not fetched; a result summary indicated it may be obsolete, so it was not used as the current source."
+    },
+    {
+      "query": "RFC 9846 RFC Editor TLS 1.3 official title",
+      "tool": "web_search",
+      "scope": "RFC Editor search results for the current TLS 1.3 specification",
+      "result_count": 2,
+      "limit_hit": "NOT_REPORTED",
+      "primary_source_opened": true,
+      "primary_source": "https://www.rfc-editor.org/rfc/rfc9846.html",
+      "status": "SOURCE-ESTABLISHED",
+      "what_was_not_checked": "The full RFC, errata, deployment status, and implementation behavior were not reviewed."
+    }
+  ],
+  "limits": [
+    "No ebook chapter body was accessed or scraped.",
+    "No publisher slide deck was added to the repository because redistribution permission was not documented.",
+    "The slide deck displays CYBR-5010 and Week 3; official course metadata and schedule were not independently verified.",
+    "The notes are not a complete chapter summary, instructor answer key, or verification of every slide claim.",
+    "The public-source search was limited to six queries and the six recorded pages across MDN, RFC Editor, and NIST; it was not an exhaustive search of all open sources.",
+    "The source search does not independently verify architecture trade-offs, slide images, instructor delivery, or course answer wording.",
+    "The fetched HTML is preserved only in a private session run; the public repository contains source links, measured hashes, and original study notes, not full source pages.",
+    "No model training was performed."
+  ],
+  "human_review": "PENDING"
+}

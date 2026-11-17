@@ -3,7 +3,7 @@ import test from "node:test";
 import { mkdtemp, mkdir, writeFile, rm, symlink } from "node:fs/promises";
 import path from "node:path";
 import { tmpdir } from "node:os";
-import { answer, buildIndex, parseNotes, parseSlides, parseSrt, tokens } from "../knowledge.mjs";
+import { answer, buildIndex, parseNotes, parseSlides, parseSrt, parseVtt, tokens } from "../knowledge.mjs";
 import { batch, plan } from "../batch-transcribe.mjs";
 
 async function course() {
@@ -21,10 +21,38 @@ async function course() {
 
 test("parsers keep timestamps and only slide OCR text", () => {
   assert.equal(parseSrt("1\n00:00:05,000 --> 00:00:06,000\n hello there\n")[0].locator, "00:00:05");
+  assert.equal(parseVtt("WEBVTT\n\n00:01.500 --> 00:03.200\n<v Speaker>hello there</v>\n")[0].locator, "00:00:01");
   const slides = parseSlides("[00:00:09] (CandidateSmartOcrToc) Heading\n[00:00:10] (OCR Output) Body text\n");
   assert.deepEqual(slides.map((s) => s.text), ["Body text"]);
   assert.equal(parseNotes("# H\n\nshort\n\nThis paragraph is long enough to be kept as a passage.\n")[0].locator, "H");
   assert.deepEqual(tokens("The routers forward packets"), ["router", "forward", "packet"]);
+});
+
+test("course indexing discovers nested Panopto, OCR, and Whisper capture outputs", async () => {
+  const root = await course();
+  const capture = path.join(root, "week-01/sources/panopto-search-001");
+  const whisper = path.join(root, "week-01/sources/local-whisper-001");
+  try {
+    await mkdir(capture, { recursive: true });
+    await mkdir(whisper, { recursive: true });
+    await writeFile(path.join(capture, "speech.txt"),
+      "Source: fixture\n[00:00:10] (MachineTranscript) A VLAN trunk carries tagged traffic.\n");
+    await writeFile(path.join(capture, "other-index-text.txt"),
+      "Source: fixture\n[00:00:12] (OCR Output) Spanning tree blocks redundant paths.\n");
+    await writeFile(path.join(whisper, "transcript.vtt"),
+      "WEBVTT\n\n00:00:20.000 --> 00:00:24.000\nOSPF is a link-state routing protocol.\n");
+    const index = await buildIndex(root);
+    const speech = answer(index, "What does a VLAN trunk carry?");
+    assert.equal(speech.passages[0].type, "machine-speech-panopto");
+    assert.match(speech.passages[0].citation, /panopto-search-001\/speech\.txt @ 00:00:10/);
+    const slides = answer(index, "What does spanning tree block?");
+    assert.equal(slides.passages[0].type, "slide-ocr");
+    assert.match(slides.passages[0].citation, /panopto-search-001\/other-index-text\.txt @ 00:00:12/);
+    const whisperResult = answer(index, "What routing protocol is link-state?");
+    assert.equal(whisperResult.passages[0].type, "machine-speech-whisper");
+    assert.match(whisperResult.passages[0].citation, /local-whisper-001\/transcript\.vtt @ 00:00:20/);
+    assert.ok(Object.keys(index.sources).some((source) => source.includes("panopto-search-001/speech.txt")));
+  } finally { await rm(root, { recursive: true, force: true }); }
 });
 
 test("answers are extractive, cited with provenance, and never generated", async () => {
@@ -41,6 +69,45 @@ test("answers are extractive, cited with provenance, and never generated", async
     assert.ok(result.caveats.some((c) => /not independent corroboration/.test(c)));
     const topology = answer(index, "star topology central switch");
     assert.equal(topology.passages[0].type, "slide-ocr");
+  } finally { await rm(root, { recursive: true, force: true }); }
+});
+
+test("course indexing includes searchable pre-lab notes as assistant-authored material", async () => {
+  const root = await course();
+  try {
+    await writeFile(path.join(root, "week-01/prelab.md"),
+      "# Pre-Lab\n\nBefore the lab, compare VLAN segmentation with MAC learning and record the source evidence.\n");
+    const index = await buildIndex(root);
+    const result = answer(index, "compare VLAN segmentation and MAC learning");
+    assert.equal(result.status, "MATCHED");
+    assert.equal(result.passages[0].type, "assistant-notes");
+    assert.equal(result.passages[0].citation, "week-01/prelab.md @ Pre-Lab");
+  } finally { await rm(root, { recursive: true, force: true }); }
+});
+
+test("course indexing includes searchable Lab 4 preparation as assistant-authored material", async () => {
+  const root = await course();
+  try {
+    await writeFile(path.join(root, "week-01/lab-04-preparation.md"),
+      "# Lab 4 Preparation\n\nRecord the new Forward Delay on br0 and compare the ens224 path cost in showstp output.\n");
+    const index = await buildIndex(root);
+    const result = answer(index, "new Forward Delay br0 ens224 path cost showstp");
+    assert.equal(result.status, "MATCHED");
+    assert.equal(result.passages[0].type, "assistant-notes");
+    assert.equal(result.passages[0].citation, "week-01/lab-04-preparation.md @ Lab 4 Preparation");
+  } finally { await rm(root, { recursive: true, force: true }); }
+});
+
+test("course indexing includes the Lab 4 to essay runbook as assistant-authored material", async () => {
+  const root = await course();
+  try {
+    await writeFile(path.join(root, "week-01/lab-and-research-runbook.md"),
+      "# Week 4 Lab and Research Runbook\n\nComplete Lab 4 screenshots before starting Lab 5; write the research essay only after both lab records are reviewed.\n");
+    const index = await buildIndex(root);
+    const result = answer(index, "Lab 4 before Lab 5 research essay both lab records");
+    assert.equal(result.status, "MATCHED");
+    assert.equal(result.passages[0].type, "assistant-notes");
+    assert.equal(result.passages[0].citation, "week-01/lab-and-research-runbook.md @ Week 4 Lab and Research Runbook");
   } finally { await rm(root, { recursive: true, force: true }); }
 });
 

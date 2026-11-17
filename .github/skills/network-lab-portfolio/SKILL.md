@@ -35,6 +35,7 @@ description: "Use when working through the JBL physical and logical network infr
 
 - [Working learning record](../../../cybersecurity/lecture-tools-and-coursework/labs/network-infrastructure/learning-record.json)
 - [Local portfolio builder](../../../cybersecurity/lecture-tools-and-coursework/scripts/build-lab-portfolio.mjs)
+- [Lab evidence record tool](../../../cybersecurity/lecture-tools-and-coursework/scripts/lab-record.mjs) — validate a `lab-evidence-record` JSON and export raw data (JSON/CSV with per-item status, timestamps and evidence hashes)
 - [Toolkit usage](../../../cybersecurity/lecture-tools-and-coursework/README.md)
 
 From the lecture-tools-and-coursework directory:
@@ -43,4 +44,7 @@ From the lecture-tools-and-coursework directory:
 npm run portfolio:lab -- \
   --record labs/network-infrastructure/learning-record.json \
   --out /path/to/new-lab-portfolio
+npm run lab:record -- export \
+  --record courses/networking/week-04/lab-04-record.json \
+  --out /path/to/new-raw-output
 ```

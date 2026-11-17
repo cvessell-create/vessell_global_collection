@@ -85,11 +85,32 @@ encryption protects content under particular keys and protocols; these are
 not interchangeable. Serialization formats introduce parser and validation
 boundaries. Authentication and authorization remain distinct.
 
+Architecture affects where processing and data reside, how components
+communicate, and who operates them. Compare host-based, client-based,
+client/server, multi-tier or cloud-hosted, and peer-to-peer designs against
+workload, availability, data sensitivity, operating capacity, and recovery
+needs. Centralization can simplify some management while concentrating
+availability risks; distribution can aid scaling while adding coordination
+and recovery complexity.
+
+Ports identify transport endpoints used by services; they do not prove which
+program is listening, who connected, or whether a request is authorized.
+Separate the browser (application), HTTP (protocol), HTML (document format),
+and URL (resource identifier) when tracing a Web request. The supplied slides
+flag application threats and controls, but the reviewed text extraction
+exposed only headings, so this guide does not infer a detailed slide threat
+list.
+
 Study task: trace a JSON request from a connection into parser validation,
 identity checks and a permitted operation. Repository application: reject
 unknown schema fields and ambiguous JSON, bound input sizes, preserve supplied
 text as data rather than instructions, and keep draft generation separate
 from release or execution.
+
+The expanded [Chapter 6 study notes](chapter-06-notes.md) synthesize the
+owner-supplied Week 3 slides. The ebook body was not accessed; see the
+[source record](chapter-06-source-record.json) and editable
+[OpenDocument version](chapter-06-notes.odt).
 
 ## 7. Layer 2 Networking
 

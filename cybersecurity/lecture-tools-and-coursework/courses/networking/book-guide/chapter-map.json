@@ -13,7 +13,7 @@
     {"number":3,"title":"Circuit-Switched, Packet-Switched, and IP-Based Communications","locator":"xhtml_13_chapter03","access":"CONTENTS_ONLY","notes":"notes.md#3-circuit-switched-packet-switched-and-ip-based-communications"},
     {"number":4,"title":"The Physical and Data Link Layers","locator":"xhtml_14_chapter04","access":"SELECTED_SECTIONS","notes":"../week-02/notes.md","source_record":"../week-02/source-record.json"},
     {"number":5,"title":"The Network and Transport Layers","locator":"xhtml_15_chapter05","access":"SELECTED_SECTIONS","notes":"../week-02/notes.md","source_record":"../week-02/source-record.json"},
-    {"number":6,"title":"The Session, Presentation, and Application Layers","locator":"xhtml_16_chapter06","access":"CONTENTS_ONLY","notes":"notes.md#6-the-session-presentation-and-application-layers"},
+    {"number":6,"title":"The Session, Presentation, and Application Layers","locator":"xhtml_16_chapter06","access":"CONTENTS_ONLY","notes":"notes.md#6-the-session-presentation-and-application-layers","source_record":"chapter-06-source-record.json","additional_notes":"chapter-06-notes.md"},
     {"number":7,"title":"Layer 2 Networking","locator":"xhtml_17_chapter07","access":"CONTENTS_ONLY","notes":"notes.md#7-layer-2-networking"},
     {"number":8,"title":"Layer 3 Networking","locator":"xhtml_18_chapter08","access":"CONTENTS_ONLY","notes":"notes.md#8-layer-3-networking"},
     {"number":9,"title":"Network Infrastructure Implementations","locator":"xhtml_19_chapter09","access":"CONTENTS_ONLY","notes":"notes.md#9-network-infrastructure-implementations"},
