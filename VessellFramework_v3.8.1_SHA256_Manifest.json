@@ -1209,6 +1209,10 @@
       "sha256": "c800c89a6e884ffa7ba5878d718d89a562e2253e94b116adc65d487861230da7"
     },
     {
+      "path": "docs/stat-report.md",
+      "sha256": "ae12d63c3a87ee0f47c543f6a424117b4dadae6401d3d50e8c629b7e14c7e48e"
+    },
+    {
       "path": "docs/state-law-protections.json",
       "sha256": "f3c586190b8f009dfc27ec3a05930ebcd9b421ca2e42c743f1d70d41f1640386"
     },
@@ -1414,7 +1418,7 @@
     },
     {
       "path": "pyproject.toml",
-      "sha256": "e733cfc1870364d57994eaac827807f73d9a5efa90a41b9fbb9678dcb7178d39"
+      "sha256": "dcabfe5df4dec8e88b9027fce7782078954f09e67860c37c8c89a80805e2dc4b"
     },
     {
       "path": "r/convert_python_memory_db.R",
@@ -2085,6 +2089,10 @@
       "sha256": "e073425689347ed84e86d7096b471a307d7ac10602ba7be846b5565738fc416d"
     },
     {
+      "path": "tests/test_stat_report.py",
+      "sha256": "45b34b859b4b5135ef149d26610aa9242a48cdbfaafb3965e0d91350e88e2371"
+    },
+    {
       "path": "tests/test_state_law_catalog.py",
       "sha256": "e73b26448200039fe71c00bd84320513972ce2043fedd919cdf3f9fb1dd1abcc"
     },
@@ -2627,6 +2635,10 @@
     {
       "path": "vessell/sow_scorecard.py",
       "sha256": "7a4225c6ef28cb2efcb8ee864ecaea9ca6c10956c48b2388ac417d4b88fdaedc"
+    },
+    {
+      "path": "vessell/stat_report.py",
+      "sha256": "ee50ef0e5a38c48e98d1ff59113329590d6a5b2f1b4ed25c12e5264e8b33909f"
     },
     {
       "path": "vessell/story_corpus.py",
