@@ -9,6 +9,7 @@
     "validate:course": "node scripts/validate-course.mjs",
     "portfolio": "node scripts/build-portfolio.mjs",
     "portfolio:lab": "node scripts/build-lab-portfolio.mjs",
-    "lab:record": "node scripts/lab-record.mjs"
+    "lab:record": "node scripts/lab-record.mjs",
+    "lab:ask": "node scripts/lab-ask.mjs"
   }
 }

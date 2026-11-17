@@ -41,6 +41,10 @@
       "sha256": "97816fde67294190cf59be9dc15ae67a43bfdb13e33263d5d49e2b16c1a094f0"
     },
     {
+      "path": ".github/skills/networking-coursework-capture/SKILL.md",
+      "sha256": "d3679bc96249a4b406a078f287e8108ede62574f0b9c83d0c8f8e979075516bc"
+    },
+    {
       "path": ".github/skills/r-inferential-workflow/SKILL.md",
       "sha256": "6be34cb83bb8a06fc3a3d53681a72d8ba9ebb0b7a2750043de7ce254001a31d7"
     },
@@ -497,6 +501,18 @@
       "sha256": "53c7c72693f8f2a56fd1321b7c9daa6ba6a4a806829ccc75e2596efae1ba27d0"
     },
     {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/book-guide/chapter-06-notes.md",
+      "sha256": "88cb57c0e11b02a09c3738fdeb86734449a8b1fd8148e02f493944a9bd0f93a8"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/book-guide/chapter-06-notes.odt",
+      "sha256": "b8d7fe0399082d7bf99d9be30040dc32fb0221cfe62b4246b44264bd54d85e42"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/book-guide/chapter-06-source-record.json",
+      "sha256": "b390db19bd379f30ebd29773a7f382459a7a6924deee87c54f059e58ecb4c228"
+    },
+    {
       "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/book-guide/chapter-map.json",
       "sha256": "4787c94ad985e2926bd3e3dae90146cb6d6c4f98072104f40aa0ea412ac16f45"
     },
@@ -565,6 +581,34 @@
       "sha256": "8428b05ec87ebc659d00bab55468f76b651f55ab7504a7b60540f0c75f764500"
     },
     {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-04/lab-04-preparation.md",
+      "sha256": "b235778c869f7fa2d2817a3fe80ef21e21bf017340ca02f6915b2f7d218a84ea"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-04/lab-04-record.json",
+      "sha256": "b05921b37d36dfa6824a14975f07b51d48a1dfa9eda5d81a07721bb2dca31533"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-04/lab-04-source-record.json",
+      "sha256": "1ceaf85eb0094c4fd83cffbef993a2dad1c1875908a8539f83edb51a805f58dd"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-04/lab-and-research-runbook.md",
+      "sha256": "8331672e48835182333c333a0cc32fce57027b6c52b51f3b933d8b9873835194"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-04/notes.md",
+      "sha256": "3485183215136d6ed922e25d710d513e24a5034cd649ef6197c126c6fc57ac12"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-04/prelab.md",
+      "sha256": "b8e8cd49e61ee1c8ef35fcb1a5f5cc2b24347c57d8d29aac56f6ca1d339bd8a7"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/courses/networking/week-04/source-record.json",
+      "sha256": "a21e420b2f1b42f0022dba458863ebc57003169fcb5c3de8937fd3785fc93e2d"
+    },
+    {
       "path": "cybersecurity/lecture-tools-and-coursework/knowledge.mjs",
       "sha256": "a87500152e521010cd18e55735bb69f03b815111a9028bfc36c8bacb7aae08a3"
     },
@@ -574,7 +618,7 @@
     },
     {
       "path": "cybersecurity/lecture-tools-and-coursework/package.json",
-      "sha256": "b99576c1b5644cea68684af84cded09ee05666e1457f7c33ddb549a2f385923a"
+      "sha256": "d578f0c7e88a50796455acb28c49b50b90b182ad49fa1afe7b94e8108622b089"
     },
     {
       "path": "cybersecurity/lecture-tools-and-coursework/portfolio/demo-course/week-01/sources/search-transcript.txt",
@@ -597,6 +641,18 @@
       "sha256": "ddafed48b2ddaefb96913fa8d6fcf87c5245fa4d21afbddd7d4f2440f95c19bc"
     },
     {
+      "path": "cybersecurity/lecture-tools-and-coursework/scripts/lab-ask.mjs",
+      "sha256": "b3bef81e316b94c440b95acdbe4542373d3b58f23b595aa4e7a6315b5d8017b1"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/scripts/lab-record.mjs",
+      "sha256": "e355b9230c6f18a936abe546e14f928eedfa71b1b99ea64f862b80ab6ef5fe07"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/scripts/local-survey.mjs",
+      "sha256": "c5977319fbea97ff699420af0654d5c3972b70fb02a459ef5b8620f2428b2120"
+    },
+    {
       "path": "cybersecurity/lecture-tools-and-coursework/scripts/validate-course.mjs",
       "sha256": "e2c65d89c8f22803949f886b914b5427ea21f135549dcad35601f4152a3828c9"
     },
@@ -605,8 +661,20 @@
       "sha256": "853cf8e9d2fb0126b014609e9c158608847bdae988905fb35db650f56cbdf6e8"
     },
     {
+      "path": "cybersecurity/lecture-tools-and-coursework/test/lab-ask.test.mjs",
+      "sha256": "8bd2e6bee856f43791923eb6e62fc102c0458ef934298e9d377840ab8dbc4d9b"
+    },
+    {
       "path": "cybersecurity/lecture-tools-and-coursework/test/lab-portfolio.test.mjs",
       "sha256": "a6d2e3d4e2b3e89ee107c9e44d2d0a6814822f02a17dbbcf2f388c5aa0ba8da6"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/test/lab-record.test.mjs",
+      "sha256": "15016d17d55e9b8ed8e44869cc4af2de80241818f0d6f29846adefcbb8f96fd7"
+    },
+    {
+      "path": "cybersecurity/lecture-tools-and-coursework/test/local-survey.test.mjs",
+      "sha256": "3188264cb1b8f82a5d304b6fb6faf6bb47a95fe13dc05a5990fb9cba1f8e6cde"
     },
     {
       "path": "cybersecurity/lecture-tools-and-coursework/test/media-boundary.test.mjs",
@@ -1109,6 +1177,10 @@
       "sha256": "123af9eaa1f95886a55f4096fbc99c86014b7d27a685538c9dda08bba5cb0dce"
     },
     {
+      "path": "docs/sow-scorecard.md",
+      "sha256": "e9828542d5704d46297912fffc31f70c6866956ed32a385990801490c83f0d0a"
+    },
+    {
       "path": "docs/specialist-agent.md",
       "sha256": "c800c89a6e884ffa7ba5878d718d89a562e2253e94b116adc65d487861230da7"
     },
@@ -1318,7 +1390,7 @@
     },
     {
       "path": "pyproject.toml",
-      "sha256": "40ec58357fae7b2af6cacc95573cef7df46562a2134d9da6decbabcc42245fcc"
+      "sha256": "e733cfc1870364d57994eaac827807f73d9a5efa90a41b9fbb9678dcb7178d39"
     },
     {
       "path": "r/convert_python_memory_db.R",
@@ -1977,6 +2049,10 @@
       "sha256": "e3dfe0f9fe262c4e7e37c9cddc3c411c49a0308108dbb6e4e205a97a689fe3a2"
     },
     {
+      "path": "tests/test_sow_scorecard.py",
+      "sha256": "2876b3cbe0a4a60d21fbb78c8b0e7d9c60b8fa721403c7f06c852517410ecf84"
+    },
+    {
       "path": "tests/test_specialist_agent.py",
       "sha256": "ccaeeba9fef66dad963457cc502a707e2a5c7a9dc1e817c5238959d6cfd69e45"
     },
@@ -2523,6 +2599,10 @@
     {
       "path": "vessell/source_readers.py",
       "sha256": "82af3c2559fab9a4f9f9dfb05d4a75115448457ce06cbc3e6de5e5afd37a7d5a"
+    },
+    {
+      "path": "vessell/sow_scorecard.py",
+      "sha256": "7a4225c6ef28cb2efcb8ee864ecaea9ca6c10956c48b2388ac417d4b88fdaedc"
     },
     {
       "path": "vessell/story_corpus.py",
