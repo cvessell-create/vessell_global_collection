@@ -69,6 +69,8 @@ vessell-hf = "vessell.huggingface_integration:main"
 vessell-si = "vessell.si_agent:main"
 vessell-story = "vessell.story_corpus:main"
 vessell-chat = "vessell.si_chat:main"
+vessell-global = "vessell.global_collection.cli:main"
+vf-global = "vessell.global_collection.cli:main"
 
 [tool.setuptools.packages.find]
 include = ["vessell*", "vessel*"]

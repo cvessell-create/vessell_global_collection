@@ -1,0 +1,276 @@
+"""Deterministic offline tests for vessell.global_collection."""
+
+from __future__ import annotations
+
+import hashlib
+import json
+from datetime import UTC, datetime
+from pathlib import Path
+
+import pytest
+
+from vessell.global_collection.engine import backfill, collect
+from vessell.global_collection.handoff import HandoffError, write_handoff_task
+from vessell.global_collection.parsers import Record, parse_feed, parse_gdelt, parse_usgs
+from vessell.global_collection.reports import write_ledger_csv, write_run_summary, write_sitrep
+from vessell.global_collection.sources import CatalogError, SourceConfig, load_catalog
+from vessell.global_collection.store import EvidenceStore
+from vessell.global_collection.transport import FetchResult, SafeTransport, TransportError
+from vessell.research.cli import load_task
+
+REPO_CATALOG = Path(__file__).resolve().parents[1] / "config" / "global_sources.json"
+
+GDELT_SOURCE = SourceConfig(
+    source_id="gdelt_africa",
+    kind="gdelt_doc",
+    theater="africa",
+    enabled=True,
+    base_url="https://api.gdeltproject.org/api/v2/doc/doc",
+    query="Sahel",
+)
+
+GDELT_BODY = json.dumps(
+    {
+        "articles": [
+            {
+                "url": "https://example.org/a1",
+                "title": "Reported convoy movement",
+                "seendate": "20261201T120000Z",
+                "domain": "example.org",
+                "language": "English",
+            },
+            {
+                "url": "https://example.org/a2",
+                "title": "Aid corridor statement",
+                "seendate": "20261201T130000Z",
+                "domain": "example.org",
+                "language": "French",
+            },
+        ]
+    }
+).encode()
+
+
+class StubTransport:
+    """Offline fetcher returning queued bodies per URL-substring match."""
+
+    def __init__(self, body: bytes = GDELT_BODY, fail: bool = False) -> None:
+        self.body = body
+        self.fail = fail
+        self.urls: list[str] = []
+
+    def fetch(self, url: str) -> FetchResult:
+        self.urls.append(url)
+        if self.fail:
+            raise TransportError("stub transport failure")
+        return FetchResult(
+            url=url, status=200, body=self.body, sha256=hashlib.sha256(self.body).hexdigest()
+        )
+
+
+@pytest.fixture
+def store(tmp_path: Path) -> EvidenceStore:
+    with EvidenceStore(tmp_path / "evidence.sqlite") as evidence:
+        yield evidence
+
+
+def test_repo_catalog_loads_with_expected_enablement() -> None:
+    catalog = load_catalog(REPO_CATALOG)
+    enabled = {s.source_id for s in catalog if s.enabled}
+    assert len([s for s in catalog if s.kind == "gdelt_doc" and s.enabled]) == 7
+    assert "usgs_homeland_quakes" in enabled
+    assert {"nasa_news_rss", "commoncrawl_cdx"}.isdisjoint(enabled)
+
+
+def test_catalog_rejects_http_url(tmp_path: Path) -> None:
+    bad = tmp_path / "bad.json"
+    bad.write_text(
+        json.dumps(
+            {
+                "sources": [
+                    {
+                        "id": "x",
+                        "kind": "rss",
+                        "theater": "space",
+                        "enabled": True,
+                        "base_url": "http://insecure.example/feed",
+                    }
+                ]
+            }
+        )
+    )
+    with pytest.raises(CatalogError, match="https"):
+        load_catalog(bad)
+
+
+def test_parse_gdelt_and_usgs_records() -> None:
+    records = parse_gdelt(GDELT_BODY, GDELT_SOURCE)
+    assert [r.record_url for r in records] == ["https://example.org/a1", "https://example.org/a2"]
+    assert records[0].published_utc == "2026-12-01T12:00:00+00:00"
+
+    usgs_source = SourceConfig(
+        source_id="usgs",
+        kind="usgs_fdsn",
+        theater="homeland",
+        enabled=True,
+        base_url="https://earthquake.usgs.gov/fdsnws/event/1/query",
+    )
+    body = json.dumps(
+        {
+            "features": [
+                {
+                    "properties": {
+                        "url": "https://earthquake.usgs.gov/ev/1",
+                        "title": "M 5.0 - somewhere",
+                        "time": 1764590400000,
+                    }
+                },
+                {"properties": {"title": "no url, skipped"}},
+            ]
+        }
+    ).encode()
+    usgs = parse_usgs(body, usgs_source)
+    assert len(usgs) == 1 and usgs[0].origin == "earthquake.usgs.gov"
+    assert usgs[0].published_utc.startswith("2025-12-01")
+
+
+def test_parse_rss_feed() -> None:
+    source = SourceConfig(
+        source_id="nasa",
+        kind="rss",
+        theater="space",
+        enabled=False,
+        base_url="https://www.nasa.gov/feed",
+    )
+    xml = (
+        b"<?xml version='1.0'?><rss><channel><item><title>Launch note</title>"
+        b"<link>https://www.nasa.gov/item1</link><pubDate>Mon, 01 Dec 2026 12:00:00 GMT"
+        b"</pubDate></item></channel></rss>"
+    )
+    records = parse_feed(xml, source)
+    assert records[0].record_url == "https://www.nasa.gov/item1"
+    assert records[0].title == "Launch note"
+
+
+def test_collect_upserts_idempotently_and_journals(store: EvidenceStore) -> None:
+    transport = StubTransport()
+    first = collect([GDELT_SOURCE], store, transport, max_requests=5)
+    second = collect([GDELT_SOURCE], store, transport, max_requests=5)
+    assert first.new_records == 2 and second.new_records == 0
+    assert store.theater_counts() == {"africa": 2}
+    assert store.get_cursor("incremental:gdelt_africa") is not None
+    # journal is append-only: one 'ok' row per run
+    assert store.journal_failures() == []
+
+
+def test_collect_failure_is_journaled_not_fabricated(store: EvidenceStore) -> None:
+    summary = collect([GDELT_SOURCE], store, StubTransport(fail=True), max_requests=5)
+    assert summary.requests_succeeded == 0 and summary.new_records == 0
+    assert store.theater_counts() == {}
+    assert any("stub transport failure" in error for _s, _u, error in store.journal_failures())
+
+
+def test_backfill_windows_and_separate_cursor(store: EvidenceStore) -> None:
+    transport = StubTransport()
+    now = datetime(2026, 12, 1, tzinfo=UTC)
+    summary = backfill([GDELT_SOURCE], store, transport, max_requests=4, now=now)
+    # 90 days / 7-day windows, capped at 4 requests; cursor persists for resume.
+    assert summary.requests_attempted == 4
+    assert "request cap reached" in summary.failures[0]
+    cursor = store.get_cursor("backfill:gdelt_africa")
+    assert cursor == "20260930000000"  # 2026-09-02 + 4 * 7 days
+    assert store.get_cursor("incremental:gdelt_africa") is None
+    assert all("startdatetime" in url for url in transport.urls)
+    resumed = backfill([GDELT_SOURCE], store, transport, max_requests=100, now=now)
+    assert resumed.requests_attempted == 9  # remaining ~62 days
+    assert store.get_cursor("backfill:gdelt_africa") == "20261201000000"
+
+
+def test_review_binding_invalidated_by_changed_record(store: EvidenceStore) -> None:
+    collect([GDELT_SOURCE], store, StubTransport(), max_requests=5)
+    record = store.theater_records("africa")[0]
+    store.add_review(record.record_id, "Christopher Vessell", "corroborated", "Checked original.")
+    assert store.corroborated_leads("africa")[0].record_id == record.record_id
+    # Source metadata changes: same URL, new title -> review becomes stale.
+    changed = json.loads(GDELT_BODY)
+    for article in changed["articles"]:
+        article["title"] += " (updated)"
+    collect([GDELT_SOURCE], store, StubTransport(body=json.dumps(changed).encode()))
+    assert store.corroborated_leads("africa") == []
+
+
+def test_review_requires_named_reviewer_and_valid_decision(store: EvidenceStore) -> None:
+    collect([GDELT_SOURCE], store, StubTransport(), max_requests=5)
+    record_id = store.theater_records("africa")[0].record_id
+    with pytest.raises(ValueError, match="reviewer"):
+        store.add_review(record_id, "  ", "corroborated", "reason")
+    with pytest.raises(ValueError, match="Decision"):
+        store.add_review(record_id, "Reviewer", "approved", "reason")
+    with pytest.raises(ValueError, match="No record"):
+        store.add_review(9999, "Reviewer", "rejected", "reason")
+
+
+def test_audit_detects_tampered_row(store: EvidenceStore, tmp_path: Path) -> None:
+    collect([GDELT_SOURCE], store, StubTransport(), max_requests=5)
+    assert store.audit().mismatches == []
+    store._conn.execute("UPDATE records SET title = 'tampered' WHERE id = 1")
+    store._conn.commit()
+    audit = store.audit()
+    assert audit.checked == 2 and audit.mismatches == [1]
+
+
+def test_reports_disclose_gaps_and_attribution(store: EvidenceStore, tmp_path: Path) -> None:
+    collect([GDELT_SOURCE], store, StubTransport(), max_requests=5)
+    out = tmp_path / "reports"
+    sitrep = write_sitrep(store, out).read_text(encoding="utf-8")
+    assert "COLLECTION GAP" in sitrep  # six theaters still empty
+    assert "2 unique metadata records are currently stored across 1 of seven" in sitrep
+    assert "GDELT attribution" in sitrep
+    assert "NOT HUMAN-REVIEWED" in sitrep
+    assert (out / "THEATER_AFRICA.md").exists()
+    ledger = write_ledger_csv(store, out).read_text(encoding="utf-8")
+    assert "https://example.org/a1" in ledger
+    payload = json.loads(write_run_summary(store, out, None).read_text(encoding="utf-8"))
+    assert payload["records_total"] == 2 and payload["audit_mismatches"] == []
+
+
+def test_handoff_exports_only_corroborated_leads(store: EvidenceStore, tmp_path: Path) -> None:
+    collect([GDELT_SOURCE], store, StubTransport(), max_requests=5)
+    task_path = tmp_path / "task.json"
+    with pytest.raises(HandoffError):
+        write_handoff_task(store, "africa", "What is documented and dated?", task_path)
+    records = store.theater_records("africa")
+    store.add_review(records[0].record_id, "Christopher Vessell", "corroborated", "Verified.")
+    store.add_review(records[1].record_id, "Christopher Vessell", "insufficient", "Unverified.")
+    write_handoff_task(store, "africa", "What is documented and dated?", task_path)
+    task = load_task(task_path)  # must satisfy the existing research-pipeline format
+    assert task["mode"] == "research"
+    assert task["urls"] == [records[0].record_url]
+
+
+def test_transport_refuses_http_and_private_hosts(monkeypatch: pytest.MonkeyPatch) -> None:
+    transport = SafeTransport()
+    with pytest.raises(TransportError, match="https"):
+        transport.validate_host("http://example.org/x")
+    monkeypatch.setattr(
+        "socket.getaddrinfo",
+        lambda *a, **k: [(2, 1, 6, "", ("127.0.0.1", 443))],
+    )
+    with pytest.raises(TransportError, match="non-public"):
+        transport.validate_host("https://localhost-mapped.example/x")
+
+
+def test_store_record_hash_is_canonical() -> None:
+    record = Record(
+        source_id="s",
+        theater="africa",
+        record_url="https://example.org/x",
+        title="T",
+        published_utc="2026-12-01",
+        language="en",
+        origin="example.org",
+    )
+    from vessell.global_collection.store import row_hash
+
+    assert row_hash(record) == row_hash(record)
+    assert len(row_hash(record)) == 64

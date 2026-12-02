@@ -26,6 +26,13 @@ Superseded setup notes, demonstration skills and reports are in the
 [GitHub agent integration](docs/github-agent-integration.md) |
 [Review workspace](docs/ambient-workflows.md)
 
+[Global collection engine](docs/global-collection.md) (`vessell-global`):
+bounded seven-theater open-source metadata collection (GDELT/USGS enabled;
+NASA RSS and Common Crawl CDX disabled pending source checks) with hashed
+provenance, named human review, draft sitrep/ledger reports, and a
+corroborated-leads handoff into the research pipeline. Metadata matches never
+prove truth, causation, or intent.
+
 [Vessell Creator workflow](docs/vessell-creator-workflow.md): bounded local
 research intake, project-scoped engineering memory, context packets, and
 explicitly gated completion checks. The [Web Research Engine](docs/web-research-engine.md)

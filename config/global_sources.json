@@ -1,0 +1,97 @@
+{
+  "comment": "Global-collection source catalog. GDELT and USGS enabled; NASA RSS and Common Crawl CDX disabled pending source-specific terms/robots checks by the operator. GDELT reuse requires attribution (https://gdeltproject.org/about.html); USGS catalog is global even when scoped as a homeland example.",
+  "sources": [
+    {
+      "id": "gdelt_arctic",
+      "kind": "gdelt_doc",
+      "theater": "arctic",
+      "enabled": true,
+      "base_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+      "query": "(Arctic OR Svalbard OR \"Northern Sea Route\") (military OR naval OR airspace)",
+      "attribution": "GDELT Project (https://www.gdeltproject.org/)"
+    },
+    {
+      "id": "gdelt_homeland",
+      "kind": "gdelt_doc",
+      "theater": "homeland",
+      "enabled": true,
+      "base_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+      "query": "(\"United States\" OR US) (\"critical infrastructure\" OR \"power grid\" OR cyberattack)",
+      "attribution": "GDELT Project (https://www.gdeltproject.org/)"
+    },
+    {
+      "id": "gdelt_indo_pacific",
+      "kind": "gdelt_doc",
+      "theater": "indo_pacific",
+      "enabled": true,
+      "base_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+      "query": "(\"South China Sea\" OR Taiwan OR \"Taiwan Strait\") (military OR naval OR exercise)",
+      "attribution": "GDELT Project (https://www.gdeltproject.org/)"
+    },
+    {
+      "id": "gdelt_middle_east",
+      "kind": "gdelt_doc",
+      "theater": "middle_east",
+      "enabled": true,
+      "base_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+      "query": "(\"Middle East\" OR \"Red Sea\" OR Hormuz) (strike OR missile OR ceasefire OR shipping)",
+      "attribution": "GDELT Project (https://www.gdeltproject.org/)"
+    },
+    {
+      "id": "gdelt_africa",
+      "kind": "gdelt_doc",
+      "theater": "africa",
+      "enabled": true,
+      "base_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+      "query": "(Sahel OR Sudan OR \"Horn of Africa\") (conflict OR coup OR humanitarian)",
+      "attribution": "GDELT Project (https://www.gdeltproject.org/)"
+    },
+    {
+      "id": "gdelt_south_america",
+      "kind": "gdelt_doc",
+      "theater": "south_america",
+      "enabled": true,
+      "base_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+      "query": "(Venezuela OR Colombia OR Ecuador) (security OR border OR trafficking OR unrest)",
+      "attribution": "GDELT Project (https://www.gdeltproject.org/)"
+    },
+    {
+      "id": "gdelt_space",
+      "kind": "gdelt_doc",
+      "theater": "space",
+      "enabled": true,
+      "base_url": "https://api.gdeltproject.org/api/v2/doc/doc",
+      "query": "(satellite OR \"anti-satellite\" OR \"space launch\") (military OR jamming OR debris)",
+      "attribution": "GDELT Project (https://www.gdeltproject.org/)"
+    },
+    {
+      "id": "usgs_homeland_quakes",
+      "kind": "usgs_fdsn",
+      "theater": "homeland",
+      "enabled": true,
+      "base_url": "https://earthquake.usgs.gov/fdsnws/event/1/query",
+      "params": {"minmagnitude": "4.5", "limit": "75"},
+      "attribution": "USGS ANSS ComCat",
+      "notes": "Global catalog scoped as a homeland physical-resilience example; events elsewhere may appear and must not be represented as U.S.-only."
+    },
+    {
+      "id": "nasa_news_rss",
+      "kind": "rss",
+      "theater": "space",
+      "enabled": false,
+      "base_url": "https://www.nasa.gov/news-release/feed/",
+      "attribution": "NASA (https://www.nasa.gov/rss-feeds/)",
+      "notes": "Disabled pending operator check: published feed links may redirect; redirects fail closed and require operator inspection."
+    },
+    {
+      "id": "commoncrawl_cdx",
+      "kind": "cdx",
+      "theater": "homeland",
+      "enabled": false,
+      "base_url": "https://index.commoncrawl.org/CC-MAIN-2025-47-index",
+      "params": {"output": "json", "limit": "50"},
+      "attribution": "Common Crawl (https://index.commoncrawl.org/)",
+      "notes": "Disabled pending operator source check. Bounded index queries only; no WARC scraping, bulk host scanning, or private-person enrichment."
+    }
+  ]
+}

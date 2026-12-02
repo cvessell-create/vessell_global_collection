@@ -1,0 +1,58 @@
+# Global collection engine (`vessell.global_collection`)
+
+Bounded open-source **metadata** collection across seven theaters (arctic,
+homeland, indo_pacific, middle_east, africa, south_america, space) with
+provenance hashes, human review, and draft reports. Matching article metadata
+never proves truth or causal relationships, and no probability forecast or
+intent attribution is produced.
+
+## Commands
+
+```bash
+vessell-global --config config/global_sources.json sources   # list catalog
+vessell-global init                                          # create SQLite store
+vessell-global --config config/global_sources.json collect --max-requests 25
+vessell-global --config config/global_sources.json backfill --max-requests 35  # 90d, 7d windows
+vessell-global report    # GLOBAL_SITREP_DRAFT.md, theater briefs, CSV ledger, RUN_SUMMARY.json
+vessell-global audit     # recompute stored record SHA-256 hashes
+vessell-global review <id> --reviewer 'Name' --decision corroborated --reason '...'
+vessell-global handoff --theater africa --question '...' --task-path /tmp/task.json
+vessell-global run-service --interval-seconds 21600 --max-requests 25  # foreground only
+```
+
+`python -m vessell.global_collection ...` works without the console script.
+State defaults to `~/.vessell/global_collection/` (`evidence.sqlite`, `reports/`).
+
+## Sources ([config/global_sources.json](../config/global_sources.json))
+
+- **Enabled:** seven GDELT DOC 2.0 theater queries (max 75 leads per query;
+  attribution required and included in reports) and the USGS FDSN earthquake
+  catalog (global data scoped as a homeland physical-resilience example).
+- **Disabled pending operator source checks:** NASA RSS (feed redirects fail
+  closed) and Common Crawl CDX (bounded index queries only).
+
+Source docs: [GDELT](https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/),
+[USGS FDSN](https://earthquake.usgs.gov/fdsnws/event/1/),
+[Common Crawl index](https://index.commoncrawl.org/),
+[NASA RSS](https://www.nasa.gov/rss-feeds/).
+
+## Boundaries
+
+- Transport: HTTPS only, public-DNS validation, redirects blocked, robots.txt
+  fails closed, 6-second per-host pacing, 2 MB response cap, request caps.
+- Store: idempotent upserts, append-only fetch journal, byte-level response and
+  canonical row SHA-256 hashes; `audit` detects tampering. A changed source row
+  invalidates prior human review bound to the old SHA.
+- Reviews require a named human reviewer and one of `corroborated`,
+  `insufficient`, `rejected`.
+- `handoff` exports at most ten corroborated, SHA-valid leads in the existing
+  [`vessell-research-pipeline`](specialist-agent.md) task format; it cannot
+  bypass registered-source policy or release anything.
+- Reports are local drafts: collection gaps stay gaps, alternative hypotheses
+  and disconfirmers are preserved, and publication still requires the existing
+  human review and release gates. No scheduler is installed by this module;
+  `run-service` runs only while its process is alive.
+
+Lineage: DL-OSINT-018 overlay design (owner's `GLOBAL_SITREP_DRAFT.md`,
+`EXECUTION_REPORT.md`, and overlay README, 2026-12-02); reimplemented here
+additively because the original overlay archive was not available.

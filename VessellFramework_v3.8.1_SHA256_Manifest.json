@@ -1,6 +1,6 @@
 {
   "package_version": "3.12.0",
-  "generated_utc": "2026-11-08T16:57:20.691866+00:00",
+  "generated_utc": "2026-12-02T20:04:30.821992+00:00",
   "runtime_state_claim": "UNVERIFIED/NOT APPLIED",
   "runtime_state_scope": "Historical private assistant-skill installation; distinct from verified local 3.12.0 software.",
   "files": [
@@ -146,7 +146,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "ca0e193a28f281b472fc5375da79baa9556fceb58c8d770958037f39aaac65c5"
+      "sha256": "5c85df5efa741826fb50c51aa8e67d8eb15659b73cabf0039cfb6d402b4689ac"
     },
     {
       "path": "SECURITY.md",
@@ -371,6 +371,10 @@
     {
       "path": "compose.ambient.yml",
       "sha256": "3a9495f342468e13c94d2c61a2ec58ff2d49b18cf315bf6930e0be3aa426cd36"
+    },
+    {
+      "path": "config/global_sources.json",
+      "sha256": "1e6aa8a12d117ead7956d892ead59c7d901cf552e5d561aa2d74c6f2788d99e9"
     },
     {
       "path": "cybersecurity/README.md",
@@ -1085,6 +1089,10 @@
       "sha256": "a9a4babb2c99ce8a22b46d5362f6e9f2496e490c62486783e19fd7ecad413b7b"
     },
     {
+      "path": "docs/global-collection.md",
+      "sha256": "5296a13630d21a36dfa55059ca0f1eac76550fb9f144b008053b78385b796f97"
+    },
+    {
       "path": "docs/grad-school-prospectus.md",
       "sha256": "ac41f4dae04a2bb4de474100d06421fbfeaeae591104d47520bd5bbcf384eef3"
     },
@@ -1418,7 +1426,7 @@
     },
     {
       "path": "pyproject.toml",
-      "sha256": "dcabfe5df4dec8e88b9027fce7782078954f09e67860c37c8c89a80805e2dc4b"
+      "sha256": "ddaaeaf03fe04ae871a459c1d3caf0a2ab5a9be3f7c670985f55d5831e40033a"
     },
     {
       "path": "r/convert_python_memory_db.R",
@@ -1875,6 +1883,10 @@
     {
       "path": "tests/test_game_worker_guards.py",
       "sha256": "19a7c88b40bc4f7061b978c64e09260c93cb5afa303773ca17f433f67d47b0fc"
+    },
+    {
+      "path": "tests/test_global_collection.py",
+      "sha256": "d65912f96c307c17376b387b7776b94c9ba2e3fd51301c5676a80848c29e1ccd"
     },
     {
       "path": "tests/test_harm_gate.py",
@@ -2375,6 +2387,46 @@
     {
       "path": "vessell/game_theory.py",
       "sha256": "dc5a3bd532abe1458d6afff430e0b6230ce03f9c6da99c03a44d63919e7fec39"
+    },
+    {
+      "path": "vessell/global_collection/__init__.py",
+      "sha256": "4ef1175d571600340e71a378e563e700d34acb09ecb3479cab5e9ddb3e11596f"
+    },
+    {
+      "path": "vessell/global_collection/__main__.py",
+      "sha256": "e704eb346429f706e6e3518dfe2de89e6d447a34d2bc6fe309250b4123b9d337"
+    },
+    {
+      "path": "vessell/global_collection/cli.py",
+      "sha256": "5a914c8bbb9664f66ade9c9ce73e8b8d75ed1750908d14bd6cd6531fadccc86a"
+    },
+    {
+      "path": "vessell/global_collection/engine.py",
+      "sha256": "32c09461e061e301142ef099eca01e52c82f7ffcc5254f8759cb4212a4a00b88"
+    },
+    {
+      "path": "vessell/global_collection/handoff.py",
+      "sha256": "d4e56bc7c5451f81eb95e07372b19fba1d440c8a288d16e23e5ade6dd4975e90"
+    },
+    {
+      "path": "vessell/global_collection/parsers.py",
+      "sha256": "3826006a5adee9b4439b616d9ac75b49623b29357b185fe9a9be01b38d5486d6"
+    },
+    {
+      "path": "vessell/global_collection/reports.py",
+      "sha256": "98b035080ec41869d2c4c87ec3ea19652c47b8c5c87861a040ecd94e0c484651"
+    },
+    {
+      "path": "vessell/global_collection/sources.py",
+      "sha256": "bb65a0d12cb2fad8847a59dab473269c4c8d7c7516e060c32d8d83aa4214fab7"
+    },
+    {
+      "path": "vessell/global_collection/store.py",
+      "sha256": "24172e53e6c697febe4fd8cdd4c8d1d57370443eb2caba9f59d6518a448dc100"
+    },
+    {
+      "path": "vessell/global_collection/transport.py",
+      "sha256": "fea18fae76e51dfc7c987bb24b602b2af2cc69ba2f3844e72307c32bd7734fc6"
     },
     {
       "path": "vessell/harm_gate.py",
