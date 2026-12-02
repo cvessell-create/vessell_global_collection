@@ -22,6 +22,16 @@ class TransportError(RuntimeError):
     """Raised when a request is refused or fails; collection fails closed."""
 
 
+class RateLimitError(TransportError):
+    """Raised on HTTP 429; callers should stop hitting the host this run."""
+
+    def __init__(self, url: str, host: str, retry_after: str | None) -> None:
+        detail = f" (Retry-After: {retry_after})" if retry_after else ""
+        super().__init__(f"HTTP 429 for {url}{detail}")
+        self.host = host
+        self.retry_after = retry_after
+
+
 @dataclass(frozen=True)
 class FetchResult:
     """One completed HTTPS response with a byte-level hash."""
@@ -117,6 +127,8 @@ class SafeTransport:
                     raise TransportError(f"Response exceeds size cap: {url}")
                 status = int(response.status)
         except urllib.error.HTTPError as exc:
+            if exc.code == 429:
+                raise RateLimitError(url, host, exc.headers.get("Retry-After")) from exc
             raise TransportError(f"HTTP {exc.code} for {url}") from exc
         except OSError as exc:
             raise TransportError(f"Request failed for {url}: {exc}") from exc

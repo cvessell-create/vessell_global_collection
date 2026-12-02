@@ -15,7 +15,12 @@ from vessell.global_collection.parsers import Record, parse_feed, parse_gdelt, p
 from vessell.global_collection.reports import write_ledger_csv, write_run_summary, write_sitrep
 from vessell.global_collection.sources import CatalogError, SourceConfig, load_catalog
 from vessell.global_collection.store import EvidenceStore
-from vessell.global_collection.transport import FetchResult, SafeTransport, TransportError
+from vessell.global_collection.transport import (
+    FetchResult,
+    RateLimitError,
+    SafeTransport,
+    TransportError,
+)
 from vessell.research.cli import load_task
 
 REPO_CATALOG = Path(__file__).resolve().parents[1] / "config" / "global_sources.json"
@@ -54,15 +59,20 @@ GDELT_BODY = json.dumps(
 class StubTransport:
     """Offline fetcher returning queued bodies per URL-substring match."""
 
-    def __init__(self, body: bytes = GDELT_BODY, fail: bool = False) -> None:
+    def __init__(
+        self, body: bytes = GDELT_BODY, fail: bool = False, limit_429: bool = False
+    ) -> None:
         self.body = body
         self.fail = fail
+        self.limit_429 = limit_429
         self.urls: list[str] = []
         self.robots_flags: list[bool] = []
 
     def fetch(self, url: str, *, respect_robots: bool = True) -> FetchResult:
         self.urls.append(url)
         self.robots_flags.append(respect_robots)
+        if self.limit_429:
+            raise RateLimitError(url, "api.gdeltproject.org", "60")
         if self.fail:
             raise TransportError("stub transport failure")
         return FetchResult(
@@ -215,6 +225,43 @@ def test_backfill_windows_and_separate_cursor(store: EvidenceStore) -> None:
     resumed = backfill([GDELT_SOURCE], store, transport, max_requests=100, now=now)
     assert resumed.requests_attempted == 9  # remaining ~62 days
     assert store.get_cursor("backfill:gdelt_africa") == "20261201000000"
+
+
+def test_rate_limit_blocks_host_for_rest_of_run(store: EvidenceStore) -> None:
+    """One 429 must stop further same-host requests; retries extend GDELT penalties."""
+    second = SourceConfig(
+        source_id="gdelt_space",
+        kind="gdelt_doc",
+        theater="space",
+        enabled=True,
+        base_url="https://api.gdeltproject.org/api/v2/doc/doc",
+        query="satellite",
+    )
+    other_host = SourceConfig(
+        source_id="usgs",
+        kind="usgs_fdsn",
+        theater="homeland",
+        enabled=True,
+        base_url="https://earthquake.usgs.gov/fdsnws/event/1/query",
+    )
+    transport = StubTransport(limit_429=True)
+    summary = collect([GDELT_SOURCE, second, other_host], store, transport, max_requests=9)
+    # One real request to the limited host; the second gdelt source is skipped
+    # without a request; the different host is still attempted.
+    assert len(transport.urls) == 2
+    assert "gdeltproject.org" in transport.urls[0] and "usgs.gov" in transport.urls[1]
+    assert any("Retry-After: 60" in f for f in summary.failures)
+    assert any("skipped" in f and "gdelt_space" in f for f in summary.failures)
+    statuses = {s for _s, _u, s in store.journal_failures(limit=10)}
+    assert "skipped_rate_limited" in statuses or any("rate-limited this run" in s for s in statuses)
+
+
+def test_backfill_stops_host_after_rate_limit(store: EvidenceStore) -> None:
+    now = datetime(2026, 12, 1, tzinfo=UTC)
+    transport = StubTransport(limit_429=True)
+    summary = backfill([GDELT_SOURCE], store, transport, max_requests=10, now=now)
+    assert summary.requests_attempted == 1  # no window retries after 429
+    assert store.get_cursor("backfill:gdelt_africa") is None  # window preserved for rerun
 
 
 def test_review_binding_invalidated_by_changed_record(store: EvidenceStore) -> None:
