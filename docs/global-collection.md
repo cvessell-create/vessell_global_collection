@@ -26,10 +26,12 @@ State defaults to `~/.vessell/global_collection/` (`evidence.sqlite`, `reports/`
 ## Sources ([config/global_sources.json](../config/global_sources.json))
 
 - **Enabled:** seven GDELT DOC 2.0 theater queries (max 75 leads per query;
-  attribution required and included in reports) and the USGS FDSN earthquake
-  catalog (global data scoped as a homeland physical-resilience example).
-- **Disabled pending operator source checks:** NASA RSS (feed redirects fail
-  closed) and Common Crawl CDX (bounded index queries only).
+  attribution required and included in reports), the USGS FDSN earthquake
+  catalog (global data scoped as a homeland physical-resilience example),
+  NASA news RSS (owner-enabled 2026-12-02 after a live no-redirect check;
+  redirects still fail closed), and Common Crawl CDX (owner-enabled
+  2026-12-02; current index verified via `collinfo.json`; bounded index
+  queries only).
 
 Source docs: [GDELT](https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/),
 [USGS FDSN](https://earthquake.usgs.gov/fdsnws/event/1/),

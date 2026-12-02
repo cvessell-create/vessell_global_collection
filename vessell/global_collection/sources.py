@@ -43,6 +43,7 @@ class SourceConfig:
     query: str = ""
     attribution: str = ""
     notes: str = ""
+    robots_exempt: bool = False
     params: dict[str, str] = field(default_factory=dict)
 
     def incremental_url(self, timespan: str = "1d") -> str:
@@ -51,6 +52,8 @@ class SourceConfig:
             return self._gdelt_url({"timespan": timespan})
         if self.kind == "usgs_fdsn":
             return self._usgs_url({})
+        if self.params:
+            return f"{self.base_url}?{urlencode(self.params)}"
         return self.base_url
 
     def window_url(self, start_utc: str, end_utc: str) -> str:
@@ -113,6 +116,9 @@ def load_catalog(path: str | Path) -> list[SourceConfig]:
         enabled = item.get("enabled", False)
         if not isinstance(enabled, bool):
             raise CatalogError(f"Source {source_id} 'enabled' must be a boolean.")
+        robots_exempt = item.get("robots_exempt", False)
+        if not isinstance(robots_exempt, bool):
+            raise CatalogError(f"Source {source_id} 'robots_exempt' must be a boolean.")
         raw_params = item.get("params", {})
         if not isinstance(raw_params, dict) or not all(
             isinstance(k, str) and isinstance(v, str) for k, v in raw_params.items()
@@ -128,6 +134,7 @@ def load_catalog(path: str | Path) -> list[SourceConfig]:
                 query=_require_str(item, "query", default=""),
                 attribution=_require_str(item, "attribution", default=""),
                 notes=_require_str(item, "notes", default=""),
+                robots_exempt=robots_exempt,
                 params={str(k): str(v) for k, v in raw_params.items()},
             )
         )

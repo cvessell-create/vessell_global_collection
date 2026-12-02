@@ -1,6 +1,6 @@
 {
   "package_version": "3.12.0",
-  "generated_utc": "2026-12-02T20:04:30.821992+00:00",
+  "generated_utc": "2026-12-02T20:14:48.522652+00:00",
   "runtime_state_claim": "UNVERIFIED/NOT APPLIED",
   "runtime_state_scope": "Historical private assistant-skill installation; distinct from verified local 3.12.0 software.",
   "files": [
@@ -146,7 +146,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "5c85df5efa741826fb50c51aa8e67d8eb15659b73cabf0039cfb6d402b4689ac"
+      "sha256": "09937abdeba46e63bc0a974b4464c61fcb233775d656341ee8360b25d068b03d"
     },
     {
       "path": "SECURITY.md",
@@ -374,7 +374,7 @@
     },
     {
       "path": "config/global_sources.json",
-      "sha256": "1e6aa8a12d117ead7956d892ead59c7d901cf552e5d561aa2d74c6f2788d99e9"
+      "sha256": "2c217e3249242e01519164176b6d52d449a545e0bf4e48e565f8418af111fef1"
     },
     {
       "path": "cybersecurity/README.md",
@@ -1090,7 +1090,7 @@
     },
     {
       "path": "docs/global-collection.md",
-      "sha256": "5296a13630d21a36dfa55059ca0f1eac76550fb9f144b008053b78385b796f97"
+      "sha256": "5357ed472cef22deab145eccf60af7d894d7c6b33f5dac2ea308dafec4ea28a3"
     },
     {
       "path": "docs/grad-school-prospectus.md",
@@ -1886,7 +1886,7 @@
     },
     {
       "path": "tests/test_global_collection.py",
-      "sha256": "d65912f96c307c17376b387b7776b94c9ba2e3fd51301c5676a80848c29e1ccd"
+      "sha256": "4ca185bc3312a3a69010b68ee2251621c41536f9ff3b1b7f76cd5416375ee362"
     },
     {
       "path": "tests/test_harm_gate.py",
@@ -2402,7 +2402,7 @@
     },
     {
       "path": "vessell/global_collection/engine.py",
-      "sha256": "32c09461e061e301142ef099eca01e52c82f7ffcc5254f8759cb4212a4a00b88"
+      "sha256": "6f3a77e04b194c24a232978a73978ea556bc829ed70562aa32f141ebf46c575e"
     },
     {
       "path": "vessell/global_collection/handoff.py",
@@ -2418,7 +2418,7 @@
     },
     {
       "path": "vessell/global_collection/sources.py",
-      "sha256": "bb65a0d12cb2fad8847a59dab473269c4c8d7c7516e060c32d8d83aa4214fab7"
+      "sha256": "032f1709da8fd62d00ea3817cf0ace409259ccb95f960da57176a8fd3b6388bb"
     },
     {
       "path": "vessell/global_collection/store.py",
@@ -2426,7 +2426,7 @@
     },
     {
       "path": "vessell/global_collection/transport.py",
-      "sha256": "fea18fae76e51dfc7c987bb24b602b2af2cc69ba2f3844e72307c32bd7734fc6"
+      "sha256": "831d6a9c8baa99d1c1079f2528b76ed9f8cb52a9ee45887c37908274171faee3"
     },
     {
       "path": "vessell/harm_gate.py",

@@ -20,7 +20,7 @@ _STAMP = "%Y%m%d%H%M%S"
 class Fetcher(Protocol):
     """Anything that fetches one URL and returns body bytes plus a hash."""
 
-    def fetch(self, url: str) -> FetchResult: ...
+    def fetch(self, url: str, *, respect_robots: bool = True) -> FetchResult: ...
 
 
 @dataclass
@@ -56,7 +56,7 @@ def _fetch_and_store(
 ) -> bool:
     summary.requests_attempted += 1
     try:
-        result = transport.fetch(url)
+        result = transport.fetch(url, respect_robots=not source.robots_exempt)
     except TransportError as exc:
         store.journal(source.source_id, url, "transport_error", error=str(exc))
         summary.failures.append(f"{source.source_id}: {exc}")

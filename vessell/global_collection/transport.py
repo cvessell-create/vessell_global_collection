@@ -124,9 +124,10 @@ class SafeTransport:
             url=url, status=status, body=body, sha256=hashlib.sha256(body).hexdigest()
         )
 
-    def fetch(self, url: str) -> FetchResult:
-        """Fetch one validated, robots-permitted URL without following redirects."""
+    def fetch(self, url: str, *, respect_robots: bool = True) -> FetchResult:
+        """Fetch one validated URL without redirects; robots is checked unless the
+        source's operator explicitly documents that robots does not govern API use."""
         host = self.validate_host(url)
-        if not self._robots_allowed(url, host):
+        if respect_robots and not self._robots_allowed(url, host):
             raise TransportError(f"robots.txt disallows fetching {url}")
         return self._request(url, host)

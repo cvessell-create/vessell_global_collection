@@ -1,5 +1,5 @@
 {
-  "comment": "Global-collection source catalog. GDELT and USGS enabled; NASA RSS and Common Crawl CDX disabled pending source-specific terms/robots checks by the operator. GDELT reuse requires attribution (https://gdeltproject.org/about.html); USGS catalog is global even when scoped as a homeland example.",
+  "comment": "Global-collection source catalog. All sources owner-enabled 2026-12-02. GDELT reuse requires attribution (https://gdeltproject.org/about.html); USGS catalog is global even when scoped as a homeland example; NASA feed and Common Crawl index verified live before enablement.",
   "sources": [
     {
       "id": "gdelt_arctic",
@@ -78,20 +78,21 @@
       "id": "nasa_news_rss",
       "kind": "rss",
       "theater": "space",
-      "enabled": false,
+      "enabled": true,
       "base_url": "https://www.nasa.gov/news-release/feed/",
       "attribution": "NASA (https://www.nasa.gov/rss-feeds/)",
-      "notes": "Disabled pending operator check: published feed links may redirect; redirects fail closed and require operator inspection."
+      "notes": "Owner-enabled 2026-12-02 after live check: HTTP 200 application/rss+xml with no redirect. Redirects still fail closed at runtime."
     },
     {
       "id": "commoncrawl_cdx",
       "kind": "cdx",
       "theater": "homeland",
-      "enabled": false,
-      "base_url": "https://index.commoncrawl.org/CC-MAIN-2025-47-index",
-      "params": {"output": "json", "limit": "50"},
+      "enabled": true,
+      "robots_exempt": true,
+      "base_url": "https://index.commoncrawl.org/CC-MAIN-2026-47-index",
+      "params": {"url": "www.cisa.gov/news-events/*", "output": "json", "limit": "50"},
       "attribution": "Common Crawl (https://index.commoncrawl.org/)",
-      "notes": "Disabled pending operator source check. Bounded index queries only; no WARC scraping, bulk host scanning, or private-person enrichment."
+      "notes": "Owner-enabled 2026-12-02; index CC-MAIN-2026-47 verified via collinfo.json. robots_exempt per the operator's own robots.txt comment: 'this file is for crawlers, and doesn't mean that you should not talk to the CDX API'. Bounded index queries only; no WARC scraping, bulk host scanning, or private-person enrichment."
     }
   ]
 }

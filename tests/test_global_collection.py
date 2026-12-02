@@ -58,9 +58,11 @@ class StubTransport:
         self.body = body
         self.fail = fail
         self.urls: list[str] = []
+        self.robots_flags: list[bool] = []
 
-    def fetch(self, url: str) -> FetchResult:
+    def fetch(self, url: str, *, respect_robots: bool = True) -> FetchResult:
         self.urls.append(url)
+        self.robots_flags.append(respect_robots)
         if self.fail:
             raise TransportError("stub transport failure")
         return FetchResult(
@@ -78,8 +80,37 @@ def test_repo_catalog_loads_with_expected_enablement() -> None:
     catalog = load_catalog(REPO_CATALOG)
     enabled = {s.source_id for s in catalog if s.enabled}
     assert len([s for s in catalog if s.kind == "gdelt_doc" and s.enabled]) == 7
-    assert "usgs_homeland_quakes" in enabled
-    assert {"nasa_news_rss", "commoncrawl_cdx"}.isdisjoint(enabled)
+    # All ten sources owner-enabled 2026-12-02 (NASA/CDX verified live first).
+    assert {"usgs_homeland_quakes", "nasa_news_rss", "commoncrawl_cdx"} <= enabled
+
+
+def test_cdx_and_rss_incremental_urls_carry_params() -> None:
+    catalog = load_catalog(REPO_CATALOG)
+    cdx = next(s for s in catalog if s.source_id == "commoncrawl_cdx")
+    url = cdx.incremental_url()
+    assert "url=www.cisa.gov" in url and "output=json" in url and "limit=50" in url
+    rss = next(s for s in catalog if s.source_id == "nasa_news_rss")
+    assert rss.incremental_url() == rss.base_url  # no params configured
+
+
+def test_robots_exempt_is_scoped_to_commoncrawl_cdx() -> None:
+    catalog = load_catalog(REPO_CATALOG)
+    exempt = {s.source_id for s in catalog if s.robots_exempt}
+    assert exempt == {"commoncrawl_cdx"}
+
+
+def test_engine_passes_robots_exemption_to_transport(store: EvidenceStore) -> None:
+    exempt_source = SourceConfig(
+        source_id="cdx",
+        kind="cdx",
+        theater="homeland",
+        enabled=True,
+        base_url="https://index.commoncrawl.org/x-index",
+        robots_exempt=True,
+    )
+    transport = StubTransport(body=b'{"url": "https://e.org/1", "timestamp": "20261201"}')
+    collect([exempt_source, GDELT_SOURCE], store, transport, max_requests=5)
+    assert transport.robots_flags == [False, True]
 
 
 def test_catalog_rejects_http_url(tmp_path: Path) -> None:

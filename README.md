@@ -27,8 +27,8 @@ Superseded setup notes, demonstration skills and reports are in the
 [Review workspace](docs/ambient-workflows.md)
 
 [Global collection engine](docs/global-collection.md) (`vessell-global`):
-bounded seven-theater open-source metadata collection (GDELT/USGS enabled;
-NASA RSS and Common Crawl CDX disabled pending source checks) with hashed
+bounded seven-theater open-source metadata collection (GDELT, USGS, NASA RSS,
+Common Crawl CDX) with hashed
 provenance, named human review, draft sitrep/ledger reports, and a
 corroborated-leads handoff into the research pipeline. Metadata matches never
 prove truth, causation, or intent.
