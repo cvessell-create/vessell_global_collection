@@ -442,6 +442,180 @@ def test_transport_refuses_http_and_private_hosts(monkeypatch: pytest.MonkeyPatc
         transport.validate_host("https://localhost-mapped.example/x")
 
 
+def test_journal_and_reviews_are_trigger_enforced_append_only(store: EvidenceStore) -> None:
+    import sqlite3
+
+    collect([GDELT_SOURCE], store, StubTransport(), max_requests=5)
+    store.add_review(store.theater_records("africa")[0].record_id, "Reviewer", "corroborated", "ok")
+    with pytest.raises(sqlite3.DatabaseError, match="append-only"):
+        store._conn.execute("UPDATE fetch_journal SET status = 'forged'")
+    with pytest.raises(sqlite3.DatabaseError, match="append-only"):
+        store._conn.execute("DELETE FROM fetch_journal")
+    with pytest.raises(sqlite3.DatabaseError, match="append-only"):
+        store._conn.execute("UPDATE reviews SET reviewer = 'someone else'")
+    with pytest.raises(sqlite3.DatabaseError, match="append-only"):
+        store._conn.execute("DELETE FROM reviews")
+
+
+def test_journal_hash_chain_detects_informed_tamper(store: EvidenceStore) -> None:
+    collect([GDELT_SOURCE], store, StubTransport(), max_requests=5)
+    collect([GDELT_SOURCE], store, StubTransport(), max_requests=5)
+    clean = store.audit()
+    assert clean.journal_checked >= 2 and clean.journal_mismatches == []
+    assert clean.journal_root != "genesis"
+    # Informed tamper: drop the trigger and edit a journaled row in place.
+    store._conn.execute("DROP TRIGGER fetch_journal_no_update")
+    store._conn.execute("UPDATE fetch_journal SET url = 'https://forged.example' WHERE id = 1")
+    store._conn.commit()
+    tampered = store.audit()
+    assert 1 in tampered.journal_mismatches
+
+
+def test_records_root_changes_under_rehash_tamper(store: EvidenceStore) -> None:
+    """A tamperer who also recomputes row_sha256 passes per-row audit but moves the root."""
+    from vessell.global_collection.parsers import Record
+    from vessell.global_collection.store import row_hash
+
+    collect([GDELT_SOURCE], store, StubTransport(), max_requests=5)
+    before = store.audit()
+    forged = Record(
+        source_id="gdelt_africa",
+        theater="africa",
+        record_url="https://example.org/a1",
+        title="FORGED",
+        published_utc="2026-12-01T12:00:00+00:00",
+        language="English",
+        origin="example.org",
+    )
+    store._conn.execute(
+        "UPDATE records SET title = ?, row_sha256 = ? WHERE record_url = ?",
+        ("FORGED", row_hash(forged), "https://example.org/a1"),
+    )
+    store._conn.commit()
+    after = store.audit()
+    assert after.mismatches == []  # per-row audit is blind to a consistent rehash
+    assert after.records_root != before.records_root  # the exported root is not
+
+
+def test_state_files_are_owner_only(tmp_path: Path) -> None:
+    db = tmp_path / "state" / "evidence.sqlite"
+    with EvidenceStore(db) as evidence:
+        collect([GDELT_SOURCE], evidence, StubTransport(), max_requests=5)
+        out = tmp_path / "state" / "reports"
+        sitrep = write_sitrep(evidence, out)
+        ledger = write_ledger_csv(evidence, out)
+    assert (db.parent.stat().st_mode & 0o777) == 0o700
+    assert (db.stat().st_mode & 0o777) == 0o600
+    assert (out.stat().st_mode & 0o777) == 0o700
+    assert (sitrep.stat().st_mode & 0o777) == 0o600
+    assert (ledger.stat().st_mode & 0o777) == 0o600
+
+
+def test_catalog_rejects_enabled_reliefweb_without_appname(tmp_path: Path) -> None:
+    bad = tmp_path / "bad.json"
+    bad.write_text(
+        json.dumps(
+            {
+                "sources": [
+                    {
+                        "id": "rw",
+                        "kind": "reliefweb_api",
+                        "theater": "africa",
+                        "enabled": True,
+                        "base_url": "https://api.reliefweb.int/v2/reports",
+                        "params": {"appname": "NOT_SUPPLIED"},
+                    }
+                ]
+            }
+        )
+    )
+    with pytest.raises(CatalogError, match="appname"):
+        load_catalog(bad)
+
+
+def test_review_records_os_identity(store: EvidenceStore) -> None:
+    collect([GDELT_SOURCE], store, StubTransport(), max_requests=5)
+    store.add_review(
+        store.theater_records("africa")[0].record_id, "Christopher Vessell", "corroborated", "ok"
+    )
+    row = store._conn.execute("SELECT os_user, os_host FROM reviews").fetchone()
+    assert row is not None and str(row[1])  # hostname always present
+
+
+def test_backup_produces_consistent_copy(store: EvidenceStore, tmp_path: Path) -> None:
+    import sqlite3
+
+    collect([GDELT_SOURCE], store, StubTransport(), max_requests=5)
+    dest = store.backup(tmp_path / "backups" / "copy.sqlite")
+    assert (dest.stat().st_mode & 0o777) == 0o600
+    copy = sqlite3.connect(dest)
+    assert copy.execute("SELECT COUNT(*) FROM records").fetchone()[0] == 2
+    copy.close()
+
+
+def test_collection_lock_prevents_overlap(tmp_path: Path) -> None:
+    from vessell.global_collection.cli import _acquire_lock
+
+    first = _acquire_lock(tmp_path)
+    with pytest.raises(RuntimeError, match="refusing to overlap"):
+        _acquire_lock(tmp_path)
+    first.close()
+    second = _acquire_lock(tmp_path)  # released lock can be re-acquired
+    second.close()
+
+
+def test_fetch_retries_once_on_server_error(monkeypatch: pytest.MonkeyPatch) -> None:
+    from vessell.global_collection.transport import ServerError
+
+    transport = SafeTransport()
+    monkeypatch.setattr(transport, "validate_host", lambda url: "api.example")
+    monkeypatch.setattr(transport, "_robots_allowed", lambda url, host: True)
+    monkeypatch.setattr("time.sleep", lambda s: None)
+    attempts: list[str] = []
+
+    def flaky(url: str, host: str) -> FetchResult:
+        attempts.append(url)
+        if len(attempts) == 1:
+            raise ServerError(url, 504)
+        return FetchResult(url=url, status=200, body=b"{}", sha256="x")
+
+    monkeypatch.setattr(transport, "_request", flaky)
+    assert transport.fetch("https://api.example/x").status == 200
+    assert len(attempts) == 2
+    # A second consecutive 5xx is not retried again.
+    attempts.clear()
+
+    def always_down(url: str, host: str) -> FetchResult:
+        attempts.append(url)
+        raise ServerError(url, 504)
+
+    monkeypatch.setattr(transport, "_request", always_down)
+    with pytest.raises(ServerError):
+        transport.fetch("https://api.example/x")
+    assert len(attempts) == 2
+
+
+def test_validate_host_pins_first_public_address(monkeypatch: pytest.MonkeyPatch) -> None:
+    transport = SafeTransport()
+    monkeypatch.setattr(
+        "socket.getaddrinfo",
+        lambda *a, **k: [(2, 1, 6, "", ("93.184.216.34", 443))],
+    )
+    assert transport.validate_host("https://pinned.example/x") == "pinned.example"
+    assert transport._pinned["pinned.example"] == "93.184.216.34"
+
+
+def test_pinned_handler_refuses_unvalidated_host() -> None:
+    import ssl
+    import urllib.request
+
+    from vessell.global_collection.transport import _PinnedHTTPSHandler
+
+    handler = _PinnedHTTPSHandler({}, ssl.create_default_context())
+    with pytest.raises(TransportError, match="pinned"):
+        handler.https_open(urllib.request.Request("https://never-validated.example/x"))
+
+
 def test_store_record_hash_is_canonical() -> None:
     record = Record(
         source_id="s",

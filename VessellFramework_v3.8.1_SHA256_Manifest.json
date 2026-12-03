@@ -1,6 +1,6 @@
 {
   "package_version": "3.12.0",
-  "generated_utc": "2026-12-03T00:19:45.309909+00:00",
+  "generated_utc": "2026-12-03T00:35:18.316594+00:00",
   "runtime_state_claim": "UNVERIFIED/NOT APPLIED",
   "runtime_state_scope": "Historical private assistant-skill installation; distinct from verified local 3.12.0 software.",
   "files": [
@@ -1090,7 +1090,7 @@
     },
     {
       "path": "docs/global-collection.md",
-      "sha256": "dafdab3b9b86b0f6929cf57c4deee8d31a2dc595ad58651caa72716f6dec7f47"
+      "sha256": "418bcfd9a238985b22b942ed84caff8b49745bc7702a57861d98312be75e6dc4"
     },
     {
       "path": "docs/grad-school-prospectus.md",
@@ -1886,7 +1886,7 @@
     },
     {
       "path": "tests/test_global_collection.py",
-      "sha256": "8c5f58a6c64c889c461c9e0da96e6a5f078cc38d064b6269686721466d429616"
+      "sha256": "cfa21688581b71e82c69480f2798d19c0ef9b06027bfed4b1362667050ef2896"
     },
     {
       "path": "tests/test_harm_gate.py",
@@ -2398,7 +2398,7 @@
     },
     {
       "path": "vessell/global_collection/cli.py",
-      "sha256": "5a914c8bbb9664f66ade9c9ce73e8b8d75ed1750908d14bd6cd6531fadccc86a"
+      "sha256": "bb92b0da32ed64f4449d43f6f94f4d6fc8d036466a3efd75b30c3f2774aba99d"
     },
     {
       "path": "vessell/global_collection/engine.py",
@@ -2414,19 +2414,19 @@
     },
     {
       "path": "vessell/global_collection/reports.py",
-      "sha256": "98b035080ec41869d2c4c87ec3ea19652c47b8c5c87861a040ecd94e0c484651"
+      "sha256": "1e8e3c42da691d0f5fa208c38702c3030fc6537af383954af3de7f485f673576"
     },
     {
       "path": "vessell/global_collection/sources.py",
-      "sha256": "c4000597a5ca75719d4b30162f5749fcb3e39786052b50546f3fcaf4877c2810"
+      "sha256": "26e572c25a120ead1eb3b9006b9adedcf7ab4d5a190ab7de87fc3f474c4c451c"
     },
     {
       "path": "vessell/global_collection/store.py",
-      "sha256": "24172e53e6c697febe4fd8cdd4c8d1d57370443eb2caba9f59d6518a448dc100"
+      "sha256": "f9ec7a317d8ecce6c4627d35e93b8d3869b2ad025e726b6f99182fa1c890cd13"
     },
     {
       "path": "vessell/global_collection/transport.py",
-      "sha256": "d0b2606b9bd6867f53278e57bfc226d5787b6d205379b4765577d23467385e05"
+      "sha256": "d633fdd8e395787fa8fb48a5c06b7a15bd1cf50027d237dd572b866b3c116b1c"
     },
     {
       "path": "vessell/harm_gate.py",

@@ -51,9 +51,22 @@ Source docs: [GDELT](https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/),
 
 - Transport: HTTPS only, public-DNS validation, redirects blocked, robots.txt
   fails closed, 6-second per-host pacing, 2 MB response cap, request caps.
-- Store: idempotent upserts, append-only fetch journal, byte-level response and
-  canonical row SHA-256 hashes; `audit` detects tampering. A changed source row
-  invalidates prior human review bound to the old SHA.
+- Store: idempotent upserts, append-only fetch journal **enforced by SQLite
+  triggers** and **hash-chained** (each entry binds its predecessor), byte-level
+  response and canonical row SHA-256 hashes; `audit` verifies rows, the journal
+  chain, and prints `records_root`/`journal_root`; `backup` writes a
+  `VACUUM INTO` copy and appends roots to `ROOTS.log` so an informed tamperer
+  who rehashes rows is still detectable against exported roots. A changed
+  source row invalidates prior human review bound to the old SHA.
+- At rest: state dir `0700`, database/reports/backups `0600` (owner-only);
+  pair with OS disk encryption for the outer layer.
+- Transport extras: validated DNS answers are **pinned** for the actual TLS
+  connection (closes the rebinding window), one bounded retry on transient
+  5xx (never for 429 or robots), and HTTP 429 persists a per-host cooldown.
+- Runs: collect/backfill/run-service take an exclusive lockfile; overlapping
+  runs exit with an explicit error.
+- Reviews record the OS user and hostname alongside the named reviewer; true
+  cryptographic reviewer signatures remain an owner decision (open).
 - Reviews require a named human reviewer and one of `corroborated`,
   `insufficient`, `rejected`.
 - `handoff` exports at most ten corroborated, SHA-valid leads in the existing

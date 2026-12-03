@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import csv
 import json
+import os
 from datetime import UTC, datetime
 from pathlib import Path
 
@@ -55,6 +56,18 @@ def _label(theater: str) -> str:
     return theater.replace("_", " ").title()
 
 
+def _prepare_dir(out_dir: Path) -> None:
+    out_dir.mkdir(parents=True, exist_ok=True)
+    os.chmod(out_dir, 0o700)
+
+
+def _write_private(path: Path, text: str) -> Path:
+    """Write report text readable by the operator only (data at rest)."""
+    path.write_text(text, encoding="utf-8")
+    os.chmod(path, 0o600)
+    return path
+
+
 def write_sitrep(
     store: EvidenceStore,
     out_dir: Path,
@@ -63,7 +76,7 @@ def write_sitrep(
     catalog: list[SourceConfig] | None = None,
 ) -> Path:
     """Write GLOBAL_SITREP_DRAFT.md plus per-theater briefs. Returns the sitrep path."""
-    out_dir.mkdir(parents=True, exist_ok=True)
+    _prepare_dir(out_dir)
     counts = store.theater_counts()
     audit = store.audit()
     total = sum(counts.values())
@@ -145,9 +158,7 @@ def write_sitrep(
         ),
         "",
     ]
-    path = out_dir / "GLOBAL_SITREP_DRAFT.md"
-    path.write_text("\n".join(lines), encoding="utf-8")
-    return path
+    return _write_private(out_dir / "GLOBAL_SITREP_DRAFT.md", "\n".join(lines))
 
 
 def _write_theater_brief(store: EvidenceStore, out_dir: Path, theater: str, count: int) -> None:
@@ -167,11 +178,11 @@ def _write_theater_brief(store: EvidenceStore, out_dir: Path, theater: str, coun
             f" {record.title or '(untitled)'} | {record.record_url}"
             f" | review: {record.review_decision or 'none'} ({valid})"
         )
-    (out_dir / f"THEATER_{theater.upper()}.md").write_text("\n".join(lines), encoding="utf-8")
+    _write_private(out_dir / f"THEATER_{theater.upper()}.md", "\n".join(lines))
 
 
 def write_ledger_csv(store: EvidenceStore, out_dir: Path) -> Path:
-    out_dir.mkdir(parents=True, exist_ok=True)
+    _prepare_dir(out_dir)
     path = out_dir / "EVIDENCE_LEDGER.csv"
     with path.open("w", newline="", encoding="utf-8") as handle:
         writer = csv.writer(handle)
@@ -206,11 +217,12 @@ def write_ledger_csv(store: EvidenceStore, out_dir: Path) -> Path:
                     str(record.review_valid).lower(),
                 ]
             )
+    os.chmod(path, 0o600)
     return path
 
 
 def write_run_summary(store: EvidenceStore, out_dir: Path, summary: RunSummary | None) -> Path:
-    out_dir.mkdir(parents=True, exist_ok=True)
+    _prepare_dir(out_dir)
     audit = store.audit()
     payload: dict[str, object] = {
         "generated_utc": datetime.now(tz=UTC).isoformat(timespec="seconds"),
@@ -218,8 +230,11 @@ def write_run_summary(store: EvidenceStore, out_dir: Path, summary: RunSummary |
         "records_total": sum(store.theater_counts().values()),
         "audit_checked": audit.checked,
         "audit_mismatches": audit.mismatches,
+        "journal_chain_mismatches": audit.journal_mismatches,
+        "records_root": audit.records_root,
+        "journal_root": audit.journal_root,
         "run": summary.as_dict() if summary is not None else None,
     }
-    path = out_dir / "RUN_SUMMARY.json"
-    path.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
-    return path
+    return _write_private(
+        out_dir / "RUN_SUMMARY.json", json.dumps(payload, indent=2, ensure_ascii=False)
+    )

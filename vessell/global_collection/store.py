@@ -2,10 +2,13 @@
 
 from __future__ import annotations
 
+import getpass
 import hashlib
 import json
+import os
+import socket
 import sqlite3
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import UTC, datetime
 from pathlib import Path
 from types import TracebackType
@@ -40,7 +43,8 @@ CREATE TABLE IF NOT EXISTS fetch_journal (
     http_status INTEGER,
     response_sha256 TEXT,
     body_bytes INTEGER,
-    error TEXT
+    error TEXT,
+    chain_sha256 TEXT
 );
 CREATE TABLE IF NOT EXISTS reviews (
     id INTEGER PRIMARY KEY,
@@ -49,12 +53,22 @@ CREATE TABLE IF NOT EXISTS reviews (
     decision TEXT NOT NULL,
     reason TEXT NOT NULL,
     reviewed_utc TEXT NOT NULL,
-    record_sha256 TEXT NOT NULL
+    record_sha256 TEXT NOT NULL,
+    os_user TEXT,
+    os_host TEXT
 );
 CREATE TABLE IF NOT EXISTS cursors (
     name TEXT PRIMARY KEY,
     value TEXT NOT NULL
 );
+CREATE TRIGGER IF NOT EXISTS fetch_journal_no_update BEFORE UPDATE ON fetch_journal
+BEGIN SELECT RAISE(ABORT, 'fetch_journal is append-only'); END;
+CREATE TRIGGER IF NOT EXISTS fetch_journal_no_delete BEFORE DELETE ON fetch_journal
+BEGIN SELECT RAISE(ABORT, 'fetch_journal is append-only'); END;
+CREATE TRIGGER IF NOT EXISTS reviews_no_update BEFORE UPDATE ON reviews
+BEGIN SELECT RAISE(ABORT, 'reviews are append-only'); END;
+CREATE TRIGGER IF NOT EXISTS reviews_no_delete BEFORE DELETE ON reviews
+BEGIN SELECT RAISE(ABORT, 'reviews are append-only'); END;
 """
 
 
@@ -97,10 +111,44 @@ class StoredRecord:
     review_valid: bool
 
 
+def _journal_chain_hash(
+    prev: str,
+    source_id: str,
+    url: str,
+    fetched_utc: str,
+    status: str,
+    http_status: int | None,
+    response_sha256: str | None,
+    body_bytes: int | None,
+    error: str | None,
+) -> str:
+    """Hash chaining each journal entry to its predecessor (tamper evidence)."""
+    payload = json.dumps(
+        [
+            prev,
+            source_id,
+            url,
+            fetched_utc,
+            status,
+            http_status,
+            response_sha256,
+            body_bytes,
+            error,
+        ],
+        ensure_ascii=False,
+    )
+    return hashlib.sha256(payload.encode("utf-8")).hexdigest()
+
+
 @dataclass(frozen=True)
 class AuditResult:
     checked: int
     mismatches: list[int]
+    journal_checked: int = 0
+    journal_mismatches: list[int] = field(default_factory=list)
+    journal_legacy: int = 0
+    records_root: str = ""
+    journal_root: str = "genesis"
 
 
 class EvidenceStore:
@@ -109,9 +157,24 @@ class EvidenceStore:
     def __init__(self, path: str | Path) -> None:
         db_path = Path(path)
         db_path.parent.mkdir(parents=True, exist_ok=True)
+        os.chmod(db_path.parent, 0o700)
         self._conn = sqlite3.connect(str(db_path))
         self._conn.executescript(_SCHEMA)
+        self._migrate()
         self._conn.commit()
+        os.chmod(db_path, 0o600)
+
+    def _migrate(self) -> None:
+        """Add columns introduced after initial release to pre-existing databases."""
+        for statement in (
+            "ALTER TABLE fetch_journal ADD COLUMN chain_sha256 TEXT",
+            "ALTER TABLE reviews ADD COLUMN os_user TEXT",
+            "ALTER TABLE reviews ADD COLUMN os_host TEXT",
+        ):
+            try:
+                self._conn.execute(statement)
+            except sqlite3.OperationalError:
+                pass  # Column already present.
 
     def close(self) -> None:
         self._conn.close()
@@ -139,11 +202,30 @@ class EvidenceStore:
         body_bytes: int | None = None,
         error: str | None = None,
     ) -> None:
-        """Append one fetch attempt; the journal is never updated or deleted."""
+        """Append one fetch attempt; the journal is trigger-enforced append-only."""
+        fetched = utc_now()
+        prev_row = self._conn.execute(
+            "SELECT chain_sha256 FROM fetch_journal ORDER BY id DESC LIMIT 1"
+        ).fetchone()
+        prev = str(prev_row[0]) if prev_row is not None and prev_row[0] is not None else "genesis"
+        chain = _journal_chain_hash(
+            prev, source_id, url, fetched, status, http_status, response_sha256, body_bytes, error
+        )
         self._conn.execute(
             "INSERT INTO fetch_journal (source_id, url, fetched_utc, status, http_status,"
-            " response_sha256, body_bytes, error) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
-            (source_id, url, utc_now(), status, http_status, response_sha256, body_bytes, error),
+            " response_sha256, body_bytes, error, chain_sha256)"
+            " VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
+            (
+                source_id,
+                url,
+                fetched,
+                status,
+                http_status,
+                response_sha256,
+                body_bytes,
+                error,
+                chain,
+            ),
         )
         self._conn.commit()
 
@@ -277,10 +359,23 @@ class EvidenceStore:
         ).fetchone()
         if row is None:
             raise ValueError(f"No record with id {record_id}.")
+        try:
+            os_user = getpass.getuser()
+        except OSError:
+            os_user = ""
         self._conn.execute(
             "INSERT INTO reviews (record_id, reviewer, decision, reason, reviewed_utc,"
-            " record_sha256) VALUES (?, ?, ?, ?, ?, ?)",
-            (record_id, reviewer, decision, reason, utc_now(), str(row[0])),
+            " record_sha256, os_user, os_host) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+            (
+                record_id,
+                reviewer,
+                decision,
+                reason,
+                utc_now(),
+                str(row[0]),
+                os_user,
+                socket.gethostname(),
+            ),
         )
         self._conn.commit()
 
@@ -299,8 +394,14 @@ class EvidenceStore:
 
     # -- audit -----------------------------------------------------------
     def audit(self) -> AuditResult:
-        """Recompute every stored row hash; report mismatched record ids."""
+        """Verify record hashes, the journal hash chain, and compute ledger roots.
+
+        Per-row hashes catch accidental corruption; an informed tamperer who
+        recomputes a row hash is caught by comparing the records root against a
+        previously exported root (see the ``backup`` command's ROOTS.log).
+        """
         mismatches: list[int] = []
+        row_hashes: list[str] = []
         rows = self._conn.execute(
             "SELECT id, source_id, theater, record_url, title, published_utc, language, origin,"
             " row_sha256 FROM records"
@@ -315,9 +416,61 @@ class EvidenceStore:
                 language=str(row[6]),
                 origin=str(row[7]),
             )
+            row_hashes.append(str(row[8]))
             if row_hash(record) != str(row[8]):
                 mismatches.append(int(row[0]))
-        return AuditResult(checked=len(rows), mismatches=mismatches)
+        records_root = hashlib.sha256("\n".join(sorted(row_hashes)).encode()).hexdigest()
+
+        journal_mismatches: list[int] = []
+        journal_checked = 0
+        journal_legacy = 0
+        prev = "genesis"
+        journal_root = "genesis"
+        journal_rows = self._conn.execute(
+            "SELECT id, source_id, url, fetched_utc, status, http_status, response_sha256,"
+            " body_bytes, error, chain_sha256 FROM fetch_journal ORDER BY id"
+        ).fetchall()
+        for jrow in journal_rows:
+            chain = jrow[9]
+            if chain is None:
+                # Pre-chain legacy entry; the chain restarts after it (matches writer).
+                journal_legacy += 1
+                prev = "genesis"
+                continue
+            expected = _journal_chain_hash(
+                prev,
+                str(jrow[1]),
+                str(jrow[2]),
+                str(jrow[3]),
+                str(jrow[4]),
+                int(jrow[5]) if jrow[5] is not None else None,
+                str(jrow[6]) if jrow[6] is not None else None,
+                int(jrow[7]) if jrow[7] is not None else None,
+                str(jrow[8]) if jrow[8] is not None else None,
+            )
+            journal_checked += 1
+            if expected != str(chain):
+                journal_mismatches.append(int(jrow[0]))
+            prev = str(chain)
+            journal_root = str(chain)
+        return AuditResult(
+            checked=len(rows),
+            mismatches=mismatches,
+            journal_checked=journal_checked,
+            journal_mismatches=journal_mismatches,
+            journal_legacy=journal_legacy,
+            records_root=records_root,
+            journal_root=journal_root,
+        )
+
+    def backup(self, dest: str | Path) -> Path:
+        """Write a consistent copy of the database via ``VACUUM INTO``."""
+        dest_path = Path(dest)
+        dest_path.parent.mkdir(parents=True, exist_ok=True)
+        os.chmod(dest_path.parent, 0o700)
+        self._conn.execute("VACUUM INTO ?", (str(dest_path),))
+        os.chmod(dest_path, 0o600)
+        return dest_path
 
     def journal_failures(self, limit: int = 20) -> list[tuple[str, str, str]]:
         rows = self._conn.execute(

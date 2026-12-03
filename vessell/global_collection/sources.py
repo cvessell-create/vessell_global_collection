@@ -169,6 +169,13 @@ def load_catalog(path: str | Path) -> list[SourceConfig]:
             isinstance(k, str) and isinstance(v, str) for k, v in raw_params.items()
         ):
             raise CatalogError(f"Source {source_id} 'params' must map strings to strings.")
+        if kind == "reliefweb_api" and enabled:
+            appname = str(raw_params.get("appname", ""))
+            if not appname.strip() or appname == "NOT_SUPPLIED":
+                raise CatalogError(
+                    f"Source {source_id} cannot be enabled without an approved ReliefWeb"
+                    " appname (placeholder NOT_SUPPLIED must never be transmitted)."
+                )
         sources.append(
             SourceConfig(
                 source_id=source_id,
