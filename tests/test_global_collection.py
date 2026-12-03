@@ -256,6 +256,22 @@ def test_rate_limit_blocks_host_for_rest_of_run(store: EvidenceStore) -> None:
     assert "skipped_rate_limited" in statuses or any("rate-limited this run" in s for s in statuses)
 
 
+def test_rate_limit_cooldown_persists_across_runs(store: EvidenceStore) -> None:
+    """The 429 penalty is stored; a later run backs off without re-requesting."""
+    limited = StubTransport(limit_429=True)
+    collect([GDELT_SOURCE], store, limited, max_requests=5)
+    assert len(limited.urls) == 1
+    assert store.get_cursor("cooldown:api.gdeltproject.org") is not None
+    fresh = StubTransport()
+    second = collect([GDELT_SOURCE], store, fresh, max_requests=5)
+    assert fresh.urls == []  # no request while the persisted cooldown is active
+    assert any("cooldown" in f for f in second.failures)
+    # Expired cooldown allows collection again.
+    store.set_cursor("cooldown:api.gdeltproject.org", datetime(2020, 1, 1, tzinfo=UTC).isoformat())
+    third = collect([GDELT_SOURCE], store, fresh, max_requests=5)
+    assert len(fresh.urls) == 1 and third.new_records == 2
+
+
 def test_backfill_stops_host_after_rate_limit(store: EvidenceStore) -> None:
     now = datetime(2026, 12, 1, tzinfo=UTC)
     transport = StubTransport(limit_429=True)

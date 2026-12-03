@@ -15,6 +15,7 @@ from vessell.global_collection.transport import FetchResult, RateLimitError, Tra
 
 BACKFILL_DAYS = 90
 WINDOW_DAYS = 7
+DEFAULT_COOLDOWN_SECONDS = 3600
 _STAMP = "%Y%m%d%H%M%S"
 
 
@@ -62,6 +63,13 @@ def _fetch_and_store(
     except RateLimitError as exc:
         store.journal(source.source_id, url, "rate_limited", error=str(exc))
         summary.failures.append(f"{source.source_id}: {exc}")
+        # Persist the penalty so later runs also back off instead of extending it.
+        try:
+            seconds = int(exc.retry_after) if exc.retry_after else DEFAULT_COOLDOWN_SECONDS
+        except ValueError:
+            seconds = DEFAULT_COOLDOWN_SECONDS
+        until = _now() + timedelta(seconds=seconds)
+        store.set_cursor(f"cooldown:{exc.host}", until.isoformat())
         return "rate_limited"
     except TransportError as exc:
         store.journal(source.source_id, url, "transport_error", error=str(exc))
@@ -100,6 +108,15 @@ def _host(url: str) -> str:
     return urlsplit(url).hostname or ""
 
 
+def _cooldown_until(store: EvidenceStore, host: str) -> datetime | None:
+    """Return the persisted rate-limit cooldown expiry for a host, if active."""
+    raw = store.get_cursor(f"cooldown:{host}")
+    if raw is None:
+        return None
+    until = datetime.fromisoformat(raw)
+    return until if _now() < until else None
+
+
 def collect(
     catalog: list[SourceConfig],
     store: EvidenceStore,
@@ -110,7 +127,6 @@ def collect(
 ) -> RunSummary:
     """One incremental run across enabled sources, capped at max_requests."""
     summary = RunSummary(started_utc=_now().isoformat(), mode="collect")
-    limited_hosts: set[str] = set()
     for source in catalog:
         if not source.enabled:
             continue
@@ -119,16 +135,16 @@ def collect(
             break
         url = source.incremental_url(timespan)
         host = _host(url)
-        if host in limited_hosts:
-            # One 429 blocks the host for the rest of the run; retries extend penalties.
+        until = _cooldown_until(store, host)
+        if until is not None:
+            # One 429 cools the host down across runs; retries extend penalties.
             store.journal(source.source_id, url, "skipped_rate_limited")
-            summary.failures.append(f"{source.source_id}: skipped; {host} rate-limited this run")
+            summary.failures.append(
+                f"{source.source_id}: skipped; {host} in cooldown until {until.isoformat()}"
+            )
             continue
-        outcome = _fetch_and_store(source, url, store, transport, summary)
-        if outcome == "ok":
+        if _fetch_and_store(source, url, store, transport, summary) == "ok":
             store.set_cursor(f"incremental:{source.source_id}", _now().strftime(_STAMP))
-        elif outcome == "rate_limited":
-            limited_hosts.add(host)
     return summary
 
 
@@ -147,7 +163,6 @@ def backfill(
     summary = RunSummary(started_utc=_now().isoformat(), mode="backfill")
     end = now or _now()
     start_default = end - timedelta(days=BACKFILL_DAYS)
-    limited_hosts: set[str] = set()
     for source in catalog:
         if not source.enabled:
             continue
@@ -163,16 +178,14 @@ def backfill(
             window_end = min(window_start + timedelta(days=WINDOW_DAYS), end)
             url = source.window_url(window_start.strftime(_STAMP), window_end.strftime(_STAMP))
             host = _host(url)
-            if host in limited_hosts:
+            until = _cooldown_until(store, host)
+            if until is not None:
                 store.journal(source.source_id, url, "skipped_rate_limited")
                 summary.failures.append(
-                    f"{source.source_id}: skipped; {host} rate-limited this run"
+                    f"{source.source_id}: skipped; {host} in cooldown until {until.isoformat()}"
                 )
                 break  # Cursor stays; a later run resumes this window.
-            outcome = _fetch_and_store(source, url, store, transport, summary)
-            if outcome != "ok":
-                if outcome == "rate_limited":
-                    limited_hosts.add(host)
+            if _fetch_and_store(source, url, store, transport, summary) != "ok":
                 break  # Leave the cursor so a rerun retries this window.
             store.set_cursor(cursor_name, window_end.strftime(_STAMP))
             window_start = window_end
