@@ -32,6 +32,15 @@ State defaults to `~/.vessell/global_collection/` (`evidence.sqlite`, `reports/`
   redirects still fail closed), and Common Crawl CDX (owner-enabled
   2026-12-02; current index verified via `collinfo.json`; bounded index
   queries only).
+- **Disabled pending owner action:** ReliefWeb official API adapter
+  (`reliefweb_api` kind, `api.reliefweb.int/v2/reports`, verified against
+  [apidoc.reliefweb.int](https://apidoc.reliefweb.int/) 2026-12-02): every
+  request needs a pre-approved `appname` requested from ReliefWeb by the owner
+  (`NOT_SUPPLIED` until then). ReliefWeb Terms & Conditions limit content
+  reuse; the adapter collects metadata only. The reliefweb.int RSS website
+  path is not used: its CDN rejects the declared collector User-Agent, and
+  spoofing a browser UA would break the transport's honest-identification
+  design — such sources stay disabled (fail closed).
 
 Source docs: [GDELT](https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/),
 [USGS FDSN](https://earthquake.usgs.gov/fdsnws/event/1/),

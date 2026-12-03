@@ -17,7 +17,7 @@ THEATERS: tuple[str, ...] = (
     "space",
 )
 
-KINDS: tuple[str, ...] = ("gdelt_doc", "usgs_fdsn", "rss", "cdx")
+KINDS: tuple[str, ...] = ("gdelt_doc", "usgs_fdsn", "rss", "cdx", "reliefweb_api")
 
 GDELT_MAX_RECORDS = 75
 
@@ -52,6 +52,8 @@ class SourceConfig:
             return self._gdelt_url({"timespan": timespan})
         if self.kind == "usgs_fdsn":
             return self._usgs_url({})
+        if self.kind == "reliefweb_api":
+            return self._reliefweb_url(self._reliefweb_country_filter())
         if self.params:
             return f"{self.base_url}?{urlencode(self.params)}"
         return self.base_url
@@ -62,7 +64,50 @@ class SourceConfig:
             return self._gdelt_url({"startdatetime": start_utc, "enddatetime": end_utc})
         if self.kind == "usgs_fdsn":
             return self._usgs_url({"starttime": _compact(start_utc), "endtime": _compact(end_utc)})
+        if self.kind == "reliefweb_api":
+            frm = f"{_compact(start_utc)}+00:00"
+            to = f"{_compact(end_utc)}+00:00"
+            iso3 = self.params.get("primary_country_iso3", "")
+            if iso3:
+                extra = [
+                    ("filter[operator]", "AND"),
+                    ("filter[conditions][0][field]", "primary_country.iso3"),
+                    ("filter[conditions][0][value]", iso3),
+                    ("filter[conditions][1][field]", "date.created"),
+                    ("filter[conditions][1][value][from]", frm),
+                    ("filter[conditions][1][value][to]", to),
+                ]
+            else:
+                extra = [
+                    ("filter[field]", "date.created"),
+                    ("filter[value][from]", frm),
+                    ("filter[value][to]", to),
+                ]
+            return self._reliefweb_url(extra)
         return self.base_url
+
+    def _reliefweb_country_filter(self) -> list[tuple[str, str]]:
+        extra: list[tuple[str, str]] = [("sort[]", "date.created:desc")]
+        iso3 = self.params.get("primary_country_iso3", "")
+        if iso3:
+            extra += [("filter[field]", "primary_country.iso3"), ("filter[value]", iso3)]
+        return extra
+
+    def _reliefweb_url(self, extra: list[tuple[str, str]]) -> str:
+        """Official ReliefWeb API (v2, GET bracket syntax per apidoc.reliefweb.int).
+
+        Every request requires a pre-approved ``appname`` issued by ReliefWeb;
+        the catalog keeps the source disabled until the owner supplies one.
+        """
+        pairs: list[tuple[str, str]] = [
+            ("appname", self.params.get("appname", "NOT_SUPPLIED")),
+            ("profile", "list"),
+            ("limit", self.params.get("limit", "75")),
+        ]
+        if self.query:
+            pairs.append(("query[value]", self.query))
+        pairs += extra
+        return f"{self.base_url}?{urlencode(pairs)}"
 
     def _gdelt_url(self, extra: dict[str, str]) -> str:
         params = {

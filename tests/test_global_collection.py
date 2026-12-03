@@ -109,6 +109,66 @@ def test_robots_exempt_is_scoped_to_commoncrawl_cdx() -> None:
     assert exempt == {"commoncrawl_cdx"}
 
 
+RELIEFWEB_SOURCE = SourceConfig(
+    source_id="reliefweb_sudan_api",
+    kind="reliefweb_api",
+    theater="africa",
+    enabled=False,
+    base_url="https://api.reliefweb.int/v2/reports",
+    params={"appname": "test-app", "primary_country_iso3": "SDN", "limit": "75"},
+)
+
+
+def test_reliefweb_api_urls_carry_appname_and_filters() -> None:
+    inc = RELIEFWEB_SOURCE.incremental_url()
+    assert inc.startswith("https://api.reliefweb.int/v2/reports?appname=test-app")
+    assert "profile=list" in inc and "limit=75" in inc
+    assert "filter%5Bfield%5D=primary_country.iso3" in inc and "filter%5Bvalue%5D=SDN" in inc
+    win = RELIEFWEB_SOURCE.window_url("20260902000000", "20260909000000")
+    assert "filter%5Boperator%5D=AND" in win
+    assert "filter%5Bconditions%5D%5B0%5D%5Bvalue%5D=SDN" in win
+    assert "filter%5Bconditions%5D%5B1%5D%5Bfield%5D=date.created" in win
+    assert "2026-09-02T00%3A00%3A00%2B00%3A00" in win  # ISO date, '+' encoded per API docs
+
+
+def test_reliefweb_catalog_entry_disabled_pending_appname() -> None:
+    catalog = load_catalog(REPO_CATALOG)
+    rw = next(s for s in catalog if s.source_id == "reliefweb_sudan_api")
+    assert rw.enabled is False
+    assert rw.params.get("appname") == "NOT_SUPPLIED"
+    assert "NOT_SUPPLIED" in rw.incremental_url()
+
+
+def test_parse_reliefweb_records() -> None:
+    from vessell.global_collection.parsers import parse_reliefweb
+
+    body = json.dumps(
+        {
+            "totalCount": 2,
+            "count": 2,
+            "data": [
+                {
+                    "id": "101",
+                    "fields": {
+                        "title": "Sudan: Fuel logistics update",
+                        "url": "https://reliefweb.int/report/sudan/fuel-logistics-update",
+                        "date": {"created": "2026-11-25T10:00:00+00:00"},
+                        "language": [{"code": "en", "name": "English"}],
+                        "origin": "https://logcluster.org/en/documents/example",
+                    },
+                },
+                {"id": "102", "fields": {"title": "no url, skipped"}},
+            ],
+        }
+    ).encode()
+    records = parse_reliefweb(body, RELIEFWEB_SOURCE)
+    assert len(records) == 1
+    assert records[0].record_url == "https://reliefweb.int/report/sudan/fuel-logistics-update"
+    assert records[0].published_utc == "2026-11-25T10:00:00+00:00"
+    assert records[0].language == "en"
+    assert records[0].origin == "https://logcluster.org/en/documents/example"
+
+
 def test_engine_passes_robots_exemption_to_transport(store: EvidenceStore) -> None:
     exempt_source = SourceConfig(
         source_id="cdx",

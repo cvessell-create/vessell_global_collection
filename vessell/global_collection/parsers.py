@@ -200,6 +200,42 @@ def parse_cdx(body: bytes, source: SourceConfig) -> list[Record]:
     return records
 
 
+def parse_reliefweb(body: bytes, source: SourceConfig) -> list[Record]:
+    """Parse an official ReliefWeb API v2 reports response (data[].fields)."""
+    try:
+        data = json.loads(body.decode("utf-8", errors="replace"))
+    except json.JSONDecodeError as exc:
+        raise ParseError(f"ReliefWeb response is not JSON for {source.source_id}") from exc
+    items = data.get("data", []) if isinstance(data, dict) else []
+    records: list[Record] = []
+    for item in items:
+        fields = item.get("fields") if isinstance(item, dict) else None
+        if not isinstance(fields, dict):
+            continue
+        url = fields.get("url")
+        if not isinstance(url, str) or not url:
+            continue
+        date = fields.get("date")
+        published = str(date.get("created", "")) if isinstance(date, dict) else ""
+        language = ""
+        langs = fields.get("language")
+        if isinstance(langs, list) and langs and isinstance(langs[0], dict):
+            language = str(langs[0].get("code", ""))
+        origin = fields.get("origin")
+        records.append(
+            Record(
+                source_id=source.source_id,
+                theater=source.theater,
+                record_url=url,
+                title=_norm(str(fields.get("title", ""))),
+                published_utc=published,
+                language=language,
+                origin=origin if isinstance(origin, str) and origin else "reliefweb.int",
+            )
+        )
+    return records
+
+
 def parse_response(body: bytes, source: SourceConfig) -> list[Record]:
     """Dispatch to the parser for the source kind."""
     if source.kind == "gdelt_doc":
@@ -210,4 +246,6 @@ def parse_response(body: bytes, source: SourceConfig) -> list[Record]:
         return parse_feed(body, source)
     if source.kind == "cdx":
         return parse_cdx(body, source)
+    if source.kind == "reliefweb_api":
+        return parse_reliefweb(body, source)
     raise ParseError(f"No parser for source kind {source.kind!r}.")

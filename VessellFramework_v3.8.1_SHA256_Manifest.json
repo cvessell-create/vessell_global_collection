@@ -1,6 +1,6 @@
 {
   "package_version": "3.12.0",
-  "generated_utc": "2026-12-03T00:14:15.169618+00:00",
+  "generated_utc": "2026-12-03T00:18:58.597490+00:00",
   "runtime_state_claim": "UNVERIFIED/NOT APPLIED",
   "runtime_state_scope": "Historical private assistant-skill installation; distinct from verified local 3.12.0 software.",
   "files": [
@@ -374,7 +374,7 @@
     },
     {
       "path": "config/global_sources.json",
-      "sha256": "2c217e3249242e01519164176b6d52d449a545e0bf4e48e565f8418af111fef1"
+      "sha256": "d960a7105d5e939e67fe65357431f7a165d9cd47ec52d920e679affcb990917f"
     },
     {
       "path": "cybersecurity/README.md",
@@ -1090,7 +1090,7 @@
     },
     {
       "path": "docs/global-collection.md",
-      "sha256": "5357ed472cef22deab145eccf60af7d894d7c6b33f5dac2ea308dafec4ea28a3"
+      "sha256": "dafdab3b9b86b0f6929cf57c4deee8d31a2dc595ad58651caa72716f6dec7f47"
     },
     {
       "path": "docs/grad-school-prospectus.md",
@@ -1886,7 +1886,7 @@
     },
     {
       "path": "tests/test_global_collection.py",
-      "sha256": "72e0d584ab2e49afa2871facb52766e636296c66a95bc74563e29c3e47bb6b50"
+      "sha256": "8c5f58a6c64c889c461c9e0da96e6a5f078cc38d064b6269686721466d429616"
     },
     {
       "path": "tests/test_harm_gate.py",
@@ -2410,7 +2410,7 @@
     },
     {
       "path": "vessell/global_collection/parsers.py",
-      "sha256": "3826006a5adee9b4439b616d9ac75b49623b29357b185fe9a9be01b38d5486d6"
+      "sha256": "4632e5f62bfc8a9b4351700e423cc89ff58f729f781d75935a5f59bc6ac9f81f"
     },
     {
       "path": "vessell/global_collection/reports.py",
@@ -2418,7 +2418,7 @@
     },
     {
       "path": "vessell/global_collection/sources.py",
-      "sha256": "032f1709da8fd62d00ea3817cf0ace409259ccb95f960da57176a8fd3b6388bb"
+      "sha256": "c4000597a5ca75719d4b30162f5749fcb3e39786052b50546f3fcaf4877c2810"
     },
     {
       "path": "vessell/global_collection/store.py",
