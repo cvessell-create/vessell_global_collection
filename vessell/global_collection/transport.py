@@ -32,6 +32,14 @@ class RateLimitError(TransportError):
         self.retry_after = retry_after
 
 
+class RedirectError(TransportError):
+    """Raised when a response redirects; content fetches never follow redirects."""
+
+    def __init__(self, url: str, target: str, code: int) -> None:
+        super().__init__(f"Redirect blocked ({code}) from {url} to {target}")
+        self.target = target
+
+
 @dataclass(frozen=True)
 class FetchResult:
     """One completed HTTPS response with a byte-level hash."""
@@ -52,7 +60,7 @@ class _NoRedirect(urllib.request.HTTPRedirectHandler):
         headers: object,
         newurl: str,
     ) -> urllib.request.Request | None:
-        raise TransportError(f"Redirect blocked ({code}) from {req.full_url} to {newurl}")
+        raise RedirectError(req.full_url, newurl, code)
 
 
 class SafeTransport:
@@ -96,7 +104,7 @@ class SafeTransport:
             parser = urllib.robotparser.RobotFileParser()
             robots_url = f"https://{host}/robots.txt"
             try:
-                result = self._request(robots_url, host)
+                result = self._fetch_robots(robots_url, host)
                 parser.parse(result.body.decode("utf-8", errors="replace").splitlines())
             except TransportError as exc:
                 # 404 means no policy published; any other failure fails closed.
@@ -105,6 +113,16 @@ class SafeTransport:
                 parser.parse([])
             self._robots[host] = parser
         return parser.can_fetch(USER_AGENT, url)
+
+    def _fetch_robots(self, robots_url: str, host: str) -> FetchResult:
+        """Fetch robots.txt, following at most one same-host HTTPS redirect."""
+        try:
+            return self._request(robots_url, host)
+        except RedirectError as exc:
+            target = urlsplit(exc.target)
+            if target.scheme == "https" and target.hostname == host:
+                return self._request(exc.target, host)
+            raise
 
     def _pace(self, host: str) -> None:
         last = self._last_request.get(host)
@@ -132,6 +150,8 @@ class SafeTransport:
             raise TransportError(f"HTTP {exc.code} for {url}") from exc
         except OSError as exc:
             raise TransportError(f"Request failed for {url}: {exc}") from exc
+        if status == 202 and not body:
+            raise TransportError(f"Deferred by server (HTTP 202, empty body) for {url}")
         return FetchResult(
             url=url, status=status, body=body, sha256=hashlib.sha256(body).hexdigest()
         )

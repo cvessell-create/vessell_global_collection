@@ -1,6 +1,6 @@
 {
   "package_version": "3.12.0",
-  "generated_utc": "2026-12-03T00:07:35.270068+00:00",
+  "generated_utc": "2026-12-03T00:14:15.169618+00:00",
   "runtime_state_claim": "UNVERIFIED/NOT APPLIED",
   "runtime_state_scope": "Historical private assistant-skill installation; distinct from verified local 3.12.0 software.",
   "files": [
@@ -1886,7 +1886,7 @@
     },
     {
       "path": "tests/test_global_collection.py",
-      "sha256": "89b9505f129eb6aebce0780b0cc51703f4afc326d3a62c11e9570294924eaf5a"
+      "sha256": "72e0d584ab2e49afa2871facb52766e636296c66a95bc74563e29c3e47bb6b50"
     },
     {
       "path": "tests/test_harm_gate.py",
@@ -2426,7 +2426,7 @@
     },
     {
       "path": "vessell/global_collection/transport.py",
-      "sha256": "8eaa10b8c0c50d0c66e5bf1790d250f1d5a5227e3a95c2f9f61df9ddc7dd87e9"
+      "sha256": "d0b2606b9bd6867f53278e57bfc226d5787b6d205379b4765577d23467385e05"
     },
     {
       "path": "vessell/harm_gate.py",

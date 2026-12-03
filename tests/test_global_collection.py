@@ -342,6 +342,34 @@ def test_handoff_exports_only_corroborated_leads(store: EvidenceStore, tmp_path:
     assert task["urls"] == [records[0].record_url]
 
 
+def test_robots_fetch_follows_one_same_host_redirect(monkeypatch: pytest.MonkeyPatch) -> None:
+    """A same-host HTTPS robots.txt redirect (e.g. news.un.org 308) is followed once."""
+    from vessell.global_collection.transport import RedirectError
+
+    transport = SafeTransport()
+    calls: list[str] = []
+
+    def fake_request(url: str, host: str) -> FetchResult:
+        calls.append(url)
+        if url == "https://news.un.org/robots.txt":
+            raise RedirectError(url, "https://news.un.org/en/robots.txt", 308)
+        return FetchResult(url=url, status=200, body=b"User-agent: *\nAllow: /", sha256="x")
+
+    monkeypatch.setattr(transport, "_request", fake_request)
+    assert transport._robots_allowed("https://news.un.org/feed", "news.un.org") is True
+    assert calls == ["https://news.un.org/robots.txt", "https://news.un.org/en/robots.txt"]
+
+    # Cross-host robots redirects still fail closed.
+    other = SafeTransport()
+
+    def cross_host(url: str, host: str) -> FetchResult:
+        raise RedirectError(url, "https://evil.example/robots.txt", 308)
+
+    monkeypatch.setattr(other, "_request", cross_host)
+    with pytest.raises(TransportError, match="robots.txt unavailable"):
+        other._robots_allowed("https://news.un.org/feed", "news.un.org")
+
+
 def test_transport_refuses_http_and_private_hosts(monkeypatch: pytest.MonkeyPatch) -> None:
     transport = SafeTransport()
     with pytest.raises(TransportError, match="https"):
