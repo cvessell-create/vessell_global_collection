@@ -1,6 +1,6 @@
 {
   "package_version": "3.12.0",
-  "generated_utc": "2026-12-03T00:18:58.597490+00:00",
+  "generated_utc": "2026-12-03T00:19:45.309909+00:00",
   "runtime_state_claim": "UNVERIFIED/NOT APPLIED",
   "runtime_state_scope": "Historical private assistant-skill installation; distinct from verified local 3.12.0 software.",
   "files": [
@@ -374,7 +374,7 @@
     },
     {
       "path": "config/global_sources.json",
-      "sha256": "d960a7105d5e939e67fe65357431f7a165d9cd47ec52d920e679affcb990917f"
+      "sha256": "1bd1432159570e1591156be73f786e233176b71b737e7cfab357ea4a9b91fc81"
     },
     {
       "path": "cybersecurity/README.md",

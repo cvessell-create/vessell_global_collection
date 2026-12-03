@@ -102,7 +102,7 @@
       "base_url": "https://api.reliefweb.int/v2/reports",
       "params": {"appname": "NOT_SUPPLIED", "primary_country_iso3": "SDN", "limit": "75"},
       "attribution": "ReliefWeb (OCHA) — https://apidoc.reliefweb.int/",
-      "notes": "Official API path verified 2026-12-02 against apidoc.reliefweb.int: every request requires a pre-approved appname issued by ReliefWeb via their request form (owner action; NOT_SUPPLIED). ReliefWeb Terms & Conditions limit content reuse; this adapter collects metadata only. Replaces the CDN-blocked RSS approach; primary_country.iso3=SDN is the API equivalent of site facet (PC220)=Sudan. Enable only after owner appname plus owner live check."
+      "notes": "Official API path verified 2026-12-02 against apidoc.reliefweb.int: every request requires a pre-approved appname issued by ReliefWeb. Appname status: REQUESTED 2026-12-02 by owner via ReliefWeb form, PENDING APPROVAL (ReliefWeb states ~2 business days by email); approved value still NOT_SUPPLIED. ReliefWeb Terms & Conditions limit content reuse; this adapter collects metadata only. Replaces the CDN-blocked RSS approach; primary_country.iso3=SDN is the API equivalent of site facet (PC220)=Sudan. Enable only after owner supplies the approved appname and performs the owner live check."
     }
   ]
 }
