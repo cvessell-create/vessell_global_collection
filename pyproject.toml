@@ -21,7 +21,7 @@ research = [
     "aiohttp>=3.10,<4",
     "beautifulsoup4>=4.12,<5",
     "networkx>=3.4",
-    "pypdf>=6.21.4,<7",
+    "pypdf>=6.21.4,<8",
     "pyyaml>=6.0",
 ]
 soc = ["azure-identity>=1.17", "azure-monitor-query>=1.3"]
